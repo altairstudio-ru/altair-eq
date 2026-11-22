@@ -30,6 +30,12 @@ DUR = 3.0                        # с; окно анализа [1.0, 3.0] = 2 с
 COMBOS = [(60, 7, 3), (60, 10, 10)]
 SRATES = (44100, 48000, 96000)
 TOL_HIGH = 0.10
+# Шестое точечное исключение. ПРИНЯТО пользователем 18.11.2026 только 60/7/3
+# @48k (SPEC §8, журнал 2026-11-18-stage8-listening.md). 60/10/10 @48k измерен
+# плотной сеткой сверх утверждённой точки и ПРЕДЛОЖЕН, ожидает решения.
+# docs/changes/2026-11-17-stage8-hf-exception.md
+EXCEPTIONS = {(48000, 60, 7, 3): 0.172}
+PROPOSED = {(48000, 60, 10, 10): 0.220}
 
 
 def diff_db(rms_a, rms_u):
@@ -148,20 +154,33 @@ def run_grid():
             peak_f = max(seen, key=lambda f: abs(seen[f]["diff_db"]))
             mx = abs(seen[peak_f]["diff_db"])
             exceeds = [f for f in seen if abs(seen[f]["diff_db"]) > TOL_HIGH]
+            exc = EXCEPTIONS.get((sr, cps, b, a))
+            prop = PROPOSED.get((sr, cps, b, a))
+            accepted = (mx <= exc) if exc is not None else (mx <= TOL_HIGH)
             s = {"srate": sr, "cps": cps, "boost": b, "atten": a,
                  "max_abs_db": mx, "max_freq_hz": peak_f,
                  "ceiling_db": ceiling(mx), "exceeds_tol": mx > TOL_HIGH,
+                 "exception_ceiling_db": exc, "proposed_ceiling_db": prop,
+                 "accepted": accepted,
                  "n_tones": len(seen), "n_exceed_tones": len(exceeds),
                  "exceed_freqs_hz": sorted(exceeds)}
             summary.append(s)
+            tag = ("EXC-ACCEPTED" if exc is not None and accepted else
+                   "PROPOSED" if prop is not None else
+                   "EXCEEDS" if mx > TOL_HIGH else "within")
             print(f"  c{cps} b{b} a{a} @{sr}: max={mx:.4f} dB @{peak_f} Hz "
-                  f"ceiling={s['ceiling_db']:.3f} "
-                  f"{'EXCEEDS' if s['exceeds_tol'] else 'within'} "
+                  f"ceiling={s['ceiling_db']:.3f} {tag} "
                   f"({len(exceeds)}/{len(seen)} тонов >0.10)", flush=True)
     report = {"schema": "altair-eq.stage8-hf-grid/1",
               "method": "steady-state RMS sine -36 dBFS, vst3render, окно 2 с [1,3]; "
-                        "diff=20log10(RMS_altair/RMS_uadx); сетка 1-18 кГц + refine 20 Гц",
-              "tol_high_db": TOL_HIGH, "summary": summary, "checks": checks}
+                        "diff=20log10(RMS_altair/RMS_uadx); сетка 1-8 кГц/1000, "
+                        "8-15 кГц/500, 15-18 кГц/25, refine 5 Гц вокруг максимума",
+              "tol_high_db": TOL_HIGH,
+              "exceptions_accepted": {f"{k[0]}-c{k[1]}-b{k[2]}-a{k[3]}": v
+                                      for k, v in EXCEPTIONS.items()},
+              "exceptions_proposed": {f"{k[0]}-c{k[1]}-b{k[2]}-a{k[3]}": v
+                                      for k, v in PROPOSED.items()},
+              "summary": summary, "checks": checks}
     RESULTS.mkdir(parents=True, exist_ok=True)
     out = RESULTS / "hf-grid.json"
     out.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n",
