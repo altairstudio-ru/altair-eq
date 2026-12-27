@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "boost": 7,
+      "cut": 5,
+      "interaction_db": 0.5089968286985413
+    },
+    {
+      "boost": 7,
+      "cut": 9,
+      "interaction_db": 1.0475177448014257
+    },
+    {
+      "boost": 9,
+      "cut": 5,
+      "interaction_db": 1.27607672992778
+    },
+    {
+      "boost": 9,
+      "cut": 9,
+      "interaction_db": 2.7636372830335993
+    }
+  ],
+  "crossed_prediction_db": 0.19168059934964946,
+  "crossed_prediction_deg": 1.0114982955283127,
+  "denominator_prediction_db": 0.10172113477665874,
+  "denominator_prediction_deg": 0.6032393771757716
+}

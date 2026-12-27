@@ -1,0 +1,7253 @@
+{
+  "band_hz": [
+    1000,
+    18000
+  ],
+  "rows": [
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "pchip",
+      "max_db": 0.6298591739336662,
+      "max_deg": 2.672239325529957
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 3.0419824591569435,
+        "max_deg": 14.83918833968424
+      },
+      "max_db": 0.6272657727820785,
+      "max_deg": 1.8327883077550393
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4507573799135631,
+        "max_deg": 1.5137373697235135
+      },
+      "max_db": 0.645196034210474,
+      "max_deg": 2.452276680509965
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3346130425226809,
+        "max_deg": 2.2603255018065114
+      },
+      "max_db": 0.43388847367143824,
+      "max_deg": 1.7387172752121876
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34755487699947774,
+        "max_deg": 1.962576786966012
+      },
+      "max_db": 0.4629412891709201,
+      "max_deg": 2.9279688645951727
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41221272125459263,
+        "max_deg": 2.4187589222855417
+      },
+      "max_db": 0.3255811412911381,
+      "max_deg": 2.1240773425974013
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41150122750224394,
+        "max_deg": 2.413273723484336
+      },
+      "max_db": 0.8010474740473196,
+      "max_deg": 3.609288853359488
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6101888446767343,
+        "max_deg": 2.8671821641441797
+      },
+      "max_db": 0.5432035484967279,
+      "max_deg": 2.5932100895179606
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6058038735439122,
+        "max_deg": 2.8567217851836357
+      },
+      "max_db": 0.950716989500475,
+      "max_deg": 4.20118675458685
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.792985372411102,
+        "max_deg": 3.2899666024218175
+      },
+      "max_db": 0.7489531983687172,
+      "max_deg": 3.107717253753738
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7826272520993014,
+        "max_deg": 3.2676788132662073
+      },
+      "max_db": 1.1124640167486735,
+      "max_deg": 4.4914237114314055
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0923099481953789,
+        "max_deg": 4.019978736903224
+      },
+      "max_db": 1.1473479000782687,
+      "max_deg": 4.150373101246855
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0743519551020848,
+        "max_deg": 3.978257937723224
+      },
+      "max_db": 1.5094293798509764,
+      "max_deg": 5.3933520973324915
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.30512592328373,
+        "max_deg": 4.562284668430026
+      },
+      "max_db": 1.5535033315194637,
+      "max_deg": 5.246648335990971
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2868789644463163,
+        "max_deg": 4.518498533005088
+      },
+      "max_db": 1.9357007709040308,
+      "max_deg": 6.47583637468901
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.42392803165863197,
+        "max_deg": 4.833718832107676
+      },
+      "max_db": 0.5373971651861705,
+      "max_deg": 1.5891404901078099
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45045945326958886,
+        "max_deg": 1.6369554579511538
+      },
+      "max_db": 0.5599488190520521,
+      "max_deg": 2.516209943407198
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4119938291739632,
+        "max_deg": 1.781883403343267
+      },
+      "max_db": 0.47162236662784374,
+      "max_deg": 1.4957834236010836
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43313280423993955,
+        "max_deg": 1.7380208521094809
+      },
+      "max_db": 0.496840283810372,
+      "max_deg": 2.6706723453714463
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3899152666656674,
+        "max_deg": 1.8918873366526825
+      },
+      "max_db": 0.39407161217689035,
+      "max_deg": 1.689517688956007
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.40541003526877034,
+        "max_deg": 1.8633564324286382
+      },
+      "max_db": 0.4230097732436717,
+      "max_deg": 2.907377203847079
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.35905229000032785,
+        "max_deg": 2.029388062758926
+      },
+      "max_db": 0.3064987009136611,
+      "max_deg": 1.9696979821729355
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3692688591225426,
+        "max_deg": 2.0123806555558756
+      },
+      "max_db": 0.5258127031307215,
+      "max_deg": 3.232613631717212
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32094003927377746,
+        "max_deg": 2.1925156936385424
+      },
+      "max_db": 0.440237967313136,
+      "max_deg": 2.321997376269196
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32741202037918776,
+        "max_deg": 2.1830885737901187
+      },
+      "max_db": 0.6841619527676247,
+      "max_deg": 3.645644449812792
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46665998018028426,
+        "max_deg": 2.5755694902133754
+      },
+      "max_db": 0.8412603246730154,
+      "max_deg": 3.310320131096302
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46603338720241166,
+        "max_deg": 2.572729861637266
+      },
+      "max_db": 1.4823399080243973,
+      "max_deg": 4.85139070971706
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "pchip",
+      "max_db": 0.6298930838361381,
+      "max_deg": 2.6824680606426865
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4173478990612415,
+        "max_deg": 8.43924937021119
+      },
+      "max_db": 0.6286350557368627,
+      "max_deg": 1.702047680851579
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45109907927492804,
+        "max_deg": 1.524929176215989
+      },
+      "max_db": 0.6477996621471366,
+      "max_deg": 2.463002108130111
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3364087314770531,
+        "max_deg": 1.9919224216517755
+      },
+      "max_db": 0.4346699321088635,
+      "max_deg": 1.7668038416804157
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34978268730790624,
+        "max_deg": 1.9665385991074256
+      },
+      "max_db": 0.46257198972503977,
+      "max_deg": 2.9686707786284883
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4116201048019385,
+        "max_deg": 2.4233393913681907
+      },
+      "max_db": 0.32537629683981484,
+      "max_deg": 2.1270489554432883
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4108766207291672,
+        "max_deg": 2.4175688676806057
+      },
+      "max_db": 0.7989491520097232,
+      "max_deg": 3.630989865023382
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.609694767865671,
+        "max_deg": 2.869109991104018
+      },
+      "max_db": 0.5429588528960029,
+      "max_deg": 2.5888962465092678
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.605239828495371,
+        "max_deg": 2.858473202796194
+      },
+      "max_db": 0.9494444390731853,
+      "max_deg": 4.211651818194453
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7924177196920463,
+        "max_deg": 3.3010894067626264
+      },
+      "max_db": 0.7486812590144386,
+      "max_deg": 3.0965821283790786
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7819975620657093,
+        "max_deg": 3.277479732269634
+      },
+      "max_db": 1.1120436167039776,
+      "max_deg": 4.490618299415093
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0915688893116964,
+        "max_deg": 4.02180294198541
+      },
+      "max_db": 1.1470442275736006,
+      "max_deg": 4.14823645904107
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0736142095761367,
+        "max_deg": 3.9802515420384807
+      },
+      "max_db": 1.5092175679010893,
+      "max_deg": 5.39423895110321
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3042543834842757,
+        "max_deg": 4.558182291101555
+      },
+      "max_db": 1.55318801671513,
+      "max_deg": 5.246679962320246
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2860178424175015,
+        "max_deg": 4.514741853698398
+      },
+      "max_db": 1.9354829513214074,
+      "max_deg": 6.463456099745917
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.42398384284927104,
+        "max_deg": 1.757211711981426
+      },
+      "max_db": 0.5385650052713293,
+      "max_deg": 1.4974143376966103
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4506599224188191,
+        "max_deg": 1.6453026826626047
+      },
+      "max_db": 0.5599366446885133,
+      "max_deg": 2.541395141320053
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4123564843570266,
+        "max_deg": 1.7822028852397638
+      },
+      "max_db": 0.47253335622486314,
+      "max_deg": 1.537417759584058
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4336349173590493,
+        "max_deg": 1.742387187442585
+      },
+      "max_db": 0.4956682319084193,
+      "max_deg": 2.7091707175704887
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.391577880968843,
+        "max_deg": 1.8949230552172254
+      },
+      "max_db": 0.39460268955968136,
+      "max_deg": 1.7185128615237935
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4072934289276192,
+        "max_deg": 1.865236284471977
+      },
+      "max_db": 0.4232382991580249,
+      "max_deg": 2.949947187251765
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3611094612292767,
+        "max_deg": 2.0336155246626224
+      },
+      "max_db": 0.3104513476946453,
+      "max_deg": 1.9803584961391567
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3716847795966466,
+        "max_deg": 2.016302902013452
+      },
+      "max_db": 0.5260126609128806,
+      "max_deg": 3.2610003904552642
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3218921678568573,
+        "max_deg": 2.194263683508251
+      },
+      "max_db": 0.43999253695102924,
+      "max_deg": 2.3297284123742252
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3283457294897623,
+        "max_deg": 2.185269845739829
+      },
+      "max_db": 0.6842554146695613,
+      "max_deg": 3.6484399703630785
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46607619941419054,
+        "max_deg": 2.5800411021953846
+      },
+      "max_db": 0.84095341446074,
+      "max_deg": 3.3053521812403432
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4654154391286177,
+        "max_deg": 2.5768048291124144
+      },
+      "max_db": 1.4801750723377196,
+      "max_deg": 4.85349865159161
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "pchip",
+      "max_db": 0.629250151325153,
+      "max_deg": 2.660436697077258
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.611404215153978,
+        "max_deg": 13.638993268194302
+      },
+      "max_db": 0.626215079623882,
+      "max_deg": 1.7681938125884409
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45146408317741027,
+        "max_deg": 1.5205384455738558
+      },
+      "max_db": 0.6448014879329278,
+      "max_deg": 2.453215520671156
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33552601678220656,
+        "max_deg": 1.9966802257570635
+      },
+      "max_db": 0.43174657609111905,
+      "max_deg": 1.72214838093029
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34859708292438557,
+        "max_deg": 1.969969639672714
+      },
+      "max_db": 0.46192675586222554,
+      "max_deg": 2.925621704255359
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41285816010833537,
+        "max_deg": 2.429734691911596
+      },
+      "max_db": 0.32481160785260454,
+      "max_deg": 2.106832580666035
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41208022599545985,
+        "max_deg": 2.423594746905059
+      },
+      "max_db": 0.8018964016683896,
+      "max_deg": 3.5980941297309923
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6110325470375156,
+        "max_deg": 2.8764170996598617
+      },
+      "max_db": 0.5424120475740752,
+      "max_deg": 2.5942049970079113
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6064837039763762,
+        "max_deg": 2.8665177960548194
+      },
+      "max_db": 0.9503916379207417,
+      "max_deg": 4.180996552064911
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7938049508429212,
+        "max_deg": 3.291505556622565
+      },
+      "max_db": 0.7481346025350453,
+      "max_deg": 3.1068293398308184
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7832708723124254,
+        "max_deg": 3.269402578482893
+      },
+      "max_db": 1.111224192195338,
+      "max_deg": 4.479198604656653
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0929828522687604,
+        "max_deg": 4.017736873929763
+      },
+      "max_db": 1.1464895138506614,
+      "max_deg": 4.152704188848614
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0749247102830357,
+        "max_deg": 3.976560979560425
+      },
+      "max_db": 1.5082140396753652,
+      "max_deg": 5.396344102749521
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3056613386106704,
+        "max_deg": 4.5655533517118885
+      },
+      "max_db": 1.552634101053472,
+      "max_deg": 5.249944269853083
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2873485382694878,
+        "max_deg": 4.521015550054029
+      },
+      "max_db": 1.9344748465072712,
+      "max_deg": 6.473138620169175
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.42416322402150014,
+        "max_deg": 2.7507995054866607
+      },
+      "max_db": 0.536274240060215,
+      "max_deg": 1.524821604071089
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4510129744152319,
+        "max_deg": 1.6423835381194205
+      },
+      "max_db": 0.5602824389923227,
+      "max_deg": 2.5162498879627946
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41197267416578964,
+        "max_deg": 1.7874540580750913
+      },
+      "max_db": 0.46983322227441127,
+      "max_deg": 1.4802166747567378
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43324427536912186,
+        "max_deg": 1.7422397042273607
+      },
+      "max_db": 0.4954114000782439,
+      "max_deg": 2.6701605260956454
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3908020838873489,
+        "max_deg": 1.898373879075867
+      },
+      "max_db": 0.39149552470940535,
+      "max_deg": 1.6730022304983976
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4061972232250981,
+        "max_deg": 1.868700113938459
+      },
+      "max_db": 0.4209651588968457,
+      "max_deg": 2.9029266808580823
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3601697584308092,
+        "max_deg": 2.0368635195656544
+      },
+      "max_db": 0.30854919813768955,
+      "max_deg": 1.9518010372806263
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3704636958477086,
+        "max_deg": 2.0189594601208496
+      },
+      "max_db": 0.5252149533414665,
+      "max_deg": 3.223118247635317
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32101565952172895,
+        "max_deg": 2.202451627638413
+      },
+      "max_db": 0.43945646805625654,
+      "max_deg": 2.32109777992242
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32736509573031974,
+        "max_deg": 2.1935196401465684
+      },
+      "max_db": 0.6833242636868893,
+      "max_deg": 3.6334151658017646
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46736540706106355,
+        "max_deg": 2.5874143209746046
+      },
+      "max_db": 0.8404662058957264,
+      "max_deg": 3.3085857216903727
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4666587989986476,
+        "max_deg": 2.583835162592009
+      },
+      "max_db": 1.4814057763510564,
+      "max_deg": 4.845455966581177
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "pchip",
+      "max_db": 0.630152347574582,
+      "max_deg": 2.6814143656042226
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.634429875057706,
+        "max_deg": 13.460174865492204
+      },
+      "max_db": 0.6257813973154113,
+      "max_deg": 1.7729365553958982
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4527794971310306,
+        "max_deg": 1.5285985825228912
+      },
+      "max_db": 0.6496981995909785,
+      "max_deg": 2.4688953269814036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33784419004993654,
+        "max_deg": 3.768279361706144
+      },
+      "max_db": 0.42640643399446576,
+      "max_deg": 1.7366357085715782
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.351039978878053,
+        "max_deg": 1.9699679263366188
+      },
+      "max_db": 0.46322318972195803,
+      "max_deg": 2.940400748475419
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4132941655149974,
+        "max_deg": 2.432986652329702
+      },
+      "max_db": 0.32564826109302086,
+      "max_deg": 2.130955003407951
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4126108633789187,
+        "max_deg": 2.4262016700112916
+      },
+      "max_db": 0.8027959517695465,
+      "max_deg": 3.62488301017494
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6114810932601699,
+        "max_deg": 2.8853559868969523
+      },
+      "max_db": 0.5432308851522079,
+      "max_deg": 2.6114461394032324
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6070232414758712,
+        "max_deg": 2.874215802182264
+      },
+      "max_db": 0.9534879156656805,
+      "max_deg": 4.208176000456974
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7942707437471583,
+        "max_deg": 3.3165940816198725
+      },
+      "max_db": 0.7489456134946257,
+      "max_deg": 3.1179171827600793
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7838144547140226,
+        "max_deg": 3.2934750030748567
+      },
+      "max_db": 1.1132606692551623,
+      "max_deg": 4.502417045181671
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0934773979041053,
+        "max_deg": 4.02921204778088
+      },
+      "max_db": 1.147293068058357,
+      "max_deg": 4.169148123497854
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0754684310783948,
+        "max_deg": 3.987031727183675
+      },
+      "max_db": 1.5102147847919398,
+      "max_deg": 5.41748971584041
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.306171895315524,
+        "max_deg": 4.5761584993997175
+      },
+      "max_db": 1.5534364792526658,
+      "max_deg": 5.261197246380627
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2878882975759791,
+        "max_deg": 4.53244523112589
+      },
+      "max_db": 1.9365173855938163,
+      "max_deg": 6.48163996201546
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.4131886820872785,
+        "max_deg": 11.337669653783735
+      },
+      "max_db": 0.5365037297033538,
+      "max_deg": 1.5285673243179523
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4530279752414785,
+        "max_deg": 1.6491678439656254
+      },
+      "max_db": 0.5629789557166438,
+      "max_deg": 2.527076812826198
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4155980692925668,
+        "max_deg": 1.823668843043001
+      },
+      "max_db": 0.4681837149065735,
+      "max_deg": 1.4971411047169902
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4363481882161081,
+        "max_deg": 1.7463770473793236
+      },
+      "max_db": 0.49793919777501666,
+      "max_deg": 2.6850320770326728
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3938329455233667,
+        "max_deg": 1.8972022231670491
+      },
+      "max_db": 0.38689919482388674,
+      "max_deg": 1.685817852978505
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.40895465802966025,
+        "max_deg": 1.8669863401179654
+      },
+      "max_db": 0.42178085403497567,
+      "max_deg": 2.917272373516628
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3623518659252626,
+        "max_deg": 2.0369757316375465
+      },
+      "max_db": 0.3018764360288842,
+      "max_deg": 1.9725549312196906
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.372813313764877,
+        "max_deg": 2.0195597365096627
+      },
+      "max_db": 0.5265184192126509,
+      "max_deg": 3.2346220365732794
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32530178766517526,
+        "max_deg": 2.1989990675306115
+      },
+      "max_db": 0.44026131965704285,
+      "max_deg": 2.3407339544728023
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.33149184431774736,
+        "max_deg": 2.1902832900834643
+      },
+      "max_db": 0.6847307223582437,
+      "max_deg": 3.647247911605732
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4678193176146027,
+        "max_deg": 2.5914714194468895
+      },
+      "max_db": 0.8412269104597004,
+      "max_deg": 3.3210125606287946
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46720420282129077,
+        "max_deg": 2.5873543909933785
+      },
+      "max_db": 1.4837181470780565,
+      "max_deg": 4.877366109880283
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "pchip",
+      "max_db": 0.6314350844685843,
+      "max_deg": 2.7045478038733175
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.5606129320967552,
+        "max_deg": 13.74725298065153
+      },
+      "max_db": 0.6207159154929963,
+      "max_deg": 1.7734279224484413
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4559630801639069,
+        "max_deg": 1.539524540688265
+      },
+      "max_db": 0.6429759497468174,
+      "max_deg": 2.4775617763196647
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3360283074418677,
+        "max_deg": 3.964386699007207
+      },
+      "max_db": 0.42665811233915607,
+      "max_deg": 1.772978985887792
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3497677182897877,
+        "max_deg": 1.98361238589974
+      },
+      "max_db": 0.45784387355007805,
+      "max_deg": 2.9515366556316427
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4139863438698837,
+        "max_deg": 2.4485777200556145
+      },
+      "max_db": 0.325902403927141,
+      "max_deg": 2.1654065487573484
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41304074617471087,
+        "max_deg": 2.4429769153255667
+      },
+      "max_db": 0.8313485279734539,
+      "max_deg": 3.6379343671998505
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.61243928118767,
+        "max_deg": 2.891005584689555
+      },
+      "max_db": 0.5435156671297133,
+      "max_deg": 2.6370000426380753
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6076052515393966,
+        "max_deg": 2.881355507780395
+      },
+      "max_db": 0.9542083614065298,
+      "max_deg": 4.223000937039633
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7953992878014124,
+        "max_deg": 3.313438922514475
+      },
+      "max_db": 0.7492730491674975,
+      "max_deg": 3.1468614638680474
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7845376558945483,
+        "max_deg": 3.289672294327143
+      },
+      "max_db": 1.114204555172803,
+      "max_deg": 4.521963894311963
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.09479120317586,
+        "max_deg": 4.04005091537624
+      },
+      "max_db": 1.1476748797426621,
+      "max_deg": 4.153275797355147
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0764307162666766,
+        "max_deg": 3.999189749575607
+      },
+      "max_db": 1.510499250601348,
+      "max_deg": 5.444541751203373
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3075741014258053,
+        "max_deg": 4.583552502096897
+      },
+      "max_db": 1.5538014777202434,
+      "max_deg": 5.2415382020488765
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.289029710198501,
+        "max_deg": 4.539669604654338
+      },
+      "max_db": 1.9366462525300294,
+      "max_deg": 6.521830116914295
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.4974416624014328,
+        "max_deg": 11.246603103476447
+      },
+      "max_db": 0.5313182232819462,
+      "max_deg": 1.529571688061137
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45593057565324663,
+        "max_deg": 1.6633481957949061
+      },
+      "max_db": 0.5577141866385769,
+      "max_deg": 2.5454158245598917
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4163022138113355,
+        "max_deg": 1.8882114760785722
+      },
+      "max_db": 0.46442292737693447,
+      "max_deg": 1.5263295565061004
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4382109820039576,
+        "max_deg": 1.7642664446370235
+      },
+      "max_db": 0.49309340328291346,
+      "max_deg": 2.6982965342000953
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3936316317689728,
+        "max_deg": 1.9160186092380322
+      },
+      "max_db": 0.3869176641840023,
+      "max_deg": 1.7235566122420374
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4097234686832765,
+        "max_deg": 1.8891703312681398
+      },
+      "max_db": 0.4169144029803644,
+      "max_deg": 2.931536057644707
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.36117044321270225,
+        "max_deg": 2.0501129145123262
+      },
+      "max_db": 0.3017284085533226,
+      "max_deg": 2.008340308922772
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3719279737106075,
+        "max_deg": 2.0349771717901883
+      },
+      "max_db": 0.5261654563892124,
+      "max_deg": 3.2737820019030153
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3217004159126118,
+        "max_deg": 2.2179846688594163
+      },
+      "max_db": 0.44063012656304074,
+      "max_deg": 2.3660876249477147
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3278542608334245,
+        "max_deg": 2.207347802683664
+      },
+      "max_db": 0.6846403401554029,
+      "max_deg": 3.6946905100855525
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4685740526049875,
+        "max_deg": 2.6055243223864264
+      },
+      "max_db": 0.8415780571449748,
+      "max_deg": 3.3484790496840517
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4676802760253226,
+        "max_deg": 2.6029850233545373
+      },
+      "max_db": 1.4822955133793423,
+      "max_deg": 4.897932973777648
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "pchip",
+      "max_db": 0.6324566088107363,
+      "max_deg": 2.675175872714843
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.6130482243428297,
+        "max_deg": 13.659597844164828
+      },
+      "max_db": 0.6213358268332275,
+      "max_deg": 1.772417922666223
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45192961605304005,
+        "max_deg": 1.534549773485491
+      },
+      "max_db": 0.6442679773142084,
+      "max_deg": 2.4824153661300246
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3912739708765325,
+        "max_deg": 9.732792368410953
+      },
+      "max_db": 0.4264924051554819,
+      "max_deg": 1.740060428385623
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34754199492771076,
+        "max_deg": 1.9905323388595126
+      },
+      "max_db": 0.45853060164201453,
+      "max_deg": 2.9506643057427757
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41608280889139204,
+        "max_deg": 2.449181781657932
+      },
+      "max_db": 0.3285140265535802,
+      "max_deg": 2.1346082005347706
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41526700359542,
+        "max_deg": 2.4422140221709068
+      },
+      "max_db": 0.8465331205813487,
+      "max_deg": 3.635238542408408
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6146652013284064,
+        "max_deg": 2.8888467905251023
+      },
+      "max_db": 0.5459354481658041,
+      "max_deg": 2.594536824663875
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6098781626688655,
+        "max_deg": 2.877320096219679
+      },
+      "max_db": 0.955136326652582,
+      "max_deg": 4.224381990160061
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.797693059837557,
+        "max_deg": 3.3138929924778804
+      },
+      "max_db": 0.7514332150131825,
+      "max_deg": 3.0994421259674914
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7868385653171226,
+        "max_deg": 3.290425221425809
+      },
+      "max_db": 1.1143416803902886,
+      "max_deg": 4.50837395105894
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.097131073583986,
+        "max_deg": 4.05776138797649
+      },
+      "max_db": 1.149486409950756,
+      "max_deg": 4.140903637281808
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.078754659736462,
+        "max_deg": 4.015948016730139
+      },
+      "max_db": 1.5113398707050192,
+      "max_deg": 5.390960660575854
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.309915625597018,
+        "max_deg": 4.585592362265518
+      },
+      "max_db": 1.5556303934399793,
+      "max_deg": 5.244640305864545
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2913561382089822,
+        "max_deg": 4.5425439202649285
+      },
+      "max_db": 1.9376885307271399,
+      "max_deg": 6.464774857913494
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.7085207742183002,
+        "max_deg": 11.425783394768883
+      },
+      "max_db": 0.5318359071168383,
+      "max_deg": 1.5298679852058246
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4515076577857223,
+        "max_deg": 1.6551503563183179
+      },
+      "max_db": 0.5574777390924692,
+      "max_deg": 2.5469927359250737
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.237980553443141,
+        "max_deg": 9.491841501028727
+      },
+      "max_db": 0.4646956918214852,
+      "max_deg": 1.5068841411125784
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4336343402678663,
+        "max_deg": 1.7525724784846357
+      },
+      "max_db": 0.49283890743409026,
+      "max_deg": 2.6938001033313865
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.39008197053218485,
+        "max_deg": 1.915634462524481
+      },
+      "max_db": 0.38620586215381275,
+      "max_deg": 1.6921388476481587
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4054077657934468,
+        "max_deg": 1.8850646557290502
+      },
+      "max_db": 0.4175907368450805,
+      "max_deg": 2.932823152815307
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.35930776943960296,
+        "max_deg": 2.0579070468167804
+      },
+      "max_db": 0.302372798280421,
+      "max_deg": 1.9735441425050881
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3692316017757683,
+        "max_deg": 2.040417857229497
+      },
+      "max_db": 0.5275908623800758,
+      "max_deg": 3.254842912559198
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3211394630771218,
+        "max_deg": 2.2229144934387937
+      },
+      "max_db": 0.44296728412289754,
+      "max_deg": 2.33825808017783
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32720903201355594,
+        "max_deg": 2.2143180852029887
+      },
+      "max_db": 0.6860662592189162,
+      "max_deg": 3.6615363059376023
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.47074553564514066,
+        "max_deg": 2.6068214501638964
+      },
+      "max_db": 0.843807421325139,
+      "max_deg": 3.3034153385909364
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46997337894608443,
+        "max_deg": 2.602421244833739
+      },
+      "max_db": 1.486238693447647,
+      "max_deg": 4.899081295405171
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "pchip",
+      "max_db": 0.6328864139596441,
+      "max_deg": 2.6792569199813867
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.6195773324528435,
+        "max_deg": 13.35881328832868
+      },
+      "max_db": 0.6260651771655177,
+      "max_deg": 1.7799461195780775
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45361378110096934,
+        "max_deg": 1.5329622422420646
+      },
+      "max_db": 0.6450283032488522,
+      "max_deg": 2.4830496431548106
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.584325258525852,
+        "max_deg": 11.842148422614972
+      },
+      "max_db": 0.42831297517809996,
+      "max_deg": 1.7345876439982362
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.35165895766298466,
+        "max_deg": 1.9872965704475003
+      },
+      "max_db": 0.4628369794081911,
+      "max_deg": 2.949088225264279
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 3.8931661986887045,
+        "max_deg": 33.41859205993716
+      },
+      "max_db": 0.3278203331567456,
+      "max_deg": 2.1228203485746926
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41376270512014657,
+        "max_deg": 2.449063882329371
+      },
+      "max_db": 0.8345572861867373,
+      "max_deg": 3.633160651644797
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6128108217464255,
+        "max_deg": 2.8969801133382487
+      },
+      "max_db": 0.5453611517080211,
+      "max_deg": 2.60860069474638
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6082475004073034,
+        "max_deg": 2.8859202302850497
+      },
+      "max_db": 0.9582006187798853,
+      "max_deg": 4.199732629965051
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7955661379741097,
+        "max_deg": 3.321360301601652
+      },
+      "max_db": 0.7509989687268257,
+      "max_deg": 3.109602244186976
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7850977596780904,
+        "max_deg": 3.2979102189395557
+      },
+      "max_db": 1.1156287524374737,
+      "max_deg": 4.48782841171367
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.09478835716667,
+        "max_deg": 4.06785315233365
+      },
+      "max_db": 1.1492428196482176,
+      "max_deg": 4.146811123939338
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.076838712870357,
+        "max_deg": 4.024140355549208
+      },
+      "max_db": 1.511176668572726,
+      "max_deg": 5.409327622107882
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3075343644396178,
+        "max_deg": 4.607719274902663
+      },
+      "max_db": 1.5553822646959832,
+      "max_deg": 5.251151002847743
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2893158592851093,
+        "max_deg": 4.563023061231995
+      },
+      "max_db": 1.9372164194781183,
+      "max_deg": 6.477565841795699
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.8244040296941078,
+        "max_deg": 11.525811811297277
+      },
+      "max_db": 0.5364199185840145,
+      "max_deg": 1.5364999441674883
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45370224723228325,
+        "max_deg": 1.6577797526709732
+      },
+      "max_db": 0.5607050448938532,
+      "max_deg": 2.539673273099537
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.4733250160225528,
+        "max_deg": 9.998969692152087
+      },
+      "max_db": 0.46806279029622727,
+      "max_deg": 1.5028515176517567
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43635699507889336,
+        "max_deg": 1.7602209735951857
+      },
+      "max_db": 0.49716660300751675,
+      "max_deg": 2.6915471139839027
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.047816301393103,
+        "max_deg": 7.763092957006359
+      },
+      "max_db": 0.3884360244456859,
+      "max_deg": 1.6857443501990883
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.40969849728515134,
+        "max_deg": 1.8872891895429396
+      },
+      "max_db": 0.4206344161693129,
+      "max_deg": 2.9224368457664025
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.6930884873250753,
+        "max_deg": 6.305257201277456
+      },
+      "max_db": 0.3032214166863361,
+      "max_deg": 1.9599282300133862
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3736847762102319,
+        "max_deg": 2.0374081289085786
+      },
+      "max_db": 0.5283351984018939,
+      "max_deg": 3.2363515092199635
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.5882471532028509,
+        "max_deg": 4.0287370272591225
+      },
+      "max_db": 0.4423469961661898,
+      "max_deg": 2.3354646750751464
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32986783177993556,
+        "max_deg": 2.209140491907217
+      },
+      "max_db": 0.6866727510322976,
+      "max_deg": 3.641604083458514
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46925423400391514,
+        "max_deg": 2.615082018792209
+      },
+      "max_db": 0.8433273697673789,
+      "max_deg": 3.309216338417639
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46840049294952346,
+        "max_deg": 2.611160905978301
+      },
+      "max_db": 1.4854465866950912,
+      "max_deg": 4.869619273053773
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "pchip",
+      "max_db": 0.628726867157614,
+      "max_deg": 2.670765579642756
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.9503896715755933,
+        "max_deg": 15.703414935839069
+      },
+      "max_db": 0.6240038066338617,
+      "max_deg": 1.834417532071006
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45101043446372496,
+        "max_deg": 1.5108476547892784
+      },
+      "max_db": 0.6461578689980703,
+      "max_deg": 2.451277295998284
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33498029820474395,
+        "max_deg": 2.2440263390781823
+      },
+      "max_db": 0.43139173560018007,
+      "max_deg": 1.7269759686269222
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3480337260649974,
+        "max_deg": 1.9630429574461548
+      },
+      "max_db": 0.4607425857528108,
+      "max_deg": 2.933196407002931
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4128747115835433,
+        "max_deg": 2.420937210132679
+      },
+      "max_db": 0.3257667051781391,
+      "max_deg": 2.117103716170886
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4120005231472881,
+        "max_deg": 2.4150181206352155
+      },
+      "max_db": 0.7985176017832352,
+      "max_deg": 3.611806380131368
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6109162278621398,
+        "max_deg": 2.8697564974245062
+      },
+      "max_db": 0.5433229781525771,
+      "max_deg": 2.596900819441909
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6063683474379353,
+        "max_deg": 2.860191696070667
+      },
+      "max_db": 0.9493587592862502,
+      "max_deg": 4.177612838398167
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7936065453189112,
+        "max_deg": 3.289057300188181
+      },
+      "max_db": 0.7489951626787124,
+      "max_deg": 3.0966811440872197
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7831226408229153,
+        "max_deg": 3.2665323935686232
+      },
+      "max_db": 1.1114596526749434,
+      "max_deg": 4.484154934465333
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.09270338220115,
+        "max_deg": 4.01512864402058
+      },
+      "max_db": 1.1472056105135744,
+      "max_deg": 4.144033588062397
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.074721155796888,
+        "max_deg": 3.9740736138495705
+      },
+      "max_db": 1.5087192791079975,
+      "max_deg": 5.403807247556595
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.305351066965772,
+        "max_deg": 4.556751386038376
+      },
+      "max_db": 1.553295160122384,
+      "max_deg": 5.2583302735171
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2871037440623194,
+        "max_deg": 4.511655833196011
+      },
+      "max_db": 1.9350008151109792,
+      "max_deg": 6.458513999887778
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4241696818954777,
+        "max_deg": 4.982690736151486
+      },
+      "max_db": 0.5345311773494708,
+      "max_deg": 1.5883543285569144
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45085933474146633,
+        "max_deg": 1.6320255846481038
+      },
+      "max_db": 0.5595096367489012,
+      "max_deg": 2.5187528601883167
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4120239103699536,
+        "max_deg": 1.776115888980271
+      },
+      "max_db": 0.46841019512552656,
+      "max_deg": 1.4931491737870781
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43315990375921887,
+        "max_deg": 1.732051334268046
+      },
+      "max_db": 0.4955309651691219,
+      "max_deg": 2.6728534626913283
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3897995704980411,
+        "max_deg": 1.890042855671953
+      },
+      "max_db": 0.3912067032887539,
+      "max_deg": 1.6789824974397873
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.40519271725517,
+        "max_deg": 1.8596719215100204
+      },
+      "max_db": 0.42002699814536815,
+      "max_deg": 2.914561702125062
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.359523565422201,
+        "max_deg": 2.030012288522385
+      },
+      "max_db": 0.3084776359648907,
+      "max_deg": 1.960880370134026
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.369823758472443,
+        "max_deg": 2.0123571576997494
+      },
+      "max_db": 0.5254714867192573,
+      "max_deg": 3.2301817766299314
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3207351443831932,
+        "max_deg": 2.1929937329690783
+      },
+      "max_db": 0.4404240624885752,
+      "max_deg": 2.334355980716312
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3271553432020702,
+        "max_deg": 2.183499357775486
+      },
+      "max_db": 0.6836544377055515,
+      "max_deg": 3.636317392526777
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4673521160415721,
+        "max_deg": 2.57830890651512
+      },
+      "max_db": 0.841255392420184,
+      "max_deg": 3.304697938599835
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.466569077852746,
+        "max_deg": 2.5758854827985065
+      },
+      "max_db": 1.4804692359245948,
+      "max_deg": 4.844982203079635
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "pchip",
+      "max_db": 0.629812141984578,
+      "max_deg": 2.660045004346636
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41907124092913306,
+        "max_deg": 7.760743357851689
+      },
+      "max_db": 0.6254673747276427,
+      "max_deg": 1.7007774717168795
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45347033086514577,
+        "max_deg": 1.5168615107880472
+      },
+      "max_db": 0.6453789045334464,
+      "max_deg": 2.4640953432877635
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33486588335993156,
+        "max_deg": 1.9883312798963566
+      },
+      "max_db": 0.4335842549779324,
+      "max_deg": 1.7310508245385758
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34780007688109227,
+        "max_deg": 1.963510472561379
+      },
+      "max_db": 0.46115733488456545,
+      "max_deg": 2.925802284974966
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4135110676220655,
+        "max_deg": 2.4244082264701574
+      },
+      "max_db": 0.3251019356363622,
+      "max_deg": 2.1260746835527464
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4128365031965519,
+        "max_deg": 2.4179536205595884
+      },
+      "max_db": 0.8142485699731195,
+      "max_deg": 3.5989561873391276
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6118510851438093,
+        "max_deg": 2.8695600173872804
+      },
+      "max_db": 0.5426570299140261,
+      "max_deg": 2.617948665593119
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6073259108014526,
+        "max_deg": 2.859231558624946
+      },
+      "max_db": 0.949222432570323,
+      "max_deg": 4.180372949743195
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7947468735704305,
+        "max_deg": 3.296875665880088
+      },
+      "max_db": 0.7483548332017759,
+      "max_deg": 3.118720208522286
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7841891502083989,
+        "max_deg": 3.2747018670338988
+      },
+      "max_db": 1.1117763144645674,
+      "max_deg": 4.487291205718918
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0940829124561229,
+        "max_deg": 4.02135384597741
+      },
+      "max_db": 1.1466729241726017,
+      "max_deg": 4.160096455640449
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0759659394517769,
+        "max_deg": 3.9794194212731093
+      },
+      "max_db": 1.5091273888082295,
+      "max_deg": 5.418617500035415
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3068483531974588,
+        "max_deg": 4.562307839328886
+      },
+      "max_db": 1.5527726942545557,
+      "max_deg": 5.2496899472677505
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2884783331524507,
+        "max_deg": 4.518820185479888
+      },
+      "max_db": 1.9354621870609994,
+      "max_deg": 6.4793404429244745
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4256900556486529,
+        "max_deg": 1.7023985149627496
+      },
+      "max_db": 0.5360288358604817,
+      "max_deg": 1.4924681547583392
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45280132481414737,
+        "max_deg": 1.6402787187959729
+      },
+      "max_db": 0.5609566524923025,
+      "max_deg": 2.5217856789995636
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41305926445225566,
+        "max_deg": 1.786061650737329
+      },
+      "max_db": 0.47010212014559244,
+      "max_deg": 1.4931461760605802
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43443996813165525,
+        "max_deg": 1.7414908317978701
+      },
+      "max_db": 0.49620176170395164,
+      "max_deg": 2.668749439550983
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3901498456662218,
+        "max_deg": 1.8962438355329487
+      },
+      "max_db": 0.39326553552023635,
+      "max_deg": 1.6809096886542017
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4055955011885185,
+        "max_deg": 1.8670031027526501
+      },
+      "max_db": 0.4219203441989227,
+      "max_deg": 2.908740579017287
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3594135344692601,
+        "max_deg": 2.0310153432130957
+      },
+      "max_db": 0.31148598876954603,
+      "max_deg": 1.9622110967930015
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.36961175404486296,
+        "max_deg": 2.0137851534898035
+      },
+      "max_db": 0.5258690771419041,
+      "max_deg": 3.233013495165158
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3209931078860727,
+        "max_deg": 2.1930382801797617
+      },
+      "max_db": 0.4397334725160837,
+      "max_deg": 2.3487219204210357
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32729825291186837,
+        "max_deg": 2.1844848732051045
+      },
+      "max_db": 0.6840476436724351,
+      "max_deg": 3.6390884419972713
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46806831716574204,
+        "max_deg": 2.583898927824365
+      },
+      "max_db": 0.8406237055174592,
+      "max_deg": 3.326542403948595
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46745408315472964,
+        "max_deg": 2.5802645745911725
+      },
+      "max_db": 1.4821921036341312,
+      "max_deg": 4.853821148869177
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "pchip",
+      "max_db": 0.6296090300790785,
+      "max_deg": 2.6649387840185317
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.637989093315861,
+        "max_deg": 13.758626389435623
+      },
+      "max_db": 0.6243604636914988,
+      "max_deg": 1.773364819213947
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.452386127706994,
+        "max_deg": 1.52476897631625
+      },
+      "max_db": 0.644789975325073,
+      "max_deg": 2.462883462474718
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33616652161314686,
+        "max_deg": 1.9967093132837037
+      },
+      "max_db": 0.43321260578388354,
+      "max_deg": 1.7236055391217087
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34914717721941874,
+        "max_deg": 1.9706463844362168
+      },
+      "max_db": 0.4611047987097625,
+      "max_deg": 2.933971066746714
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4126213890350523,
+        "max_deg": 2.4240452136587782
+      },
+      "max_db": 0.325750633616187,
+      "max_deg": 2.119546396904151
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4118764497399985,
+        "max_deg": 2.418854848989152
+      },
+      "max_db": 0.8049540924462367,
+      "max_deg": 3.604767345945028
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6108480834710865,
+        "max_deg": 2.875441886150371
+      },
+      "max_db": 0.5433307384097746,
+      "max_deg": 2.5939036250737186
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6063307380751273,
+        "max_deg": 2.864923809256394
+      },
+      "max_db": 0.9512652963909013,
+      "max_deg": 4.187479781812454
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7936768355893277,
+        "max_deg": 3.2922934921173246
+      },
+      "max_db": 0.749024066368993,
+      "max_deg": 3.1045539808552385
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7831680015579421,
+        "max_deg": 3.270194423284963
+      },
+      "max_db": 1.1121296990061977,
+      "max_deg": 4.481987600852484
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0929574039155594,
+        "max_deg": 4.016009720690925
+      },
+      "max_db": 1.1472971259531475,
+      "max_deg": 4.151604427945885
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0749113384877604,
+        "max_deg": 3.9747093615105373
+      },
+      "max_db": 1.5088401646751066,
+      "max_deg": 5.39364689625176
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.30571379138049,
+        "max_deg": 4.569318659075666
+      },
+      "max_db": 1.5533332216746556,
+      "max_deg": 5.248340970769236
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2874050384650846,
+        "max_deg": 4.524624465556706
+      },
+      "max_db": 1.9350741780228706,
+      "max_deg": 6.471137129147514
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4256872341018153,
+        "max_deg": 2.694048178234289
+      },
+      "max_db": 0.5352751558389575,
+      "max_deg": 1.5283752646568625
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.452272196508569,
+        "max_deg": 1.6466458269209858
+      },
+      "max_db": 0.5593615631846035,
+      "max_deg": 2.518403106473297
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4135481924514077,
+        "max_deg": 1.7900489489666307
+      },
+      "max_db": 0.4693323676639547,
+      "max_deg": 1.4866444292681649
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4345638646225606,
+        "max_deg": 1.7474008725837888
+      },
+      "max_db": 0.49535547036677074,
+      "max_deg": 2.675735028075129
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.39061421261022694,
+        "max_deg": 1.8996905998247249
+      },
+      "max_db": 0.3931531308394057,
+      "max_deg": 1.675818157783999
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4057898544853238,
+        "max_deg": 1.8722230300309362
+      },
+      "max_db": 0.4196636804588291,
+      "max_deg": 2.9119135746490956
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.36058162856772924,
+        "max_deg": 2.0382888289937937
+      },
+      "max_db": 0.30800175761867443,
+      "max_deg": 1.9583473907894218
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.37084929437818104,
+        "max_deg": 2.0205057120459116
+      },
+      "max_db": 0.5259320790137576,
+      "max_deg": 3.226497686054331
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32288049576762134,
+        "max_deg": 2.1990228416472113
+      },
+      "max_db": 0.4403989549881011,
+      "max_deg": 2.3288899644844063
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32906868395906674,
+        "max_deg": 2.1897400520632835
+      },
+      "max_db": 0.6840033305857597,
+      "max_deg": 3.639648874584817
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4671260977292768,
+        "max_deg": 2.5811828170176336
+      },
+      "max_db": 0.8413114588171035,
+      "max_deg": 3.307901284368259
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.466461595281758,
+        "max_deg": 2.5776842309883023
+      },
+      "max_db": 1.4828604218437422,
+      "max_deg": 4.850676033445876
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "pchip",
+      "max_db": 0.6296843401604941,
+      "max_deg": 2.685935160879988
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.6347525542873207,
+        "max_deg": 13.696368490099688
+      },
+      "max_db": 0.6242370006957021,
+      "max_deg": 1.772039316161046
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45292402577372837,
+        "max_deg": 1.5246938679890853
+      },
+      "max_db": 0.6510137723131155,
+      "max_deg": 2.464691998866663
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33669320595866387,
+        "max_deg": 3.892444825634592
+      },
+      "max_db": 0.4271488384443372,
+      "max_deg": 1.7415635512580108
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3497895272915832,
+        "max_deg": 1.976969832090438
+      },
+      "max_db": 0.46115565327785546,
+      "max_deg": 2.9370342196566592
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41313467105248614,
+        "max_deg": 2.437244459854709
+      },
+      "max_db": 0.3266036902237252,
+      "max_deg": 2.1446616710075372
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4122515342859876,
+        "max_deg": 2.430328931518745
+      },
+      "max_db": 0.8091919503757304,
+      "max_deg": 3.6203299133070486
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6114290198302037,
+        "max_deg": 2.881631932976003
+      },
+      "max_db": 0.5441067671579681,
+      "max_deg": 2.60982236808529
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6067648459069532,
+        "max_deg": 2.8709099203707082
+      },
+      "max_db": 0.9507284482557988,
+      "max_deg": 4.211010826350534
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7943077851401261,
+        "max_deg": 3.300794885275372
+      },
+      "max_db": 0.7497107090138373,
+      "max_deg": 3.117369070841241
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7836553952249663,
+        "max_deg": 3.2786281056631013
+      },
+      "max_db": 1.1122171379494938,
+      "max_deg": 4.5036403758750625
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0936509617207393,
+        "max_deg": 4.031641249331369
+      },
+      "max_db": 1.14782636563088,
+      "max_deg": 4.160288677704106
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0754865126384636,
+        "max_deg": 3.9913463736478683
+      },
+      "max_db": 1.5090344813754717,
+      "max_deg": 5.413892119661697
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.30644055680079,
+        "max_deg": 4.57037678208223
+      },
+      "max_db": 1.553800304400571,
+      "max_deg": 5.268300523371226
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2880444244169242,
+        "max_deg": 4.526317219222166
+      },
+      "max_db": 1.9354195796440565,
+      "max_deg": 6.484066305825783
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.4185195903184742,
+        "max_deg": 11.022646173517083
+      },
+      "max_db": 0.5349514950289713,
+      "max_deg": 1.528268297429067
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45345249838405166,
+        "max_deg": 1.6461101432496648
+      },
+      "max_db": 0.5641806503899358,
+      "max_deg": 2.5315270131392444
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4156155097157924,
+        "max_deg": 1.8591370416576907
+      },
+      "max_db": 0.4661290414703172,
+      "max_deg": 1.4978565387558678
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43648447391339545,
+        "max_deg": 1.7445340349933076
+      },
+      "max_db": 0.4972449209238358,
+      "max_deg": 2.680566961571819
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3935627865956065,
+        "max_deg": 1.903411606517785
+      },
+      "max_db": 0.38726010047528237,
+      "max_deg": 1.6934901718162623
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.408699396126235,
+        "max_deg": 1.8729004111162313
+      },
+      "max_db": 0.4188280847112299,
+      "max_deg": 2.915845942716843
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.36136624786316873,
+        "max_deg": 2.0442780970860728
+      },
+      "max_db": 0.30148954733351324,
+      "max_deg": 1.9867886629636744
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.37167937269008494,
+        "max_deg": 2.026618716852995
+      },
+      "max_db": 0.5261952307712713,
+      "max_deg": 3.2432986491440774
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3236645748915009,
+        "max_deg": 2.2075891495833866
+      },
+      "max_db": 0.4412020026382029,
+      "max_deg": 2.354684352548859
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3297873293911212,
+        "max_deg": 2.1986580100667132
+      },
+      "max_db": 0.6842851395154809,
+      "max_deg": 3.6565550960382103
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46767608523209664,
+        "max_deg": 2.5966797476123835
+      },
+      "max_db": 0.8419933552804151,
+      "max_deg": 3.3224383514591134
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4668588117118319,
+        "max_deg": 2.592768073016747
+      },
+      "max_db": 1.482558109390921,
+      "max_deg": 4.865890764584914
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "pchip",
+      "max_db": 0.6309237263187466,
+      "max_deg": 2.685325412816138
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.612618582793686,
+        "max_deg": 13.489101147518454
+      },
+      "max_db": 0.6217392970576506,
+      "max_deg": 1.7796779272020047
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4547317270901706,
+        "max_deg": 1.5272734261772158
+      },
+      "max_db": 0.6443882796221495,
+      "max_deg": 2.4771180266747943
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3364161769072563,
+        "max_deg": 3.8535745534231847
+      },
+      "max_db": 0.4265199802189885,
+      "max_deg": 1.7437585717268538
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34970041929366363,
+        "max_deg": 1.9835423765279794
+      },
+      "max_db": 0.45807778620051137,
+      "max_deg": 2.961566856757057
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41381412362311454,
+        "max_deg": 2.4542101713817597
+      },
+      "max_db": 0.3279059104455455,
+      "max_deg": 2.1398936293864126
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41293032978495015,
+        "max_deg": 2.4466665407835015
+      },
+      "max_db": 0.8377157473687852,
+      "max_deg": 3.640904618756334
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6120513154472502,
+        "max_deg": 2.8913365339579324
+      },
+      "max_db": 0.5454270792982747,
+      "max_deg": 2.6256414550226737
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6075534400557342,
+        "max_deg": 2.879896324306582
+      },
+      "max_db": 0.9561501853414657,
+      "max_deg": 4.203502669412266
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7950136989837066,
+        "max_deg": 3.308708250638102
+      },
+      "max_db": 0.7509943982215306,
+      "max_deg": 3.129554961055087
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7845423576877306,
+        "max_deg": 3.2865540132358038
+      },
+      "max_db": 1.116013264749755,
+      "max_deg": 4.5059578186281435
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.094540010085117,
+        "max_deg": 4.04377370295126
+      },
+      "max_db": 1.1491666616984282,
+      "max_deg": 4.165664510544777
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0765344963486128,
+        "max_deg": 4.002549679498177
+      },
+      "max_db": 1.5121606621884678,
+      "max_deg": 5.433214614209364
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.307487501965806,
+        "max_deg": 4.58637657264374
+      },
+      "max_db": 1.5554174409467096,
+      "max_deg": 5.236211686663253
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2892097729299499,
+        "max_deg": 4.5406493625896935
+      },
+      "max_db": 1.9382175440978486,
+      "max_deg": 6.49995352263653
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.4867140703204138,
+        "max_deg": 11.432305629405512
+      },
+      "max_db": 0.5322615789057834,
+      "max_deg": 1.5364941823395017
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4548950814319205,
+        "max_deg": 1.6500307857668872
+      },
+      "max_db": 0.5575270549968808,
+      "max_deg": 2.5492642865441204
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.416284219224353,
+        "max_deg": 1.8468414811976441
+      },
+      "max_db": 0.46532043229123904,
+      "max_deg": 1.510744374551615
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4377150398385343,
+        "max_deg": 1.7507438492557441
+      },
+      "max_db": 0.4917294795528088,
+      "max_deg": 2.706843809853954
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.39404128949934325,
+        "max_deg": 1.9084594054162336
+      },
+      "max_db": 0.38666484587024424,
+      "max_deg": 1.6949059649817482
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4096329885248916,
+        "max_deg": 1.8788007209371984
+      },
+      "max_db": 0.41761661138958606,
+      "max_deg": 2.935617890085716
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3615761321530509,
+        "max_deg": 2.0502003345642232
+      },
+      "max_db": 0.3024278722837526,
+      "max_deg": 1.974392953510432
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3718618506721999,
+        "max_deg": 2.033320020494858
+      },
+      "max_db": 0.5272290520810542,
+      "max_deg": 3.262808237172001
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32158278501564824,
+        "max_deg": 2.2177114191442397
+      },
+      "max_db": 0.4425113636319208,
+      "max_deg": 2.3602455952076378
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3277645501217791,
+        "max_deg": 2.2062697703523004
+      },
+      "max_db": 0.6853165707857177,
+      "max_deg": 3.6758024278158024
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46834202455853713,
+        "max_deg": 2.612723375318986
+      },
+      "max_db": 0.8433404673177363,
+      "max_deg": 3.336777033912973
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4675807101617212,
+        "max_deg": 2.6078359033000105
+      },
+      "max_db": 1.4858652727848773,
+      "max_deg": 4.883886087421787
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "pchip",
+      "max_db": 0.6307478954545513,
+      "max_deg": 2.683712149182362
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.6848737277769184,
+        "max_deg": 13.597513445287133
+      },
+      "max_db": 0.6216493324819802,
+      "max_deg": 1.7771146075994684
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4521304478283406,
+        "max_deg": 1.5331371793825823
+      },
+      "max_db": 0.6447903649320054,
+      "max_deg": 2.4753670394352985
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.4166997835528448,
+        "max_deg": 10.657626675287567
+      },
+      "max_db": 0.42763369082612934,
+      "max_deg": 1.7503100439554504
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34820647797383336,
+        "max_deg": 1.9827606915999916
+      },
+      "max_db": 0.45891223418604077,
+      "max_deg": 2.972491002601394
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41675824598278405,
+        "max_deg": 2.4581705743694613
+      },
+      "max_db": 0.3276998470322289,
+      "max_deg": 2.127115915139182
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41588523493638,
+        "max_deg": 2.4506615117456128
+      },
+      "max_db": 0.8496619935195928,
+      "max_deg": 3.6526293614503857
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6154551004059368,
+        "max_deg": 2.9057447064035875
+      },
+      "max_db": 0.5454801900594002,
+      "max_deg": 2.5926702294421795
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6105866250467951,
+        "max_deg": 2.89480956602513
+      },
+      "max_db": 0.9545178984030451,
+      "max_deg": 4.223323359185481
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7985771614464481,
+        "max_deg": 3.3138273608800524
+      },
+      "max_db": 0.7513688636240079,
+      "max_deg": 3.091898826757692
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7876280235247236,
+        "max_deg": 3.291909159796537
+      },
+      "max_db": 1.1140684993940344,
+      "max_deg": 4.497910084501879
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0981478804900406,
+        "max_deg": 4.051572153958385
+      },
+      "max_db": 1.150001657528841,
+      "max_deg": 4.14595421483282
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0796768935471146,
+        "max_deg": 4.009093383655802
+      },
+      "max_db": 1.5112203911917765,
+      "max_deg": 5.398561901426353
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3110119036876597,
+        "max_deg": 4.585289502633675
+      },
+      "max_db": 1.556360960814622,
+      "max_deg": 5.240689708453689
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2923751966284973,
+        "max_deg": 4.541315705456446
+      },
+      "max_db": 1.9375842787219322,
+      "max_deg": 6.462085913661577
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.6482798789771416,
+        "max_deg": 11.411519302545488
+      },
+      "max_db": 0.5324796097092016,
+      "max_deg": 1.5315853987783006
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4517600181801955,
+        "max_deg": 1.6554144538095394
+      },
+      "max_db": 0.5574868947054583,
+      "max_deg": 2.541348604751511
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.2888467377102661,
+        "max_deg": 9.406768079023903
+      },
+      "max_db": 0.4644772474579245,
+      "max_deg": 1.5205121199357343
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43425652945625315,
+        "max_deg": 1.7570800726598157
+      },
+      "max_db": 0.4936077817670064,
+      "max_deg": 2.7090826996323427
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.39079106368664196,
+        "max_deg": 1.914400880980828
+      },
+      "max_db": 0.3875349722812668,
+      "max_deg": 1.7016897766502344
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4062902232060494,
+        "max_deg": 1.88450314285771
+      },
+      "max_db": 0.41662530831418654,
+      "max_deg": 2.950349953452218
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.35946079047160295,
+        "max_deg": 2.051259188465069
+      },
+      "max_db": 0.3025441321392333,
+      "max_deg": 1.969117125955026
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.36988774158078114,
+        "max_deg": 2.033497415341069
+      },
+      "max_db": 0.5272917388004956,
+      "max_deg": 3.262925021449984
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32167899781371745,
+        "max_deg": 2.2139669657044134
+      },
+      "max_db": 0.44251698146362656,
+      "max_deg": 2.333179669080879
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3279903183322663,
+        "max_deg": 2.202657451241997
+      },
+      "max_db": 0.6854857347565659,
+      "max_deg": 3.6543945601107914
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.47146197788855904,
+        "max_deg": 2.618674806600514
+      },
+      "max_db": 0.8437677108171637,
+      "max_deg": 3.2992473951367844
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.47062787139717477,
+        "max_deg": 2.614448061156173
+      },
+      "max_db": 1.4837951892992334,
+      "max_deg": 4.8751218885023055
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "pchip",
+      "max_db": 0.6325850352451803,
+      "max_deg": 2.668638610692267
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.713535741067894,
+        "max_deg": 13.8930473216821
+      },
+      "max_db": 0.6223490244442929,
+      "max_deg": 1.7815556154075203
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45396971148562215,
+        "max_deg": 1.5444716546723916
+      },
+      "max_db": 0.6451105418168661,
+      "max_deg": 2.481002409123483
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.5079044051894728,
+        "max_deg": 10.679465786777723
+      },
+      "max_db": 0.4266660358525543,
+      "max_deg": 1.7252576023530672
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.35007417122233286,
+        "max_deg": 1.9813903255698186
+      },
+      "max_db": 0.4596825643527729,
+      "max_deg": 2.945761296961504
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.907144446870876,
+        "max_deg": 10.616825577814131
+      },
+      "max_db": 0.3283123426684974,
+      "max_deg": 2.1200303951527504
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41447482831346577,
+        "max_deg": 2.431720405796497
+      },
+      "max_db": 0.8318299696868958,
+      "max_deg": 3.6179343397171597
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.61351873921289,
+        "max_deg": 2.8894469582412188
+      },
+      "max_db": 0.5458420852189503,
+      "max_deg": 2.5991041327407647
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.60888405725703,
+        "max_deg": 2.8785330465184162
+      },
+      "max_db": 0.9566304488269208,
+      "max_deg": 4.208108850480505
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.796359688095762,
+        "max_deg": 3.3081467047618256
+      },
+      "max_db": 0.7514613427989505,
+      "max_deg": 3.102020495959971
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7856578097179561,
+        "max_deg": 3.286165277906357
+      },
+      "max_db": 1.1143511635189127,
+      "max_deg": 4.4903135447659395
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0955051343025888,
+        "max_deg": 4.040216638796561
+      },
+      "max_db": 1.1496676735474693,
+      "max_deg": 4.16112687765235
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0772590457206537,
+        "max_deg": 3.9986147232284592
+      },
+      "max_db": 1.511586412281483,
+      "max_deg": 5.41223579932916
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3080860050058591,
+        "max_deg": 4.582240062661064
+      },
+      "max_db": 1.5557844425130507,
+      "max_deg": 5.249260180598583
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2896253403123947,
+        "max_deg": 4.538773660426614
+      },
+      "max_db": 1.9380342606918255,
+      "max_deg": 6.475793659424727
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.7161630739139313,
+        "max_deg": 12.059142698713611
+      },
+      "max_db": 0.5329195151706575,
+      "max_deg": 1.5359581621240286
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4536393598838165,
+        "max_deg": 1.665865456861005
+      },
+      "max_db": 0.5583828347329133,
+      "max_deg": 2.537486010593686
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.4734385574851037,
+        "max_deg": 10.055394777114179
+      },
+      "max_db": 0.4652025490080069,
+      "max_deg": 1.4934025389833356
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43565863061196597,
+        "max_deg": 1.7635227119131427
+      },
+      "max_db": 0.4940841097331495,
+      "max_deg": 2.687796803124098
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.2822719819127006,
+        "max_deg": 9.03318097822157
+      },
+      "max_db": 0.3865076439199441,
+      "max_deg": 1.6752207918990858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4065280315685459,
+        "max_deg": 1.8840077532542898
+      },
+      "max_db": 0.4180304811469338,
+      "max_deg": 2.9173373492392414
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3697909477593575,
+        "max_deg": 8.189373687427988
+      },
+      "max_db": 0.30233935054474975,
+      "max_deg": 1.9590430710411826
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.37174115699340116,
+        "max_deg": 2.0322177763890243
+      },
+      "max_db": 0.5288325692771553,
+      "max_deg": 3.230262112969133
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7496411130659575,
+        "max_deg": 3.608966173773664
+      },
+      "max_db": 0.4428821129747744,
+      "max_deg": 2.3342665503572197
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3306936552967741,
+        "max_deg": 2.199600778000449
+      },
+      "max_db": 0.6867801054770577,
+      "max_deg": 3.645962423215359
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46974209198066585,
+        "max_deg": 2.598679633498887
+      },
+      "max_db": 0.8438435183336235,
+      "max_deg": 3.306988827643011
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4691132655115272,
+        "max_deg": 2.594416827182957
+      },
+      "max_db": 1.4853661493774453,
+      "max_deg": 4.8712447709504705
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "pchip",
+      "max_db": 0.629851284849512,
+      "max_deg": 2.6630240632696953
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.8498721614500964,
+        "max_deg": 14.940215681667468
+      },
+      "max_db": 0.6229253968007122,
+      "max_deg": 1.8172271867533272
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45115215956713406,
+        "max_deg": 1.5152845199812985
+      },
+      "max_db": 0.6470354184129977,
+      "max_deg": 2.462260261958099
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3346928334897076,
+        "max_deg": 2.4959712701395027
+      },
+      "max_db": 0.42907116941790213,
+      "max_deg": 1.7217733693205237
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3477734497947301,
+        "max_deg": 1.9695910192177268
+      },
+      "max_db": 0.45919380845823415,
+      "max_deg": 2.9283330753287014
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41309974117793136,
+        "max_deg": 2.423941120528144
+      },
+      "max_db": 0.32629999384113684,
+      "max_deg": 2.1148477987192082
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41237378077761544,
+        "max_deg": 2.4178452776967125
+      },
+      "max_db": 0.8116076056234561,
+      "max_deg": 3.598856080667492
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6114560589698766,
+        "max_deg": 2.865954565226722
+      },
+      "max_db": 0.5439010474548511,
+      "max_deg": 2.5933066150561497
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6069019646687341,
+        "max_deg": 2.8560509762890836
+      },
+      "max_db": 0.9507028353481342,
+      "max_deg": 4.18208895227378
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.794378787941223,
+        "max_deg": 3.295896163117274
+      },
+      "max_db": 0.749631530329453,
+      "max_deg": 3.1037959627918075
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7838057610537003,
+        "max_deg": 3.273535159401596
+      },
+      "max_db": 1.1129982675111187,
+      "max_deg": 4.4924166185899415
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0937785979963424,
+        "max_deg": 4.018737851166495
+      },
+      "max_db": 1.1480062979556722,
+      "max_deg": 4.163796056362413
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.07565844904991,
+        "max_deg": 3.976396727592847
+      },
+      "max_db": 1.5100221477008924,
+      "max_deg": 5.398694750501613
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3066018831073167,
+        "max_deg": 4.5662964728915325
+      },
+      "max_db": 1.5541675080196569,
+      "max_deg": 5.245601732864233
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2882320280087844,
+        "max_deg": 4.522381616002512
+      },
+      "max_db": 1.936261144196616,
+      "max_deg": 6.466912350618387
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.42403801824563847,
+        "max_deg": 5.466448174785586
+      },
+      "max_db": 0.5331606512034247,
+      "max_deg": 1.5719149020853156
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45051080452625103,
+        "max_deg": 1.6374033306851437
+      },
+      "max_db": 0.5586371698399083,
+      "max_deg": 2.5263155974214477
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41192980672875923,
+        "max_deg": 1.782307174162491
+      },
+      "max_db": 0.4664822038224354,
+      "max_deg": 1.4854055961665151
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43288966803783474,
+        "max_deg": 1.7370282772036063
+      },
+      "max_db": 0.4939810275942513,
+      "max_deg": 2.6745845306786458
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3899768801840378,
+        "max_deg": 1.8966191700711916
+      },
+      "max_db": 0.3895828265827572,
+      "max_deg": 1.672733795546538
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.40539123119130727,
+        "max_deg": 1.865967862110321
+      },
+      "max_db": 0.4186613737325857,
+      "max_deg": 2.9074583324473435
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3593038624562548,
+        "max_deg": 2.0370301485811426
+      },
+      "max_db": 0.3057048109897233,
+      "max_deg": 1.957736940781436
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3696177870770616,
+        "max_deg": 2.0190807154496184
+      },
+      "max_db": 0.526412065656222,
+      "max_deg": 3.228297648384297
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32054452888639196,
+        "max_deg": 2.1997699633654695
+      },
+      "max_db": 0.4409434950146025,
+      "max_deg": 2.325006575584494
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3266091048005769,
+        "max_deg": 2.190440859588606
+      },
+      "max_db": 0.6845912581352696,
+      "max_deg": 3.636390953069555
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46764873376738963,
+        "max_deg": 2.582201701143253
+      },
+      "max_db": 0.8419514001182032,
+      "max_deg": 3.311624928301639
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46698821919897004,
+        "max_deg": 2.5786624230757536
+      },
+      "max_db": 1.4817028253786748,
+      "max_deg": 4.839485348517525
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "pchip",
+      "max_db": 0.6288851147856843,
+      "max_deg": 2.667212663380531
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41840896992732224,
+        "max_deg": 7.92664830445365
+      },
+      "max_db": 0.6289479816849325,
+      "max_deg": 1.6776124971087782
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45278365341946286,
+        "max_deg": 1.5159683272949511
+      },
+      "max_db": 0.6445432141408508,
+      "max_deg": 2.468164394253621
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33611715762445343,
+        "max_deg": 1.990656026452554
+      },
+      "max_db": 0.4354743512455606,
+      "max_deg": 1.7362548601561103
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.349392078092423,
+        "max_deg": 1.9637179608468787
+      },
+      "max_db": 0.4620137369838766,
+      "max_deg": 2.9347348739444423
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.412554857934999,
+        "max_deg": 2.4237730187666955
+      },
+      "max_db": 0.3254686062510945,
+      "max_deg": 2.116515351134036
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41175421922892924,
+        "max_deg": 2.4170591376573833
+      },
+      "max_db": 0.8044978661345864,
+      "max_deg": 3.6070768164123983
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6107557005462828,
+        "max_deg": 2.867724547463354
+      },
+      "max_db": 0.5430373949123761,
+      "max_deg": 2.5854247365230814
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6061817295350138,
+        "max_deg": 2.8569427068913194
+      },
+      "max_db": 0.9499713475618345,
+      "max_deg": 4.193791966895397
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7935536835644601,
+        "max_deg": 3.2883189225258658
+      },
+      "max_db": 0.7487214780676233,
+      "max_deg": 3.108134305131947
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7829943369319164,
+        "max_deg": 3.2653529021591616
+      },
+      "max_db": 1.111836088322161,
+      "max_deg": 4.486114035782591
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0927762620394694,
+        "max_deg": 4.018371881744845
+      },
+      "max_db": 1.1470142321816175,
+      "max_deg": 4.166757867163881
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0746962462921592,
+        "max_deg": 3.977896416577759
+      },
+      "max_db": 1.5088308517043112,
+      "max_deg": 5.3927962213526675
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3054887513452917,
+        "max_deg": 4.562127138039723
+      },
+      "max_db": 1.5531247208151755,
+      "max_deg": 5.2507266298297335
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2871591175311288,
+        "max_deg": 4.517841578891409
+      },
+      "max_db": 1.935111123073348,
+      "max_deg": 6.46830026404099
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4250545689254995,
+        "max_deg": 1.7056579189902248
+      },
+      "max_db": 0.5386127030269077,
+      "max_deg": 1.4772638012270967
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45215024313089136,
+        "max_deg": 1.6373567238807811
+      },
+      "max_db": 0.5578974238284843,
+      "max_deg": 2.536452739633024
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41267127391037695,
+        "max_deg": 1.7834310753348281
+      },
+      "max_db": 0.4727273879537272,
+      "max_deg": 1.4965667037539006
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.433847030130066,
+        "max_deg": 1.7388195265709285
+      },
+      "max_db": 0.49468469984435925,
+      "max_deg": 2.685033656654929
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.39167417586112313,
+        "max_deg": 1.8940132751726817
+      },
+      "max_db": 0.39514311032668953,
+      "max_deg": 1.687734173021981
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.407233587474419,
+        "max_deg": 1.8649962170254852
+      },
+      "max_db": 0.4224599919603706,
+      "max_deg": 2.917288607017324
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.36090874639302556,
+        "max_deg": 2.0309378899088486
+      },
+      "max_db": 0.3114348647740388,
+      "max_deg": 1.9639864229759658
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3713212363552731,
+        "max_deg": 2.0126101554838836
+      },
+      "max_db": 0.5256189516058916,
+      "max_deg": 3.2363111119667276
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3214353462805078,
+        "max_deg": 2.195868201579507
+      },
+      "max_db": 0.44009231067109345,
+      "max_deg": 2.3242752090201053
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32762969375964357,
+        "max_deg": 2.186392650998921
+      },
+      "max_db": 0.6836869510301662,
+      "max_deg": 3.6428931729848664
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46705847383732396,
+        "max_deg": 2.58057661864248
+      },
+      "max_db": 0.8410405627666602,
+      "max_deg": 3.3188457632278956
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46633036719274035,
+        "max_deg": 2.5777724286825476
+      },
+      "max_db": 1.4810576182255213,
+      "max_deg": 4.847240745969216
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "pchip",
+      "max_db": 0.6303648216581172,
+      "max_deg": 2.666898567749939
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.6361247024015437,
+        "max_deg": 13.566264244589318
+      },
+      "max_db": 0.627949047090104,
+      "max_deg": 1.7704456938470705
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4515071348928668,
+        "max_deg": 1.5162932094673087
+      },
+      "max_db": 0.6462929280628953,
+      "max_deg": 2.4580839715515435
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33540450112479303,
+        "max_deg": 1.99248959991058
+      },
+      "max_db": 0.43400225062899567,
+      "max_deg": 1.7285023242316082
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34831971095827674,
+        "max_deg": 1.96522453414966
+      },
+      "max_db": 0.4632517329095564,
+      "max_deg": 2.9264935118134736
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4116730058806668,
+        "max_deg": 2.427943449729921
+      },
+      "max_db": 0.3259963609317672,
+      "max_deg": 2.123327267267533
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4108660732902494,
+        "max_deg": 2.422828815864136
+      },
+      "max_db": 0.8005680645435155,
+      "max_deg": 3.6004343462220834
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6097278186612516,
+        "max_deg": 2.871504868231093
+      },
+      "max_db": 0.5436109582852631,
+      "max_deg": 2.5956178667448477
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6053019232385266,
+        "max_deg": 2.8607564930668348
+      },
+      "max_db": 0.9502714104085412,
+      "max_deg": 4.184184327409255
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7925999276572926,
+        "max_deg": 3.295154782643779
+      },
+      "max_db": 0.7493697818466065,
+      "max_deg": 3.0944249665530017
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7822151931994983,
+        "max_deg": 3.2726215950707482
+      },
+      "max_db": 1.1123811444970442,
+      "max_deg": 4.49073556664656
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0920353830052072,
+        "max_deg": 4.019258988390703
+      },
+      "max_db": 1.147773130545374,
+      "max_deg": 4.1474857774932
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0741015582035238,
+        "max_deg": 3.9782497707182447
+      },
+      "max_db": 1.509437802807922,
+      "max_deg": 5.40190754524689
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3049382089070285,
+        "max_deg": 4.563146186280813
+      },
+      "max_db": 1.5539017815052296,
+      "max_deg": 5.237540163380302
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2867110923061973,
+        "max_deg": 4.519515682034584
+      },
+      "max_db": 1.9356323307381573,
+      "max_deg": 6.464032888583315
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4250016546334198,
+        "max_deg": 2.703903246021326
+      },
+      "max_db": 0.5377005388312049,
+      "max_deg": 1.5261764241603495
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4513856023407088,
+        "max_deg": 1.6375115866763768
+      },
+      "max_db": 0.5599489330162246,
+      "max_deg": 2.517403704369403
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4131087441820509,
+        "max_deg": 1.7804322454246058
+      },
+      "max_db": 0.4714457397354559,
+      "max_deg": 1.4881315405525914
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4342075607313961,
+        "max_deg": 1.7360181863713804
+      },
+      "max_db": 0.4958423652628937,
+      "max_deg": 2.669575637159877
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.39086333774145837,
+        "max_deg": 1.8916362772078903
+      },
+      "max_db": 0.39357568885370686,
+      "max_deg": 1.6797974109118754
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.406338543786703,
+        "max_deg": 1.8628072723133215
+      },
+      "max_db": 0.422566357051827,
+      "max_deg": 2.906294975704349
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3600637436101117,
+        "max_deg": 2.0324621392318494
+      },
+      "max_db": 0.30797016627818075,
+      "max_deg": 1.9661697401466303
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3701857591259495,
+        "max_deg": 2.0143846617398538
+      },
+      "max_db": 0.5267313305149711,
+      "max_deg": 3.232163121357689
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.320916145767248,
+        "max_deg": 2.198191841637493
+      },
+      "max_db": 0.44070128029309785,
+      "max_deg": 2.330732796094976
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3270062101934885,
+        "max_deg": 2.1886883836074618
+      },
+      "max_db": 0.6850808759988987,
+      "max_deg": 3.643443295129799
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46612425047113415,
+        "max_deg": 2.585419268282281
+      },
+      "max_db": 0.8416484504644178,
+      "max_deg": 3.300314767950788
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46539373084387725,
+        "max_deg": 2.583008738940651
+      },
+      "max_db": 1.4807789044937472,
+      "max_deg": 4.85126680098247
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "pchip",
+      "max_db": 0.6296479362442937,
+      "max_deg": 2.678469668732896
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.6270872999171346,
+        "max_deg": 13.595462770473391
+      },
+      "max_db": 0.626718393244664,
+      "max_deg": 1.772990783592974
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4531005077943111,
+        "max_deg": 1.5296583228382539
+      },
+      "max_db": 0.6501615225484592,
+      "max_deg": 2.465777230684638
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33699527147662234,
+        "max_deg": 3.7691109004595336
+      },
+      "max_db": 0.42640538908575465,
+      "max_deg": 1.7425620171040133
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3503796340470313,
+        "max_deg": 1.9753603697165223
+      },
+      "max_db": 0.4639066197050131,
+      "max_deg": 2.938499042338794
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41514614091496105,
+        "max_deg": 2.4353503743313727
+      },
+      "max_db": 0.326454826269684,
+      "max_deg": 2.135378470959677
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.41453246188900794,
+        "max_deg": 2.428527071806828
+      },
+      "max_db": 0.8424954930217082,
+      "max_deg": 3.6129894105888565
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.613717201048468,
+        "max_deg": 2.878143162707773
+      },
+      "max_db": 0.5440030120513151,
+      "max_deg": 2.6094171266178794
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6091369619935804,
+        "max_deg": 2.867317663670559
+      },
+      "max_db": 0.9503112429470422,
+      "max_deg": 4.20274406989046
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7967628050569525,
+        "max_deg": 3.308481485041684
+      },
+      "max_db": 0.7496623533661009,
+      "max_deg": 3.1070016887851493
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7860970217875536,
+        "max_deg": 3.2844214471111894
+      },
+      "max_db": 1.112127185674914,
+      "max_deg": 4.508798459171261
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0962630850542399,
+        "max_deg": 4.036142451547504
+      },
+      "max_db": 1.14791300313109,
+      "max_deg": 4.1619783217768616
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0780218057174598,
+        "max_deg": 3.9942004801464424
+      },
+      "max_db": 1.5093984666096691,
+      "max_deg": 5.410731361330153
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3091057898569236,
+        "max_deg": 4.569129684978216
+      },
+      "max_db": 1.5539957968848501,
+      "max_deg": 5.265417320675166
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2906353855234993,
+        "max_deg": 4.5258996925059565
+      },
+      "max_db": 1.9357427373175833,
+      "max_deg": 6.4758924051676585
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3586684573815688,
+        "max_deg": 11.2686555287576
+      },
+      "max_db": 0.5372867077199144,
+      "max_deg": 1.528993826507274
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45246086911588485,
+        "max_deg": 1.653394669950283
+      },
+      "max_db": 0.5635638728721005,
+      "max_deg": 2.5336176807326094
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4138652282236742,
+        "max_deg": 1.829275114356951
+      },
+      "max_db": 0.46873124569110536,
+      "max_deg": 1.5039390961322867
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4350366765219956,
+        "max_deg": 1.7545586174883843
+      },
+      "max_db": 0.49896562353666896,
+      "max_deg": 2.682329112365663
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.39242586925346834,
+        "max_deg": 1.9084821518134616
+      },
+      "max_db": 0.3865836233863835,
+      "max_deg": 1.6910478314352861
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4081616569629027,
+        "max_deg": 1.8798902119816603
+      },
+      "max_db": 0.4212620748017699,
+      "max_deg": 2.9210287837674187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.36172911491893894,
+        "max_deg": 2.043009439856113
+      },
+      "max_db": 0.3014239782262406,
+      "max_deg": 1.9765266867369573
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3723283693123724,
+        "max_deg": 2.0262874462747087
+      },
+      "max_db": 0.5271222734199243,
+      "max_deg": 3.2442984692813193
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3238534547461346,
+        "max_deg": 2.1984385484424585
+      },
+      "max_db": 0.4410585190474145,
+      "max_deg": 2.3411001889349103
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.33053416108773004,
+        "max_deg": 2.189741331470271
+      },
+      "max_db": 0.6848277006109126,
+      "max_deg": 3.6563332379440605
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.469777263772268,
+        "max_deg": 2.5934937221000327
+      },
+      "max_db": 0.8419948510540076,
+      "max_deg": 3.3118354403490935
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46921916991627255,
+        "max_deg": 2.589220582814656
+      },
+      "max_db": 1.4822566593691044,
+      "max_deg": 4.870389695207939
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "pchip",
+      "max_db": 0.6310090780662994,
+      "max_deg": 2.6909521108364745
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.6524126172426783,
+        "max_deg": 13.59364211445739
+      },
+      "max_db": 0.6210921024931009,
+      "max_deg": 1.7727882889504316
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4554587552397626,
+        "max_deg": 1.5386693881387008
+      },
+      "max_db": 0.644978392489428,
+      "max_deg": 2.484907373833774
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.33540910731436896,
+        "max_deg": 3.956377931280599
+      },
+      "max_db": 0.42629919173679065,
+      "max_deg": 1.7443147430893515
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3485003514628388,
+        "max_deg": 1.9786275570109724
+      },
+      "max_db": 0.45733174262063636,
+      "max_deg": 2.9522391909989794
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41497855068685,
+        "max_deg": 2.4442611075369083
+      },
+      "max_db": 0.32782130214475846,
+      "max_deg": 2.1426626681621594
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4141503897909006,
+        "max_deg": 2.4376782751514563
+      },
+      "max_db": 0.8320980913828323,
+      "max_deg": 3.6526295536260056
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6132678126260215,
+        "max_deg": 2.890660523390263
+      },
+      "max_db": 0.5454285243308612,
+      "max_deg": 2.6268200205867673
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.608723938868003,
+        "max_deg": 2.8809767695067285
+      },
+      "max_db": 0.9505480405088169,
+      "max_deg": 4.221180314020853
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7961663721946881,
+        "max_deg": 3.3194859073747622
+      },
+      "max_db": 0.7511286210621275,
+      "max_deg": 3.141996749093793
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7856574791662645,
+        "max_deg": 3.298107055479874
+      },
+      "max_db": 1.111470714107527,
+      "max_deg": 4.525572080038242
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.095572820402414,
+        "max_deg": 4.040210821562299
+      },
+      "max_db": 1.149428579405681,
+      "max_deg": 4.167505118248648
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0775408830149225,
+        "max_deg": 3.999760881436261
+      },
+      "max_db": 1.5097355869083549,
+      "max_deg": 5.428001751451689
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.308421771746411,
+        "max_deg": 4.583918056123729
+      },
+      "max_db": 1.5555353302533539,
+      "max_deg": 5.245906832572977
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2901255999893588,
+        "max_deg": 4.539561531192483
+      },
+      "max_db": 1.936302211515251,
+      "max_deg": 6.5100108234699245
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.5171655404887538,
+        "max_deg": 11.40487871273208
+      },
+      "max_db": 0.5314193576377579,
+      "max_deg": 1.5274805258971484
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4552817976731019,
+        "max_deg": 1.6608898788944884
+      },
+      "max_db": 0.5578568999364953,
+      "max_deg": 2.5488076843948546
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4163986980359499,
+        "max_deg": 1.8786970636244695
+      },
+      "max_db": 0.46449840229382844,
+      "max_deg": 1.5127643353480438
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.43771388911781584,
+        "max_deg": 1.7598251089759915
+      },
+      "max_db": 0.49279460373356404,
+      "max_deg": 2.6959235971348856
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3934805613864155,
+        "max_deg": 1.9090748092543628
+      },
+      "max_db": 0.38639373438891667,
+      "max_deg": 1.6970305469460891
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4091063500003903,
+        "max_deg": 1.8820100175393983
+      },
+      "max_db": 0.4166439530843171,
+      "max_deg": 2.929194408723002
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.36037462416394583,
+        "max_deg": 2.047519208571641
+      },
+      "max_db": 0.30263849810107346,
+      "max_deg": 1.9824162614319483
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.37068911110873937,
+        "max_deg": 2.0282187639368514
+      },
+      "max_db": 0.528367490486011,
+      "max_deg": 3.2545446223673165
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3218359166346841,
+        "max_deg": 2.211393937961153
+      },
+      "max_db": 0.44251341807210126,
+      "max_deg": 2.362315093063172
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.32820421353345175,
+        "max_deg": 2.2009335343941876
+      },
+      "max_db": 0.6862698191994788,
+      "max_deg": 3.6688470661439405
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.46956079440810694,
+        "max_deg": 2.6014226450876636
+      },
+      "max_db": 0.8434869338104135,
+      "max_deg": 3.346861911154997
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46881988325613566,
+        "max_deg": 2.5977579389778525
+      },
+      "max_db": 1.4802098167505906,
+      "max_deg": 4.9209969725369005
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "pchip",
+      "max_db": 0.631126960255096,
+      "max_deg": 2.712815277890932
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.5657972821702275,
+        "max_deg": 13.843494110345528
+      },
+      "max_db": 0.6224349020999321,
+      "max_deg": 1.774109505279648
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45358662750304546,
+        "max_deg": 1.5321019702086323
+      },
+      "max_db": 0.6430184034607743,
+      "max_deg": 2.483259914193383
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.5151016317260244,
+        "max_deg": 10.287846316959886
+      },
+      "max_db": 0.4274466004306371,
+      "max_deg": 1.7594927808057668
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34779860063161944,
+        "max_deg": 1.995201381608921
+      },
+      "max_db": 0.4591277012608035,
+      "max_deg": 2.957827896199255
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.41478562344668846,
+        "max_deg": 2.4427451455326845
+      },
+      "max_db": 0.32742312577124616,
+      "max_deg": 2.1517291101656437
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4139544986238234,
+        "max_deg": 2.4371176264470735
+      },
+      "max_db": 0.847807029508657,
+      "max_deg": 3.629081550101068
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6133386515385739,
+        "max_deg": 2.890403442903771
+      },
+      "max_db": 0.544989975319751,
+      "max_deg": 2.60311734831007
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6085058491384412,
+        "max_deg": 2.879476072811058
+      },
+      "max_db": 0.9554267131102835,
+      "max_deg": 4.214802956303158
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7963331610879243,
+        "max_deg": 3.3084813753812594
+      },
+      "max_db": 0.750660168806712,
+      "max_deg": 3.0940939237666725
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7854195072843729,
+        "max_deg": 3.2856442556135907
+      },
+      "max_db": 1.1141102519871797,
+      "max_deg": 4.529346277769382
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0957061585634271,
+        "max_deg": 4.045608628526859
+      },
+      "max_db": 1.1489309168018447,
+      "max_deg": 4.143633272902852
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.0772703744442345,
+        "max_deg": 4.004046709857256
+      },
+      "max_db": 1.5108198873348269,
+      "max_deg": 5.401434833703108
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.308437864952664,
+        "max_deg": 4.5862121850499795
+      },
+      "max_db": 1.5550371848096258,
+      "max_deg": 5.242168075409906
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.2898313756778488,
+        "max_deg": 4.541184088300832
+      },
+      "max_db": 1.9370838542361934,
+      "max_deg": 6.46162475514162
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.6887515355859146,
+        "max_deg": 11.489741328205374
+      },
+      "max_db": 0.5324308029630467,
+      "max_deg": 1.5287919946778021
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4534712535833124,
+        "max_deg": 1.6586897032728725
+      },
+      "max_db": 0.5557870140642419,
+      "max_deg": 2.537105418202342
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3069815836704135,
+        "max_deg": 9.789764704695253
+      },
+      "max_db": 0.46609125651802724,
+      "max_deg": 1.5157270158329708
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.435723754187464,
+        "max_deg": 1.7633567134070887
+      },
+      "max_db": 0.493001741822974,
+      "max_deg": 2.695573179141634
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3913122801597702,
+        "max_deg": 1.9232725827728605
+      },
+      "max_db": 0.3875895334864496,
+      "max_deg": 1.708036737474683
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.40688662756115723,
+        "max_deg": 1.893485453886191
+      },
+      "max_db": 0.41778023913171425,
+      "max_deg": 2.9382717603026705
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.3594582829633481,
+        "max_deg": 2.0632054513652136
+      },
+      "max_db": 0.30195331047131113,
+      "max_deg": 1.9942188328435304
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3697027817407034,
+        "max_deg": 2.0458239344932223
+      },
+      "max_db": 0.5275324039980871,
+      "max_deg": 3.2570665987765657
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.32066068379977447,
+        "max_deg": 2.2251689917495967
+      },
+      "max_db": 0.4420300891209072,
+      "max_deg": 2.3542604615921126
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.326787952375622,
+        "max_deg": 2.216165735066154
+      },
+      "max_db": 0.6855015102987715,
+      "max_deg": 3.6650168528022746
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4694048052169584,
+        "max_deg": 2.599855557716134
+      },
+      "max_db": 0.8430038505695536,
+      "max_deg": 3.300533560978707
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46861292199288285,
+        "max_deg": 2.59593918873428
+      },
+      "max_db": 1.484289012675185,
+      "max_deg": 4.879109342015143
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "pchip",
+      "max_db": 0.6330174635558614,
+      "max_deg": 2.673694836643485
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 2.685852051500503,
+        "max_deg": 13.82463050684373
+      },
+      "max_db": 0.6229576616413894,
+      "max_deg": 1.7866404229734847
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.45221207176120765,
+        "max_deg": 1.5365348979059585
+      },
+      "max_db": 0.6457099095503166,
+      "max_deg": 2.474880281235708
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3592090783914643,
+        "max_deg": 11.504345404480613
+      },
+      "max_db": 0.4279259343324019,
+      "max_deg": 1.7288427446805397
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.25,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.34948781251132816,
+        "max_deg": 1.9782281311460181
+      },
+      "max_db": 0.4598304522629334,
+      "max_deg": 2.95084408348289
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.3411589035741502,
+        "max_deg": 6.2116487762072685
+      },
+      "max_db": 0.3280370040885048,
+      "max_deg": 2.11178262706588
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4145835278880127,
+        "max_deg": 2.4369420644477473
+      },
+      "max_db": 0.8463955810973183,
+      "max_deg": 3.6406643844991446
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.6140618993862963,
+        "max_deg": 2.884003408255864
+      },
+      "max_db": 0.5455837017498701,
+      "max_deg": 2.594557698883825
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 1.75,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.6092851545834301,
+        "max_deg": 2.8731505816705916
+      },
+      "max_db": 0.955552215399418,
+      "max_deg": 4.207030555260226
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.7971605489304244,
+        "max_deg": 3.30517709614081
+      },
+      "max_db": 0.751197526434249,
+      "max_deg": 3.1035160845925516
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.7863356180493251,
+        "max_deg": 3.281825280702039
+      },
+      "max_db": 1.1147453212087324,
+      "max_deg": 4.486823986311286
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.0967564013274527,
+        "max_deg": 4.055434964215956
+      },
+      "max_db": 1.1495898595391831,
+      "max_deg": 4.146444426944118
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.078413920356634,
+        "max_deg": 4.014614542386238
+      },
+      "max_db": 1.511782192429656,
+      "max_deg": 5.405300980758085
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.309676811590238,
+        "max_deg": 4.602800821870919
+      },
+      "max_db": 1.5559600362846577,
+      "max_deg": 5.248544857570525
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "power",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 1.291142802695679,
+        "max_deg": 4.557802482433632
+      },
+      "max_db": 1.938290683321688,
+      "max_deg": 6.480486059803961
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.9003039269242519,
+        "max_deg": 11.78938851127864
+      },
+      "max_db": 0.5333342363524245,
+      "max_deg": 1.540325481232444
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4519261601285792,
+        "max_deg": 1.6591905341714548
+      },
+      "max_db": 0.559196074334309,
+      "max_deg": 2.5385799891748455
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 1.2548601754552644,
+        "max_deg": 11.503450884590283
+      },
+      "max_db": 0.46595206878871176,
+      "max_deg": 1.5034687479827886
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 1.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4343727412317958,
+        "max_deg": 1.7587329884389067
+      },
+      "max_db": 0.4938951669716046,
+      "max_deg": 2.693736688328308
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.9916896899307461,
+        "max_deg": 9.664023340813092
+      },
+      "max_db": 0.3878724402689692,
+      "max_deg": 1.6810207236381016
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.4069253816267502,
+        "max_deg": 1.8817675311910125
+      },
+      "max_db": 0.41833887839163897,
+      "max_deg": 2.9295575978120136
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.9611873544590419,
+        "max_deg": 7.56938790260611
+      },
+      "max_db": 0.30184056572284257,
+      "max_deg": 1.9550060960857558
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 2.5,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3711583848975911,
+        "max_deg": 2.027807644874669
+      },
+      "max_db": 0.5279479543829692,
+      "max_deg": 3.23685987834124
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.9218291581567808,
+        "max_deg": 12.587404833878908
+      },
+      "max_db": 0.44260937482184876,
+      "max_deg": 2.3278271812209437
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 3,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.3304958926703735,
+        "max_deg": 2.204185799946485
+      },
+      "max_db": 0.6861313992886213,
+      "max_deg": 3.6365804347165125
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": false,
+      "training": {
+        "max_db": 0.4700878641089761,
+        "max_deg": 2.599567475857148
+      },
+      "max_db": 0.8435933576023265,
+      "max_deg": 3.3057089719653296
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "method": "exponential",
+      "amount": 4,
+      "quadratic": true,
+      "training": {
+        "max_db": 0.46929290632943493,
+        "max_deg": 2.5952103686170505
+      },
+      "max_db": 1.4849750355952918,
+      "max_deg": 4.862897772291592
+    }
+  ]
+}

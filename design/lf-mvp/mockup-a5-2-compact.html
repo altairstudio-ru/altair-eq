@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<!--
+  AltaiR EQ - UI design (variant A5.2 "Compact" - candidate revision of the frozen A5.1 prototype)
+  Date: 2026-11-23. Status: CANDIDATE / layout revision proposal, pending owner decision.
+  A5.1 (mockup-a5-1-panel.*) stays the FROZEN protocol prototype (DESIGN-BASELINE.md) and is NOT touched.
+  This revision attacks the height: 960x622 -> 960x440. Everything not listed below is inherited
+  from A5.1 unchanged: two-band rack composition (LF top / HF bottom), right master column with one
+  OUTPUT TRIM + horizontal EQ IN (OFF left / ON right, state = lever position + bold label, LED
+  secondary), one knob component in two modes (continuous `135deg+27deg*v`; stepped 7x45deg =
+  3/4/5/8/10/12/16 kHz and 3x135deg = 5/10/20 kHz, min bottom-left, max bottom-right, pointer exactly
+  on tick), compact diameter, amber #E3A857 boost / blue #6FB3D2 attenuation, SHARP/BROAD, materials,
+  palette/typography per 02-ui-spec.md sections 5-6, readout formats (0-10 two decimals, integer
+  frequencies, Trim `+0.0 dB`). No `LF MVP`, no PROPOSAL plates, no A/B/COPY/RESET.
+
+  HEIGHT BUDGET (440 total): ears/plate margins 8+8, header 34, main padding 6+6, band 185 = band
+  label 17 + row 168; row 168 = group label 17 + knob SVG 112 + [compact value field 26, stepped
+  selectors + Trim only] + scale caption 13; band groove 8; service strip REMOVED (gesture hints move
+  to help/tooltips - documented, not rendered); header caption removed (brand + version token only).
+
+  VALUE READOUTS: continuous knobs (HF Boost/Bandwidth/Attenuation, LF Boost/Attenuation) lost their
+  permanent field; the value shows as an overlay chip on hover/drag/focus (PROPOSAL, see
+  08-variant-compact.md). The static mockup renders the chip on HF BOOST only, in drag state, so the
+  decision is visible; all other continuous knobs show no field. Stepped selectors and Output Trim
+  KEEP a permanent compact field (26 px) because their selected frequency / dB must read at a glance
+  without hover (a detented position alone is not a readable value). Hit areas: knob SVG block 112 px
+  logical = 84 px at userScale 0.75; field 24 px visual + 14 px invisible hit extension (::after,
+  form-factor-adaptation) = 38 logical = 28.5 physical at 0.75 (>= 28, solution D5 threshold).
+
+  TOKEN CHANGE: inactive tick/label numerals raised #7C838C -> #A7AEB8 (3.71:1 -> 6.36:1 on plate
+  #262B33; open question D6) because the compact tick/digit composition sits tighter to the body.
+
+  Readability values as in A5.1: LF 60 Hz / 6.40 / 4.20; HF 8 kHz / 7.00 / 3.00 and 20 kHz / 4.00;
+  Trim +0.0 dB; EQ IN ON. The "#off" hash renders the OFF lever frame (render aid only, as in A5.1).
+  Self-contained HTML/CSS/SVG, no network resources, no bitmaps; fonts Bahnschrift + Cascadia Mono.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=960, initial-scale=1">
+<title>AltaiR EQ - LF + HF - Compact Candidate A5.2</title>
+<style>
+  :root{
+    color-scheme:dark; /* modern-web-guidance "color": pair the dark scheme with color-scheme */
+    /* tokens carried over from spec 02 section 5 (unchanged) */
+    --bg:#14161A; --surface:#1B1E24; --surface-2:#262B33; --raised:#2E343E;
+    --line:#2E333C; --line-soft:#23272E; --line-strong:#454C58;
+    --text-hi:#ECEEF1; --text-mid:#A7AEB8; --text-low:#7C838C;
+    --boost:#E3A857; --atten:#6FB3D2; --trim:#A7AEB8;
+    --ok:#79C267; --ok-bg:#1E2A21; --ok-line:#3E5C46; --ok-text:#CFE6D3;
+    --focus:#8AB4F8; --readout-bg:#101216;
+    --chip-line:#3A404A; --chip-text:#8A919B;
+    --select-bar:#DDE1E6;
+    /* A5.2 token change: inactive tick/label numerals on the plate (was #7C838C, 3.71:1, D6) */
+    --tick-label:#A7AEB8;
+    /* A4/A5 material tones (hardware-only; documented in 05-variant-rack.md) */
+    --plate-hi:#2C313A; --plate-mid:#262B33; --plate-lo:#1F232B;
+    --ear-hi:#262B33; --ear-mid:#1E222A; --ear-lo:#171A20;
+    --recess-hi:#191C23; --recess-lo:#15181D; --recess-line:#0D0F13;
+    --bezel-hi:#13161C; --bezel-lo:#0C0E12; --slot:#08090C;
+    --steel-hi:#CBD1DA; --steel-mid:#9AA2AD; --steel-deep:#5A626D; --steel-dark:#333943;
+    --screw-hi:#5A626E; --screw-mid:#343A44; --screw-lo:#191C22; --screw-lip:#6B7482;
+    --font-ui:Bahnschrift,"Segoe UI",sans-serif;
+    --font-mono:"Cascadia Mono",Consolas,monospace;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:960px; height:440px; overflow:hidden;}
+  body{font-family:var(--font-ui); color:var(--text-hi); -webkit-font-smoothing:antialiased;
+    background:radial-gradient(140% 130% at 50% 0%, #12151A 0%, #0B0D10 55%, #070809 100%);}
+  .defs{position:absolute; width:0; height:0; overflow:hidden;}
+
+  /* engraved (paint-filled) text treatment */
+  .etch{text-shadow:0 -1px 0 rgba(0,0,0,0.55), 0 1px 0 rgba(255,255,255,0.06);}
+
+  .scene{position:relative; width:960px; height:440px;}
+  .module{position:absolute; left:12px; top:8px; width:936px; height:424px; display:flex;
+    border-radius:4px; box-shadow:0 12px 34px rgba(0,0,0,0.62), 0 3px 12px rgba(0,0,0,0.5);}
+
+  /* ---------- rack ears (16 -> 14) ---------- */
+  .ear{flex:0 0 14px; display:flex; flex-direction:column; align-items:center;
+    justify-content:space-between; padding:20px 0; background:linear-gradient(90deg, var(--ear-hi), var(--ear-mid) 55%, var(--ear-lo));}
+  .ear-l{border-radius:3px 0 0 3px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.07), inset 0 -1px 0 rgba(0,0,0,0.5),
+      inset 1px 0 0 rgba(255,255,255,0.05), inset -2px 0 3px -2px rgba(0,0,0,0.8);}
+  .ear-r{border-radius:0 3px 3px 0; background:linear-gradient(270deg, var(--ear-hi), var(--ear-mid) 55%, var(--ear-lo));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.07), inset 0 -1px 0 rgba(0,0,0,0.5),
+      inset -1px 0 0 rgba(255,255,255,0.05), inset 2px 0 3px -2px rgba(0,0,0,0.8);}
+  .ear-screw{filter:drop-shadow(0 1px 1px rgba(0,0,0,0.6));}
+
+  /* ---------- faceplate ---------- */
+  .faceplate{flex:1 1 auto; position:relative; display:flex; flex-direction:column; border-radius:3px;
+    background:linear-gradient(160deg, var(--plate-hi) 0%, var(--plate-mid) 45%, var(--plate-lo) 100%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.10), inset 0 -1px 0 rgba(0,0,0,0.6),
+      inset 2px 0 2px -2px rgba(255,255,255,0.05), inset -2px 0 2px -2px rgba(0,0,0,0.5);}
+  .fp-grain{position:absolute; inset:0; width:100%; height:100%; opacity:0.7; pointer-events:none; z-index:30;}
+  .corner-screw{position:absolute; z-index:20; filter:drop-shadow(0 1px 1px rgba(0,0,0,0.65));}
+  .cs-tl{top:5px; left:5px;} .cs-tr{top:5px; right:5px;}
+  .cs-bl{bottom:5px; left:5px;} .cs-br{bottom:5px; right:5px;}
+
+  /* ---------- header band 54 -> 34: brand + version token only (caption removed) ---------- */
+  .fp-header{flex:0 0 34px; display:flex; align-items:center; padding:0 28px;
+    border-bottom:1px solid rgba(0,0,0,0.55); box-shadow:0 1px 0 rgba(255,255,255,0.05); z-index:10;}
+  .nameplate{display:flex; align-items:center; height:24px; padding:0 10px; border-radius:4px;
+    background:linear-gradient(180deg, #333944, #252A32); border:1px solid #10131A;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.12), inset 0 -1px 0 rgba(0,0,0,0.55), 0 2px 4px rgba(0,0,0,0.45);}
+  .brand{font-size:13px; font-weight:700; letter-spacing:0.4px; color:var(--text-hi); white-space:nowrap;}
+  .hdr-right{margin-left:auto; display:flex; align-items:center; gap:8px;}
+  /* version token - illustrative only, see 07-panel-rev-1.md note on the built 0.1.3 */
+  .hdr-version{font-family:var(--font-mono); font-size:11px; font-weight:600; letter-spacing:0.6px;
+    color:var(--text-mid); padding:1px 7px; border-radius:4px;
+    background:rgba(11,13,16,0.55); border:1px solid var(--line);
+    box-shadow:inset 0 1px 2px rgba(0,0,0,0.5); white-space:nowrap;}
+
+  /* ---------- main area: two bands + master column ---------- */
+  .fp-main{flex:1 1 auto; display:flex; align-items:stretch; padding:6px 15px; z-index:10;}
+  .bands{flex:1 1 auto; display:flex; flex-direction:column;}
+  .band{flex:0 0 185px;}
+  .band-groove{flex:0 0 8px; margin:0 6px; border-radius:2px; background:rgba(0,0,0,0.5);
+    box-shadow:0 1px 0 rgba(255,255,255,0.05), inset 0 1px 1px rgba(0,0,0,0.4);}
+
+  .band-label{height:13px; margin-top:4px; display:flex; align-items:center; gap:8px;
+    font-size:10px; font-weight:600; letter-spacing:1.5px; color:var(--text-low); white-space:nowrap;}
+
+  .band-row{display:flex; align-items:stretch; justify-content:center; height:168px;}
+  .subgroup{display:flex; align-items:stretch;}
+  .groupgap{flex:0 0 40px;} /* deliberate separation: boost trio vs attenuation pair (independent frequencies) */
+
+  .group{flex:none; display:flex; flex-direction:column;}
+  .g-freq{flex-basis:168px;} .g-knob{flex-basis:204px;}
+  .g-sel{flex-basis:128px;} .g-cont{flex-basis:116px;}
+  .sep{flex:0 0 14px; display:flex; justify-content:center;}
+  .sep div{width:1px; height:150px; margin-top:14px; background:rgba(0,0,0,0.5);
+    box-shadow:1px 0 0 rgba(255,255,255,0.05);}
+  .sep-v div{height:348px; margin-top:20px;}
+
+  .glabel{height:13px; margin-top:4px; font-size:11px; font-weight:600; letter-spacing:1.2px;
+    line-height:13px; color:var(--text-mid); text-align:center; white-space:nowrap;}
+  .glabel.big{font-size:12px; letter-spacing:1.5px;}
+  .glabel.boost{color:var(--boost);}
+  .glabel.atten{color:var(--atten);}
+
+  .content{flex:1 1 auto; display:flex; align-items:flex-start; justify-content:center;}
+  .knob{cursor:ns-resize; outline:none; position:relative;}
+  .knob svg{display:block;}
+  .knob:hover .body, .knob:hover .bevel{stroke:#5A626E;}
+  .knob.trim-knob{width:112px; height:112px;}
+  .knob.freq-knob{width:150px; height:112px;}
+  .knob.big-knob{width:156px; height:112px;}
+  .knob.sel-knob{width:128px; height:112px;}
+  .knob.cont-knob{width:116px; height:112px;}
+
+  /* permanent compact value field: stepped selectors + Output Trim only (26 px band) */
+  .readout-band{flex:0 0 26px; display:flex; align-items:center; justify-content:center;}
+  .readout{position:relative; width:78px; height:24px; display:flex; align-items:center; justify-content:center;
+    white-space:nowrap; /* single-line-overflow guide: one line, full string is the name */
+    background:linear-gradient(180deg, #0B0D10, var(--readout-bg)); border:1px solid var(--line);
+    border-radius:4px; cursor:text;
+    box-shadow:inset 0 2px 4px rgba(0,0,0,0.65), inset 0 -1px 0 rgba(255,255,255,0.04), 0 1px 0 rgba(255,255,255,0.05);
+    font-family:var(--font-mono); font-size:15px; color:var(--text-hi);}
+  .readout:hover{border-color:var(--line-strong);}
+  /* hit-area extension (form-factor-adaptation): 24 visual -> 38 logical touch box,
+     = 28.5 px physical at userScale 0.75 (>= 28 px, D5). Neighbourhood is non-interactive. */
+  .readout::after{content:""; position:absolute; inset:-7px 0;}
+  .readout.small{width:86px; font-size:13px;}
+
+  /* hover/drag/focus value chip for continuous knobs (PROPOSAL; rendered on one knob as evidence) */
+  .vchip{position:absolute; left:50%; top:56%; transform:translate(-50%,-50%);
+    display:none; align-items:center; justify-content:center; pointer-events:none; z-index:5;
+    font-family:var(--font-mono); font-size:13px; color:var(--text-hi); white-space:nowrap;
+    padding:2px 8px; border-radius:4px; background:rgba(16,18,22,0.94);
+    border:1px solid var(--line-strong); box-shadow:0 2px 6px rgba(0,0,0,0.55);}
+  .knob:is(:hover,:focus-visible) .vchip{display:flex;}
+  /* static mockup state standing in for :active/drag on HF BOOST (render evidence only) */
+  .knob.chip-shown .vchip{display:flex;}
+  .knob.chip-shown .vchip.amber{border-color:var(--boost);}
+
+  .scale-caption{flex:0 0 11px; margin-top:2px; font-size:10px; line-height:11px; letter-spacing:0.8px;
+    color:var(--text-low); text-align:center; white-space:nowrap;}
+  .scale-caption.narrow{letter-spacing:0.4px; font-size:9.5px;}
+
+  /* ---------- master column (global controls) ---------- */
+  .master{flex:0 0 124px; display:flex; flex-direction:column; align-items:stretch;
+    justify-content:center; gap:48px;}
+  .master .group{flex:0 0 auto;}
+
+  /* ---------- EQ IN toggle: HORIZONTAL two-position lever (OFF left, ON right) ---------- */
+  .toggle{width:116px; height:60px; cursor:pointer; outline:none;}
+  .toggle svg{display:block;}
+  .lever-off{display:none;}
+  .is-off .lever-on{display:none;}
+  .is-off .lever-off{display:inline;}
+  .lbl{font-family:"Cascadia Mono",Consolas,monospace; font-size:11px;}
+  .lbl-on{fill:var(--select-bar); font-weight:700;}
+  .lbl-off{fill:#7C838C;}
+  /* state reads from lever position + which label is bold; colour is a secondary cue (guide: color) */
+  .is-off .lbl-on{fill:#7C838C; font-weight:400;}
+  .is-off .lbl-off{fill:var(--select-bar); font-weight:700;}
+
+  .led-band{flex:0 0 26px; display:flex; align-items:center; justify-content:center;}
+  .led-ring{width:15px; height:15px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(180deg, #20242C, #0D0F13);
+    box-shadow:inset 0 1px 2px rgba(0,0,0,0.8), 0 1px 0 rgba(255,255,255,0.06);}
+  .led{width:8px; height:8px; border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, #B7EBA9, var(--ok) 55%, #3E5C46 100%);
+    box-shadow:0 0 9px rgba(121,194,103,0.5), 0 0 2px rgba(121,194,103,0.8);}
+  .is-off .led{background:#101318; border:1px solid var(--chip-line); box-shadow:inset 0 1px 2px rgba(0,0,0,0.8);}
+
+  button:focus-visible, .readout:focus-visible, .knob:focus-visible, .toggle:focus-visible{
+    outline:2px solid var(--focus); outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<!-- shared defs: grain filter + screws + volumetric knob gradients (identical to A5.1) -->
+<svg class="defs" aria-hidden="true">
+  <defs>
+    <filter id="grainF" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0.75  0 0 0 0 0.78  0 0 0 0 0.82  0 0 0 0.10 0"/>
+    </filter>
+    <radialGradient id="gradScrew" cx="38%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#5A626E"/>
+      <stop offset="45%" stop-color="#343A44"/>
+      <stop offset="100%" stop-color="#191C22"/>
+    </radialGradient>
+    <!-- corner screw, 14x14, Phillips dome head -->
+    <g id="screw12">
+      <circle cx="7" cy="7" r="5.8" fill="url(#gradScrew)" stroke="#0B0D10" stroke-width="1"/>
+      <path d="M 2.3 5.5 A 5 5 0 0 1 11.7 5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round"/>
+      <g stroke="#0D1015" stroke-width="2.1" stroke-linecap="round">
+        <line x1="3.4" y1="7" x2="10.6" y2="7"/>
+        <line x1="7" y1="3.4" x2="7" y2="10.6"/>
+      </g>
+      <g stroke="#6B7482" stroke-opacity="0.45" stroke-width="0.8" stroke-linecap="round">
+        <line x1="3.4" y1="7.8" x2="10.6" y2="7.8"/>
+        <line x1="7.8" y1="3.4" x2="7.8" y2="10.6"/>
+      </g>
+    </g>
+    <!-- ear mounting screw, 20x20, sits in a drilled hole -->
+    <g id="screw16">
+      <circle cx="10" cy="10" r="9.3" fill="#0B0D10"/>
+      <circle cx="10" cy="10" r="7" fill="url(#gradScrew)" stroke="#0B0D10" stroke-width="1"/>
+      <path d="M 4.1 8.2 A 6.2 6.2 0 0 1 15.9 8.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round"/>
+      <g stroke="#0D1015" stroke-width="2.6" stroke-linecap="round">
+        <line x1="5.6" y1="10" x2="14.4" y2="10"/>
+        <line x1="10" y1="5.6" x2="10" y2="14.4"/>
+      </g>
+      <g stroke="#6B7482" stroke-opacity="0.45" stroke-width="0.9" stroke-linecap="round">
+        <line x1="5.6" y1="10.9" x2="14.4" y2="10.9"/>
+        <line x1="10.9" y1="5.6" x2="10.9" y2="14.4"/>
+      </g>
+    </g>
+    <!-- shared volumetric knob gradients (A2/A4 treatment, compact body r30) -->
+    <radialGradient id="gradKnob" cx="40%" cy="30%" r="78%">
+      <stop offset="0%" stop-color="#3B4250"/>
+      <stop offset="32%" stop-color="#2A2F39"/>
+      <stop offset="70%" stop-color="#1F232B"/>
+      <stop offset="100%" stop-color="#171A20"/>
+    </radialGradient>
+    <radialGradient id="capKnob" cx="42%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#2C313B"/>
+      <stop offset="65%" stop-color="#23272F"/>
+      <stop offset="100%" stop-color="#1A1D24"/>
+    </radialGradient>
+    <linearGradient id="bevKnob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#576172"/>
+      <stop offset="45%" stop-color="#2E333C"/>
+      <stop offset="100%" stop-color="#15181D"/>
+    </linearGradient>
+    <filter id="knobShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="knobShadowSm" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="scene">
+  <div class="module">
+
+    <div class="ear ear-l">
+      <svg class="ear-screw" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><use href="#screw16"/></svg>
+      <svg class="ear-screw" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><use href="#screw16"/></svg>
+    </div>
+
+    <div class="faceplate">
+      <svg class="fp-grain" aria-hidden="true"><rect x="0" y="0" width="100%" height="100%" filter="url(#grainF)"/></svg>
+      <svg class="corner-screw cs-tl" width="14" height="14" aria-hidden="true"><use href="#screw12"/></svg>
+      <svg class="corner-screw cs-tr" width="14" height="14" aria-hidden="true"><use href="#screw12"/></svg>
+      <svg class="corner-screw cs-bl" width="14" height="14" aria-hidden="true"><use href="#screw12"/></svg>
+      <svg class="corner-screw cs-br" width="14" height="14" aria-hidden="true"><use href="#screw12"/></svg>
+
+      <header class="fp-header">
+        <div class="nameplate"><span class="brand etch">AltaiR EQ</span></div>
+        <div class="hdr-right">
+          <span class="hdr-version etch" title="Illustrative UI token; the built plugin is 0.1.3 LF-only">v0.2</span>
+        </div>
+      </header>
+
+      <main class="fp-main">
+
+        <div class="bands">
+
+        <!-- ============ BAND 1: LOW FREQUENCY ============ -->
+        <section class="band band-lf" aria-label="Low-frequency section">
+          <div class="band-label etch">LOW-FREQUENCY SECTION</div>
+          <div class="band-row">
+
+            <!-- LF FREQUENCY: stepped selector (keeps the permanent compact field) -->
+            <section class="group g-freq" aria-label="LF frequency">
+              <div class="glabel etch">LF FREQUENCY &#183; Hz</div>
+              <div class="content">
+                <div class="knob freq-knob" tabindex="0" role="slider"
+                     aria-label="LF frequency, stepped control, 4 positions: 20, 30, 60, 100 hertz"
+                     aria-valuemin="1" aria-valuemax="4" aria-valuenow="3" aria-valuetext="60 Hz">
+                  <svg width="150" height="112" viewBox="0 0 150 112" aria-hidden="true">
+                    <g transform="translate(0 -7)">
+                    <path d="M 43.89 99.11 A 44 44 0 1 1 106.11 99.11" fill="none" stroke="#2E333C" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M 43.89 99.11 A 44 44 0 0 1 106.11 36.89" fill="none" stroke="#DDE1E6" stroke-width="3" stroke-linecap="round"/>
+                    <g stroke="#5A626E" stroke-width="2">
+                      <line x1="42.47" y1="100.53" x2="36.82" y2="106.18"/>
+                      <line x1="42.47" y1="35.47" x2="36.82" y2="29.82"/>
+                      <line x1="107.53" y1="100.53" x2="113.18" y2="106.18"/>
+                    </g>
+                    <line x1="107.53" y1="35.47" x2="113.18" y2="29.82" stroke="#DDE1E6" stroke-width="2.5"/>
+                    <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A7AEB8" text-anchor="middle">
+                      <text x="29.75" y="116.75">20</text>
+                      <text x="29.75" y="22.75">30</text>
+                      <text x="120.25" y="116.75">100</text>
+                      <text x="120.25" y="22.75" fill="#ECEEF1" font-weight="700">60</text>
+                    </g>
+                    <circle class="body" cx="75" cy="68" r="36" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadow)"/>
+                    <path d="M 43.05 79.63 A 34 34 0 0 0 106.95 79.63" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="75" cy="68" r="30" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                    <circle class="bevel" cx="75" cy="68" r="35.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+                    <path d="M 43.99 56.71 A 33 33 0 0 1 106.01 56.71" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round"/>
+                    <line x1="89.85" y1="53.15" x2="96.92" y2="46.08" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+                    <line x1="89.85" y1="53.15" x2="96.92" y2="46.08" stroke="#DDE1E6" stroke-width="3" stroke-linecap="round"/>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div class="readout-band">
+                <div class="readout" tabindex="0" role="textbox" aria-label="LF frequency value, click to type; accepts only 20, 30, 60 or 100">60 Hz</div>
+              </div>
+              <div class="scale-caption etch">DEFAULT: 30 Hz</div>
+            </section>
+
+            <div class="sep"><div></div></div>
+
+            <!-- LF BOOST: continuous, permanent field REMOVED (value chip on hover/drag/focus) -->
+            <section class="group g-knob" aria-label="LF boost">
+              <div class="glabel big boost etch">BOOST</div>
+              <div class="content">
+                <div class="knob big-knob" tabindex="0" role="slider" aria-label="LF Boost, unitless scale 0 to 10, value shown on hover/drag/focus"
+                     aria-valuemin="0" aria-valuemax="10" aria-valuenow="6.4" aria-valuetext="6.40">
+                  <svg width="156" height="112" viewBox="0 0 156 112" aria-hidden="true">
+                    <g transform="translate(78 62.5) scale(0.85) translate(-78 -70)">
+                    <path d="M 42.64 105.36 A 50 50 0 1 1 113.36 105.36" fill="none" stroke="#2E333C" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M 42.64 105.36 A 50 50 0 0 1 108.65 30.49" fill="none" stroke="#E3A857" stroke-width="3.5" stroke-linecap="round"/>
+                    <g stroke="#464D58" stroke-width="1.2">
+                      <line x1="25.69" y1="87.0" x2="20.94" y2="88.54"/>
+                      <line x1="23.68" y1="61.4" x2="18.74" y2="60.61"/>
+                      <line x1="33.5" y1="37.67" x2="29.46" y2="34.73"/>
+                      <line x1="53.03" y1="20.99" x2="50.76" y2="16.54"/>
+                      <line x1="102.97" y1="20.99" x2="105.24" y2="16.54"/>
+                      <line x1="122.5" y1="37.67" x2="126.54" y2="34.73"/>
+                      <line x1="132.32" y1="61.4" x2="137.26" y2="60.61"/>
+                      <line x1="130.31" y1="87.0" x2="135.06" y2="88.54"/>
+                    </g>
+                    <g stroke="#5A626E" stroke-width="1.8">
+                      <line x1="41.23" y1="106.77" x2="35.57" y2="112.43"/>
+                      <line x1="78.0" y1="18.0" x2="78.0" y2="10.0"/>
+                      <line x1="114.77" y1="106.77" x2="120.43" y2="112.43"/>
+                    </g>
+                    <g font-family="Cascadia Mono, Consolas, monospace" font-size="11.8" fill="#A7AEB8" text-anchor="middle">
+                      <text x="32.75" y="118.75">0</text>
+                      <text x="78" y="9.5">5</text>
+                      <text x="123.25" y="118.75">10</text>
+                    </g>
+                    <circle class="body" cx="78" cy="70" r="42" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1.2" filter="url(#knobShadow)"/>
+                    <path d="M 40.41 83.68 A 40 40 0 0 0 115.59 83.68" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="78" cy="70" r="35" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                    <circle class="bevel" cx="78" cy="70" r="41.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.8"/>
+                    <path d="M 41.35 56.66 A 39 39 0 0 1 114.65 56.66" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2.4" stroke-linecap="round"/>
+                    <line x1="92.71" y1="51.04" x2="100.06" y2="41.55" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="6" stroke-linecap="round"/>
+                    <line x1="92.71" y1="51.04" x2="100.06" y2="41.55" stroke="#E3A857" stroke-width="3.5" stroke-linecap="round"/>
+                    </g>
+                  </svg>
+                  <span class="vchip" aria-hidden="true">6.40</span>
+                </div>
+              </div>
+              <div class="scale-caption etch">SCALE 0&#8211;10</div>
+            </section>
+
+            <div class="sep"><div></div></div>
+
+            <!-- LF ATTENUATION: continuous, permanent field REMOVED -->
+            <section class="group g-knob" aria-label="LF attenuation">
+              <div class="glabel big atten etch">ATTENUATION</div>
+              <div class="content">
+                <div class="knob big-knob" tabindex="0" role="slider" aria-label="LF Attenuation, unitless scale 0 to 10, value shown on hover/drag/focus"
+                     aria-valuemin="0" aria-valuemax="10" aria-valuenow="4.2" aria-valuetext="4.20">
+                  <svg width="156" height="112" viewBox="0 0 156 112" aria-hidden="true">
+                    <g transform="translate(78 62.5) scale(0.85) translate(-78 -70)">
+                    <path d="M 42.64 105.36 A 50 50 0 1 1 113.36 105.36" fill="none" stroke="#2E333C" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M 42.64 105.36 A 50 50 0 0 1 59.59 23.51" fill="none" stroke="#6FB3D2" stroke-width="3.5" stroke-linecap="round"/>
+                    <g stroke="#464D58" stroke-width="1.2">
+                      <line x1="25.69" y1="87.0" x2="20.94" y2="88.54"/>
+                      <line x1="23.68" y1="61.4" x2="18.74" y2="60.61"/>
+                      <line x1="33.5" y1="37.67" x2="29.46" y2="34.73"/>
+                      <line x1="53.03" y1="20.99" x2="50.76" y2="16.54"/>
+                      <line x1="102.97" y1="20.99" x2="105.24" y2="16.54"/>
+                      <line x1="122.5" y1="37.67" x2="126.54" y2="34.73"/>
+                      <line x1="132.32" y1="61.4" x2="137.26" y2="60.61"/>
+                      <line x1="130.31" y1="87.0" x2="135.06" y2="88.54"/>
+                    </g>
+                    <g stroke="#5A626E" stroke-width="1.8">
+                      <line x1="41.23" y1="106.77" x2="35.57" y2="112.43"/>
+                      <line x1="78.0" y1="18.0" x2="78.0" y2="10.0"/>
+                      <line x1="114.77" y1="106.77" x2="120.43" y2="112.43"/>
+                    </g>
+                    <g font-family="Cascadia Mono, Consolas, monospace" font-size="11.8" fill="#A7AEB8" text-anchor="middle">
+                      <text x="32.75" y="118.75">0</text>
+                      <text x="78" y="9.5">5</text>
+                      <text x="123.25" y="118.75">10</text>
+                    </g>
+                    <circle class="body" cx="78" cy="70" r="42" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1.2" filter="url(#knobShadow)"/>
+                    <path d="M 40.41 83.68 A 40 40 0 0 0 115.59 83.68" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="78" cy="70" r="35" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                    <circle class="bevel" cx="78" cy="70" r="41.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.8"/>
+                    <path d="M 41.35 56.66 A 39 39 0 0 1 114.65 56.66" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2.4" stroke-linecap="round"/>
+                    <line x1="69.17" y1="47.69" x2="64.75" y2="36.53" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="6" stroke-linecap="round"/>
+                    <line x1="69.17" y1="47.69" x2="64.75" y2="36.53" stroke="#6FB3D2" stroke-width="3.5" stroke-linecap="round"/>
+                    </g>
+                  </svg>
+                  <span class="vchip" aria-hidden="true">4.20</span>
+                </div>
+              </div>
+              <div class="scale-caption etch">SCALE 0&#8211;10</div>
+            </section>
+
+          </div>
+        </section>
+
+        <div class="band-groove" role="presentation"></div>
+
+        <!-- ============ BAND 2: HIGH FREQUENCY ============ -->
+        <section class="band band-hf" aria-label="High-frequency section">
+          <div class="band-label etch">HIGH-FREQUENCY SECTION</div>
+          <div class="band-row">
+
+            <!-- BOOST TRIO (amber) -->
+            <div class="subgroup">
+
+              <!-- BOOST FREQ: stepped selector, 7 positions, KEEPS the permanent compact field -->
+              <section class="group g-sel" aria-label="HF boost frequency">
+                <div class="glabel boost etch">BOOST FREQ &#183; kHz</div>
+                <div class="content">
+                  <div class="knob sel-knob" tabindex="0" role="slider"
+                       aria-label="HF boost frequency, stepped control, 7 positions: 3, 4, 5, 8, 10, 12, 16 kilohertz"
+                       aria-valuemin="1" aria-valuemax="7" aria-valuenow="4" aria-valuetext="8 kilohertz">
+                    <svg width="128" height="112" viewBox="0 0 128 112" aria-hidden="true">
+                      <g transform="translate(0 -8)">
+                      <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M 37.13 96.87 A 38 38 0 0 1 64.00 32.00" fill="none" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+                      <g stroke="#5A626E" stroke-width="2">
+                        <line x1="35.72" y1="98.28" x2="30.06" y2="103.94"/>
+                        <line x1="24.00" y1="70.00" x2="16.00" y2="70.00"/>
+                        <line x1="35.72" y1="41.72" x2="30.06" y2="36.06"/>
+                        <line x1="92.28" y1="41.72" x2="97.94" y2="36.06"/>
+                        <line x1="104.00" y1="70.00" x2="112.00" y2="70.00"/>
+                        <line x1="92.28" y1="98.28" x2="97.94" y2="103.94"/>
+                      </g>
+                      <line x1="64.00" y1="30.00" x2="64.00" y2="22.00" stroke="#E3A857" stroke-width="2.5"/>
+                      <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A7AEB8" text-anchor="middle">
+                        <text x="24.40" y="113.10">3</text>
+                        <text x="8.00" y="73.50">4</text>
+                        <text x="24.40" y="33.90">5</text>
+                        <text x="64.00" y="17.50" fill="#ECEEF1" font-weight="700">8</text>
+                        <text x="103.60" y="33.90">10</text>
+                        <text x="120.00" y="73.50">12</text>
+                        <text x="103.60" y="113.10">16</text>
+                      </g>
+                      <circle class="body" cx="64" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+                      <path d="M 37.22 79.75 A 28.5 28.5 0 0 0 90.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+                      <circle cx="64" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                      <circle class="bevel" cx="64" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+                      <path d="M 37.69 79.58 A 28 28 0 0 1 90.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+                      <line x1="64" y1="52" x2="64" y2="44" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+                      <line x1="64" y1="52" x2="64" y2="44" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+                <div class="readout-band">
+                  <div class="readout" tabindex="0" role="textbox" aria-label="HF boost frequency value, click to type; accepts only 3, 4, 5, 8, 10, 12 or 16 kHz">8 kHz</div>
+                </div>
+                <div class="scale-caption etch">STEPS 3&#8211;16 kHz</div>
+              </section>
+
+              <div class="sep"><div></div></div>
+
+              <!-- HF BOOST: continuous, permanent field REMOVED. STATIC EVIDENCE: chip rendered in drag state -->
+              <section class="group g-cont" aria-label="HF boost amount">
+                <div class="glabel boost etch">BOOST</div>
+                <div class="content">
+                  <div class="knob cont-knob chip-shown" tabindex="0" role="slider"
+                       aria-label="HF boost, unitless scale 0 to 10, value shown on hover/drag/focus"
+                       aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-valuetext="7.00">
+                    <svg width="116" height="112" viewBox="0 0 116 112" aria-hidden="true">
+                      <g transform="translate(0 -8)">
+                      <path d="M 31.13 96.87 A 38 38 0 1 1 84.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M 31.13 96.87 A 38 38 0 1 1 88.74 47.66" fill="none" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+                      <g stroke="#464D58" stroke-width="1">
+                        <line x1="19.96" y1="82.36" x2="16.15" y2="83.60"/>
+                        <line x1="18.49" y1="63.74" x2="14.54" y2="63.12"/>
+                        <line x1="25.64" y1="46.49" x2="22.40" y2="44.14"/>
+                        <line x1="39.84" y1="34.36" x2="38.02" y2="30.80"/>
+                        <line x1="76.16" y1="34.36" x2="77.98" y2="30.80"/>
+                        <line x1="90.36" y1="46.49" x2="93.60" y2="44.14"/>
+                        <line x1="97.51" y1="63.74" x2="101.46" y2="63.12"/>
+                        <line x1="96.04" y1="82.36" x2="99.85" y2="83.60"/>
+                      </g>
+                      <g stroke="#5A626E" stroke-width="1.5">
+                        <line x1="29.72" y1="98.28" x2="25.47" y2="102.53"/>
+                        <line x1="58.00" y1="30.00" x2="58.00" y2="24.00"/>
+                        <line x1="86.28" y1="98.28" x2="90.53" y2="102.53"/>
+                      </g>
+                      <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A7AEB8" text-anchor="middle">
+                        <text x="21.23" y="110.27">0</text>
+                        <text x="58.00" y="21.50">5</text>
+                        <text x="94.77" y="110.27">10</text>
+                      </g>
+                      <circle class="body" cx="58" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+                      <path d="M 31.22 79.75 A 28.5 28.5 0 0 0 84.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+                      <circle cx="58" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                      <circle class="bevel" cx="58" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+                      <path d="M 31.69 79.58 A 28 28 0 0 1 84.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+                      <line x1="72.56" y1="59.42" x2="79.03" y2="54.72" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+                      <line x1="72.56" y1="59.42" x2="79.03" y2="54.72" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+                      </g>
+                    </svg>
+                    <span class="vchip amber" aria-hidden="true">7.00</span>
+                  </div>
+                </div>
+                <div class="scale-caption etch">SCALE 0&#8211;10</div>
+              </section>
+
+              <div class="sep"><div></div></div>
+
+              <!-- BANDWIDTH: continuous 0-10 SHARP..BROAD, permanent field REMOVED -->
+              <section class="group g-cont" aria-label="HF boost bandwidth">
+                <div class="glabel boost etch">BANDWIDTH</div>
+                <div class="content">
+                  <div class="knob cont-knob" tabindex="0" role="slider" aria-label="HF boost bandwidth, unitless scale 0 to 10, sharp to broad, value shown on hover/drag/focus"
+                       aria-valuemin="0" aria-valuemax="10" aria-valuenow="3" aria-valuetext="3.00">
+                    <svg width="116" height="112" viewBox="0 0 116 112" aria-hidden="true">
+                      <g transform="translate(0 -8)">
+                      <path d="M 31.13 96.87 A 38 38 0 1 1 84.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M 31.13 96.87 A 38 38 0 0 1 27.26 47.66" fill="none" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+                      <g stroke="#464D58" stroke-width="1">
+                        <line x1="19.96" y1="82.36" x2="16.15" y2="83.60"/>
+                        <line x1="18.49" y1="63.74" x2="14.54" y2="63.12"/>
+                        <line x1="25.64" y1="46.49" x2="22.40" y2="44.14"/>
+                        <line x1="39.84" y1="34.36" x2="38.02" y2="30.80"/>
+                        <line x1="76.16" y1="34.36" x2="77.98" y2="30.80"/>
+                        <line x1="90.36" y1="46.49" x2="93.60" y2="44.14"/>
+                        <line x1="97.51" y1="63.74" x2="101.46" y2="63.12"/>
+                        <line x1="96.04" y1="82.36" x2="99.85" y2="83.60"/>
+                      </g>
+                      <g stroke="#5A626E" stroke-width="1.5">
+                        <line x1="29.72" y1="98.28" x2="25.47" y2="102.53"/>
+                        <line x1="58.00" y1="30.00" x2="58.00" y2="24.00"/>
+                        <line x1="86.28" y1="98.28" x2="90.53" y2="102.53"/>
+                      </g>
+                      <g font-family="Cascadia Mono, Consolas, monospace" font-size="8" fill="#A7AEB8" text-anchor="middle" letter-spacing="0.5">
+                        <text x="21.23" y="110.27">SHARP</text>
+                        <text x="94.77" y="110.27">BROAD</text>
+                      </g>
+                      <text x="58.00" y="21.50" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A7AEB8" text-anchor="middle">5</text>
+                      <circle class="body" cx="58" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+                      <path d="M 31.22 79.75 A 28.5 28.5 0 0 0 84.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+                      <circle cx="58" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                      <circle class="bevel" cx="58" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+                      <path d="M 31.69 79.58 A 28 28 0 0 1 84.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+                      <line x1="43.44" y1="59.42" x2="36.97" y2="54.72" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+                      <line x1="43.44" y1="59.42" x2="36.97" y2="54.72" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+                      </g>
+                    </svg>
+                    <span class="vchip" aria-hidden="true">3.00</span>
+                  </div>
+                </div>
+                <div class="scale-caption etch">SCALE 0&#8211;10</div>
+              </section>
+
+            </div>
+
+            <div class="groupgap" role="presentation"></div>
+
+            <!-- ATTENUATION PAIR (blue) -->
+            <div class="subgroup">
+
+              <!-- ATTEN FREQ: stepped selector, 3 positions, KEEPS the permanent compact field -->
+              <section class="group g-sel" aria-label="HF attenuation frequency">
+                <div class="glabel atten etch">ATTEN FREQ &#183; kHz</div>
+                <div class="content">
+                  <div class="knob sel-knob" tabindex="0" role="slider"
+                       aria-label="HF attenuation frequency, stepped control, 3 positions: 5, 10, 20 kilohertz"
+                       aria-valuemin="1" aria-valuemax="3" aria-valuenow="3" aria-valuetext="20 kilohertz">
+                    <svg width="128" height="112" viewBox="0 0 128 112" aria-hidden="true">
+                      <g transform="translate(0 -8)">
+                      <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+                      <g stroke="#5A626E" stroke-width="2">
+                        <line x1="35.72" y1="98.28" x2="30.06" y2="103.94"/>
+                        <line x1="64.00" y1="30.00" x2="64.00" y2="22.00"/>
+                      </g>
+                      <line x1="92.28" y1="98.28" x2="97.94" y2="103.94" stroke="#6FB3D2" stroke-width="2.5"/>
+                      <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A7AEB8" text-anchor="middle">
+                        <text x="24.40" y="113.10">5</text>
+                        <text x="64.00" y="17.50">10</text>
+                        <text x="103.60" y="113.10" fill="#ECEEF1" font-weight="700">20</text>
+                      </g>
+                      <circle class="body" cx="64" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+                      <path d="M 37.22 79.75 A 28.5 28.5 0 0 0 90.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+                      <circle cx="64" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                      <circle class="bevel" cx="64" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+                      <path d="M 37.69 79.58 A 28 28 0 0 1 90.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+                      <line x1="76.73" y1="82.73" x2="82.38" y2="88.38" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+                      <line x1="76.73" y1="82.73" x2="82.38" y2="88.38" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+                <div class="readout-band">
+                  <div class="readout" tabindex="0" role="textbox" aria-label="HF attenuation frequency value, click to type; accepts only 5, 10 or 20 kHz">20 kHz</div>
+                </div>
+                <div class="scale-caption etch">STEPS 5&#8211;20 kHz</div>
+              </section>
+
+              <div class="sep"><div></div></div>
+
+              <!-- HF ATTENUATION: continuous, permanent field REMOVED -->
+              <section class="group g-cont" aria-label="HF attenuation amount">
+                <div class="glabel atten etch">ATTENUATION</div>
+                <div class="content">
+                  <div class="knob cont-knob" tabindex="0" role="slider" aria-label="HF attenuation, unitless scale 0 to 10, value shown on hover/drag/focus"
+                       aria-valuemin="0" aria-valuemax="10" aria-valuenow="4" aria-valuetext="4.00">
+                    <svg width="116" height="112" viewBox="0 0 116 112" aria-hidden="true">
+                      <g transform="translate(0 -8)">
+                      <path d="M 31.13 96.87 A 38 38 0 1 1 84.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+                      <path d="M 31.13 96.87 A 38 38 0 0 1 40.75 36.14" fill="none" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+                      <g stroke="#464D58" stroke-width="1">
+                        <line x1="19.96" y1="82.36" x2="16.15" y2="83.60"/>
+                        <line x1="18.49" y1="63.74" x2="14.54" y2="63.12"/>
+                        <line x1="25.64" y1="46.49" x2="22.40" y2="44.14"/>
+                        <line x1="39.84" y1="34.36" x2="38.02" y2="30.80"/>
+                        <line x1="76.16" y1="34.36" x2="77.98" y2="30.80"/>
+                        <line x1="90.36" y1="46.49" x2="93.60" y2="44.14"/>
+                        <line x1="97.51" y1="63.74" x2="101.46" y2="63.12"/>
+                        <line x1="96.04" y1="82.36" x2="99.85" y2="83.60"/>
+                      </g>
+                      <g stroke="#5A626E" stroke-width="1.5">
+                        <line x1="29.72" y1="98.28" x2="25.47" y2="102.53"/>
+                        <line x1="58.00" y1="30.00" x2="58.00" y2="24.00"/>
+                        <line x1="86.28" y1="98.28" x2="90.53" y2="102.53"/>
+                      </g>
+                      <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#A7AEB8" text-anchor="middle">
+                        <text x="21.23" y="110.27">0</text>
+                        <text x="58.00" y="21.50">5</text>
+                        <text x="94.77" y="110.27">10</text>
+                      </g>
+                      <circle class="body" cx="58" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+                      <path d="M 31.22 79.75 A 28.5 28.5 0 0 0 84.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+                      <circle cx="58" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                      <circle class="bevel" cx="58" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+                      <path d="M 31.69 79.58 A 28 28 0 0 1 84.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+                      <line x1="49.83" y1="53.96" x2="46.20" y2="46.83" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+                      <line x1="49.83" y1="53.96" x2="46.20" y2="46.83" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+                      </g>
+                    </svg>
+                    <span class="vchip" aria-hidden="true">4.00</span>
+                  </div>
+                </div>
+                <div class="scale-caption etch">SCALE 0&#8211;10</div>
+              </section>
+
+            </div>
+          </div>
+        </section>
+
+        </div><!-- /bands -->
+
+        <div class="sep sep-v"><div></div></div>
+
+        <!-- ============ MASTER COLUMN: global controls, one instance for the whole unit ============ -->
+        <aside class="master" aria-label="Global controls">
+
+          <!-- OUTPUT TRIM: single control, KEEPS the permanent compact dB field -->
+          <section class="group g-trim" aria-label="Output trim" style="width:124px;">
+            <div class="glabel etch">OUTPUT TRIM</div>
+            <div class="content">
+              <div class="knob trim-knob" tabindex="0" role="slider" aria-label="Output trim, minus 12 to plus 12 decibels"
+                   aria-valuemin="-12" aria-valuemax="12" aria-valuenow="0" aria-valuetext="plus 0.0 dB">
+                <svg width="112" height="112" viewBox="0 0 112 112" aria-hidden="true">
+                  <g transform="translate(0 -8)">
+                  <path d="M 29.13 96.87 A 38 38 0 1 1 82.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+                  <g stroke="#464D58" stroke-width="1">
+                    <line x1="26.3" y1="99.7" x2="23.47" y2="102.53"/>
+                    <line x1="17.2" y1="53.93" x2="13.5" y2="52.4"/>
+                    <line x1="94.8" y1="53.93" x2="98.5" y2="52.4"/>
+                    <line x1="85.7" y1="99.7" x2="88.53" y2="102.53"/>
+                  </g>
+                  <line x1="56.0" y1="30.0" x2="56.0" y2="24.0" stroke="#5A626E" stroke-width="1.5"/>
+                  <circle class="body" cx="56" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+                  <path d="M 29.22 79.75 A 28.5 28.5 0 0 0 82.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="56" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+                  <circle class="bevel" cx="56" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+                  <path d="M 29.69 60.42 A 28 28 0 0 1 82.31 60.42" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="56" y1="52" x2="56" y2="44" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="4.5" stroke-linecap="round"/>
+                  <line x1="56" y1="52" x2="56" y2="44" stroke="#A7AEB8" stroke-width="2.5" stroke-linecap="round"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <div class="readout-band">
+              <div class="readout small" tabindex="0" role="textbox" aria-label="Trim value, click to type">+0.0 dB</div>
+            </div>
+            <div class="scale-caption etch">&#8722;12 &#8230; +12 dB</div>
+          </section>
+
+          <!-- EQ IN: HORIZONTAL two-position lever (section enable for the WHOLE unit, NOT host bypass).
+               OFF = lever at left, ON = lever at right. State reads from lever position + bold label;
+               colour is a secondary cue; the LED below stays only as an indicator. -->
+          <section class="group g-toggle" aria-label="EQ IN, global" style="width:124px;">
+            <div class="glabel etch">EQ IN</div>
+            <div class="content">
+              <div class="toggle" tabindex="0" role="switch" aria-checked="true"
+                   aria-label="EQ IN, section enable for the whole unit; not host bypass"
+                   title="EQ IN &#8212; correction enable for LF and HF sections (not host bypass)">
+                <svg width="116" height="60" viewBox="0 0 116 60" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="leverSteel" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#CBD1DA"/>
+                      <stop offset="30%" stop-color="#9AA2AD"/>
+                      <stop offset="58%" stop-color="#5A626D"/>
+                      <stop offset="86%" stop-color="#333943"/>
+                      <stop offset="100%" stop-color="#2A2F37"/>
+                    </linearGradient>
+                    <radialGradient id="collarSteel" cx="40%" cy="30%" r="80%">
+                      <stop offset="0%" stop-color="#7E8794"/>
+                      <stop offset="45%" stop-color="#4A515C"/>
+                      <stop offset="80%" stop-color="#2B303A"/>
+                      <stop offset="100%" stop-color="#1D2129"/>
+                    </radialGradient>
+                    <linearGradient id="bezelRecess" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#0C0E12"/>
+                      <stop offset="100%" stop-color="#13161C"/>
+                    </linearGradient>
+                    <filter id="leverShadow" x="-60%" y="-60%" width="220%" height="220%">
+                      <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.6"/>
+                    </filter>
+                  </defs>
+                  <!-- engraved position labels (above the lever, so they never collide with the arm) -->
+                  <text class="lbl lbl-off" x="9" y="11" text-anchor="start">OFF</text>
+                  <text class="lbl lbl-on" x="107" y="11" text-anchor="end">ON</text>
+                  <!-- recessed bezel plate -->
+                  <rect x="2" y="15" width="112" height="42" rx="13" fill="url(#bezelRecess)" stroke="#060709" stroke-width="1"/>
+                  <rect x="3.5" y="16.5" width="109" height="39" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+                  <!-- travel slot with two end wells (discrete detents) -->
+                  <rect x="16" y="30" width="84" height="12" rx="6" fill="#08090C" stroke="#050608" stroke-width="1"/>
+                  <circle cx="26" cy="36" r="9" fill="#060709"/>
+                  <circle cx="90" cy="36" r="9" fill="#060709"/>
+                  <line x1="18" y1="36" x2="98" y2="36" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+                  <!-- central pivot collar -->
+                  <g filter="url(#leverShadow)">
+                    <circle cx="58" cy="36" r="13.5" fill="url(#collarSteel)" stroke="#101318" stroke-width="1"/>
+                  </g>
+                  <path d="M 45.5 32 A 12.5 12.5 0 0 1 70.5 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.1" stroke-linecap="round"/>
+                  <circle cx="58" cy="36" r="7" fill="#0A0C0F" stroke="#060709" stroke-width="1"/>
+                  <path d="M 52.5 40.5 A 6 6 0 0 0 63.5 40.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" stroke-linecap="round"/>
+                  <!-- lever, ON position (points right) -->
+                  <g class="lever-on" filter="url(#leverShadow)">
+                    <rect x="58" y="31.5" width="30" height="9" rx="4.5" fill="url(#leverSteel)"/>
+                    <line x1="62" y1="33.4" x2="85" y2="33.4" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.4" stroke-linecap="round"/>
+                    <circle cx="86" cy="36" r="6.5" fill="url(#leverSteel)"/>
+                    <path d="M 82.5 33.5 A 5.5 5.5 0 0 1 89.5 33.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1" stroke-linecap="round"/>
+                  </g>
+                  <!-- lever, OFF position (points left); visibility switches via .is-off (render aid for the OFF frame) -->
+                  <g class="lever-off" filter="url(#leverShadow)">
+                    <rect x="28" y="31.5" width="30" height="9" rx="4.5" fill="url(#leverSteel)"/>
+                    <line x1="31" y1="33.4" x2="54" y2="33.4" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.4" stroke-linecap="round"/>
+                    <circle cx="30" cy="36" r="6.5" fill="url(#leverSteel)"/>
+                    <path d="M 26.5 33.5 A 5.5 5.5 0 0 1 33.5 33.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1" stroke-linecap="round"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            <div class="led-band"><span class="led-ring"><span class="led"></span></span></div>
+            <div class="scale-caption narrow etch">NOT HOST BYPASS</div>
+          </section>
+        </aside>
+
+      </main>
+      <!-- A5.2: the service strip (gesture hints + duplicated version) is REMOVED from the window.
+           Gesture behaviour stays documented in 02-ui-spec.md section 4 and is exposed via
+           help/tooltip in the PROPOSAL; the version token lives once, in the header. -->
+    </div>
+
+    <div class="ear ear-r">
+      <svg class="ear-screw" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><use href="#screw16"/></svg>
+      <svg class="ear-screw" width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><use href="#screw16"/></svg>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  /* Render aid ONLY: "#off" selects the static OFF lever frame (same mechanism as A5.1).
+     No interaction is implemented here; toggle/drag/focus/chip behavior stays a PROPOSAL
+     documented in 08-variant-compact.md. */
+  if (location.hash === '#off') {
+    document.documentElement.classList.add('is-off');
+    var t = document.querySelector('.toggle');
+    if (t) { t.setAttribute('aria-checked', 'false'); }
+  }
+</script>
+</body>
+</html>

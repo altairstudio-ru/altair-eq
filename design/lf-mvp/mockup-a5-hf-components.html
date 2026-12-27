@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<!--
+  AltaiR EQ - UI design proposal (A5 HF section: COMPONENT SHEET for the knob)
+  Date: 2026-11-22. Status: PROPOSAL. Not a specification, not a product implementation.
+  Companion to mockup-a5-hf.html (full window, APPROVED by the user for viewing as-is - NOT redone here).
+  This sheet closes HF-BRIEF-RU.md items 15 and 17: the knob component is shown OUTSIDE the full window
+  in six extreme / fractional states:
+    S1  7-position selector (3/4/5/8/10/12/16 kHz) at MIN = 3 kHz   (pointer bottom-left, 135 deg)
+    S2  7-position selector at MAX = 16 kHz                          (pointer bottom-right, 45 deg)
+    S3  3-position selector (5/10/20 kHz) at MIN = 5 kHz             (pointer bottom-left, 135 deg)
+    S4  3-position selector at MAX = 20 kHz                          (pointer bottom-right, 45 deg)
+    S5  continuous 0-10 with FRACTIONAL value, BOOST = 6.4           (angle law 135 deg + 27 deg per unit)
+    S6  continuous 0-10 with FRACTIONAL value, BANDWIDTH = 2.7, with SHARP (left) / BROAD (right) labels
+  Stepped detents: 7 pos angle = 135 + 45*i (i=0..6); 3 pos angle = 135 + 135*i (i=0..2); the pointer is
+  drawn EXACTLY opposite the active tick (inner r18 -> outer r26, tick r40 -> r48, label r56).
+  At MIN the value arc degenerates to a short start-bead (3 deg stub, round cap) so the origin stays visible.
+
+  HONESTY OF SCOPE: every HF parameter remains a design PROPOSAL, not confirmed by the measurement
+  reference. This sheet tests ONLY label/tick/readout collisions in extreme positions and pointer alignment.
+  The brief's direction check (item 15, "направление проверено по отдельным кривым...") is DSP/measurement
+  work owned by another session - nothing about sound, curves or hardware emulation is claimed here.
+  Visual language (volumetric knob, plate, etching, tokens, fonts Bahnschrift + Cascadia Mono) is carried
+  over 1:1 from A5/A4; no new colors. Self-contained HTML/CSS/SVG, no network resources.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=760">
+<title>AltaiR EQ - HF Knob Component Sheet (A5)</title>
+<style>
+  :root{
+    color-scheme:dark; /* modern-web-guidance "color"/"dark-mode": match UA surfaces to the dark scheme */
+    /* tokens: spec 02 section 5 + A4 material tones, unchanged */
+    --bg:#14161A; --surface:#1B1E24; --surface-2:#262B33; --raised:#2E343E;
+    --line:#2E333C; --line-soft:#23272E; --line-strong:#454C58;
+    --text-hi:#ECEEF1; --text-mid:#A7AEB8; --text-low:#7C838C;
+    --boost:#E3A857; --atten:#6FB3D2; --trim:#A7AEB8;
+    --focus:#8AB4F8; --readout-bg:#101216;
+    --chip-line:#3A404A; --chip-text:#8A919B;
+    --plate-hi:#2C313A; --plate-mid:#262B33; --plate-lo:#1F232B;
+    --recess-line:#0D0F13;
+    --font-ui:Bahnschrift,"Segoe UI",sans-serif;
+    --font-mono:"Cascadia Mono",Consolas,monospace;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:760px; height:1056px; overflow:hidden;}
+  body{font-family:var(--font-ui); color:var(--text-hi); -webkit-font-smoothing:antialiased;
+    background:radial-gradient(130% 120% at 50% 0%, #12151A 0%, #0B0D10 55%, #070809 100%);}
+  .defs{position:absolute; width:0; height:0; overflow:hidden;}
+  .etch{text-shadow:0 -1px 0 rgba(0,0,0,0.55), 0 1px 0 rgba(255,255,255,0.06);}
+
+  .sheet{position:relative; width:760px; height:1012px; padding:18px 20px 16px;}
+
+  /* ---------- sheet header ---------- */
+  .sheet-head{display:flex; align-items:center; gap:10px; height:34px;}
+  .brand{font-size:15px; font-weight:700; letter-spacing:0.4px; white-space:nowrap;}
+  .hgroove{width:1px; height:20px; background:rgba(0,0,0,0.55); box-shadow:1px 0 0 rgba(255,255,255,0.05);}
+  .sheet-title{font-size:10px; letter-spacing:1.5px; color:var(--text-low); white-space:nowrap;}
+  .head-right{margin-left:auto; display:flex; align-items:center; gap:8px;}
+  .chip{display:inline-flex; align-items:center; height:16px; padding:0 6px;
+    border:1px solid var(--chip-line); border-radius:3px; font-size:9px; font-weight:600;
+    letter-spacing:1px; color:var(--text-mid); background:rgba(20,22,26,0.5);
+    box-shadow:inset 0 1px 2px rgba(0,0,0,0.4); white-space:nowrap;}
+  .chip-proposal{color:var(--chip-text);}
+  .sheet-sub{margin:6px 0 14px; font-size:10.5px; color:var(--text-low); letter-spacing:0.2px;}
+
+  /* ---------- grid of sample cards ---------- */
+  .grid{display:grid; grid-template-columns:340px 340px; grid-auto-rows:290px; gap:20px; justify-content:center;}
+  .card{display:flex; flex-direction:column; align-items:center; padding:12px 14px 10px; border-radius:5px;
+    background:linear-gradient(160deg, var(--plate-hi) 0%, var(--plate-mid) 45%, var(--plate-lo) 100%);
+    border:1px solid var(--recess-line);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.10), inset 0 -1px 0 rgba(0,0,0,0.6),
+      0 6px 16px rgba(0,0,0,0.45);}
+  .card-head{width:100%; display:flex; align-items:baseline; gap:8px; height:15px;}
+  .card-id{font-size:10px; font-weight:700; letter-spacing:1px; color:var(--text-mid); white-space:nowrap;}
+  .card-tag{margin-left:auto; font-size:8.5px; font-weight:600; letter-spacing:0.8px; padding:1px 5px;
+    border-radius:3px; border:1px solid var(--chip-line); color:var(--chip-text); white-space:nowrap;}
+  .card-tag.min,.card-tag.max{border-color:#4A515C;}
+
+  .glabel{height:14px; margin-top:4px; font-size:11px; font-weight:600; letter-spacing:1.2px;
+    color:var(--text-mid); text-align:center; white-space:nowrap;}
+  .glabel.boost{color:var(--boost);}
+  .glabel.atten{color:var(--atten);}
+
+  .knob{margin-top:2px;}
+  .knob svg{display:block;}
+
+  .readout-band{height:34px; display:flex; align-items:center; justify-content:center;}
+  .readout{width:92px; height:30px; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(180deg, #0B0D10, var(--readout-bg)); border:1px solid var(--line);
+    border-radius:4px; font-family:var(--font-mono); font-size:18px; color:var(--text-hi);
+    box-shadow:inset 0 2px 4px rgba(0,0,0,0.65), inset 0 -1px 0 rgba(255,255,255,0.04), 0 1px 0 rgba(255,255,255,0.05);}
+  .readout.typed1{font-size:18px;}
+  .scale-caption{height:13px; margin-top:2px; font-size:10px; letter-spacing:0.8px;
+    color:var(--text-low); text-align:center; white-space:nowrap;}
+
+  .note{margin-top:8px; max-width:300px; font-size:9.5px; line-height:1.35; letter-spacing:0.1px;
+    color:var(--text-low); text-align:center;}
+
+  .sheet-foot{margin-top:16px; display:flex; justify-content:space-between; align-items:center;}
+  .foot-tag{font-size:9.5px; letter-spacing:0.8px; color:var(--text-low); white-space:nowrap;}
+</style>
+</head>
+<body>
+
+<!-- shared volumetric knob gradients, copied from mockup-a5-hf.html (same ids/materials) -->
+<svg class="defs" aria-hidden="true">
+  <defs>
+    <radialGradient id="gradKnob" cx="40%" cy="30%" r="78%">
+      <stop offset="0%" stop-color="#3B4250"/>
+      <stop offset="32%" stop-color="#2A2F39"/>
+      <stop offset="70%" stop-color="#1F232B"/>
+      <stop offset="100%" stop-color="#171A20"/>
+    </radialGradient>
+    <radialGradient id="capKnob" cx="42%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#2C313B"/>
+      <stop offset="65%" stop-color="#23272F"/>
+      <stop offset="100%" stop-color="#1A1D24"/>
+    </radialGradient>
+    <linearGradient id="bevKnob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#576172"/>
+      <stop offset="45%" stop-color="#2E333C"/>
+      <stop offset="100%" stop-color="#15181D"/>
+    </linearGradient>
+    <filter id="knobShadowSm" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="sheet">
+
+  <div class="sheet-head">
+    <span class="brand etch">AltaiR EQ</span>
+    <div class="hgroove"></div>
+    <span class="sheet-title etch">HF SECTION &#183; KNOB COMPONENT SHEET</span>
+    <div class="head-right">
+      <span class="chip chip-proposal etch" title="HF section and all its parameters are a design proposal; the measurement reference fixes the LF section only">PROPOSAL</span>
+      <span class="chip etch">A5</span>
+    </div>
+  </div>
+  <p class="sheet-sub etch">Six component states outside the full window: stepped selectors at MIN and MAX, continuous knobs at
+    fractional values. Check &#8212; pointer bottom-left at min / bottom-right at max, strictly on the tick,
+    and labels never collide with ticks or the readout.</p>
+
+  <div class="grid">
+
+    <!-- ================= S1: 7-position selector, MIN = 3 kHz (amber) ================= -->
+    <section class="card" aria-label="Sample S1, 7-position boost frequency selector at minimum">
+      <div class="card-head"><span class="card-id etch">S1 &#183; BOOST FREQ &#183; 7-POS SELECTOR</span><span class="card-tag min etch">MIN &#183; i=0 &#183; 135&#176;</span></div>
+      <div class="glabel boost etch">BOOST FREQ &#183; kHz</div>
+      <div class="knob" tabindex="0" role="slider"
+           aria-label="HF boost frequency, stepped control, 7 positions: 3, 4, 5, 8, 10, 12, 16 kilohertz"
+           aria-valuemin="1" aria-valuemax="7" aria-valuenow="1" aria-valuetext="3 kilohertz">
+        <svg width="128" height="136" viewBox="0 0 128 136" aria-hidden="true">
+          <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- degenerate value arc at MIN: 3-deg start bead so the origin stays visible -->
+          <path d="M 37.13 96.87 A 38 38 0 0 1 35.77 95.42" fill="none" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+          <!-- detent ticks, i=1..6 neutral; active tick i=0 amber + thicker -->
+          <g stroke="#5A626E" stroke-width="2">
+            <line x1="24.00" y1="70.00" x2="16.00" y2="70.00"/>
+            <line x1="35.72" y1="41.72" x2="30.06" y2="36.06"/>
+            <line x1="64.00" y1="30.00" x2="64.00" y2="22.00"/>
+            <line x1="92.28" y1="41.72" x2="97.94" y2="36.06"/>
+            <line x1="104.00" y1="70.00" x2="112.00" y2="70.00"/>
+            <line x1="92.28" y1="98.28" x2="97.94" y2="103.94"/>
+          </g>
+          <line x1="35.72" y1="98.28" x2="30.06" y2="103.94" stroke="#E3A857" stroke-width="2.5"/>
+          <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#7C838C" text-anchor="middle">
+            <text x="24.40" y="113.10" fill="#ECEEF1" font-weight="700">3</text>
+            <text x="8.00" y="73.50">4</text>
+            <text x="24.40" y="33.90">5</text>
+            <text x="64.00" y="17.50">8</text>
+            <text x="103.60" y="33.90">10</text>
+            <text x="120.00" y="73.50">12</text>
+            <text x="103.60" y="113.10">16</text>
+          </g>
+          <circle class="body" cx="64" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+          <path d="M 37.22 79.75 A 28.5 28.5 0 0 0 90.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="64" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+          <circle class="bevel" cx="64" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+          <path d="M 37.69 79.58 A 28 28 0 0 1 90.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- pointer bottom-left (135 deg), strictly opposite the 3 kHz tick -->
+          <line x1="51.27" y1="82.73" x2="45.62" y2="88.38" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+          <line x1="51.27" y1="82.73" x2="45.62" y2="88.38" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="readout-band">
+        <div class="readout" tabindex="0" role="textbox" aria-label="HF boost frequency value, click to type; accepts only 3, 4, 5, 8, 10, 12 or 16 kHz">3 kHz</div>
+      </div>
+      <div class="scale-caption etch">STEPS 3&#8211;16 kHz</div>
+      <p class="note etch">Min: pointer down-left, on the tick; label &#8220;3&#8220; bold, clear of tick and readout.</p>
+    </section>
+
+    <!-- ================= S2: 7-position selector, MAX = 16 kHz (amber) ================= -->
+    <section class="card" aria-label="Sample S2, 7-position boost frequency selector at maximum">
+      <div class="card-head"><span class="card-id etch">S2 &#183; BOOST FREQ &#183; 7-POS SELECTOR</span><span class="card-tag max etch">MAX &#183; i=6 &#183; 405&#176;</span></div>
+      <div class="glabel boost etch">BOOST FREQ &#183; kHz</div>
+      <div class="knob" tabindex="0" role="slider"
+           aria-label="HF boost frequency, stepped control, 7 positions: 3, 4, 5, 8, 10, 12, 16 kilohertz"
+           aria-valuemin="1" aria-valuemax="7" aria-valuenow="7" aria-valuetext="16 kilohertz">
+        <svg width="128" height="136" viewBox="0 0 128 136" aria-hidden="true">
+          <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- value arc covers the full 270-deg sweep at MAX -->
+          <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+          <g stroke="#5A626E" stroke-width="2">
+            <line x1="35.72" y1="98.28" x2="30.06" y2="103.94"/>
+            <line x1="24.00" y1="70.00" x2="16.00" y2="70.00"/>
+            <line x1="35.72" y1="41.72" x2="30.06" y2="36.06"/>
+            <line x1="64.00" y1="30.00" x2="64.00" y2="22.00"/>
+            <line x1="92.28" y1="41.72" x2="97.94" y2="36.06"/>
+            <line x1="104.00" y1="70.00" x2="112.00" y2="70.00"/>
+          </g>
+          <line x1="92.28" y1="98.28" x2="97.94" y2="103.94" stroke="#E3A857" stroke-width="2.5"/>
+          <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#7C838C" text-anchor="middle">
+            <text x="24.40" y="113.10">3</text>
+            <text x="8.00" y="73.50">4</text>
+            <text x="24.40" y="33.90">5</text>
+            <text x="64.00" y="17.50">8</text>
+            <text x="103.60" y="33.90">10</text>
+            <text x="120.00" y="73.50">12</text>
+            <text x="103.60" y="113.10" fill="#ECEEF1" font-weight="700">16</text>
+          </g>
+          <circle class="body" cx="64" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+          <path d="M 37.22 79.75 A 28.5 28.5 0 0 0 90.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="64" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+          <circle class="bevel" cx="64" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+          <path d="M 37.69 79.58 A 28 28 0 0 1 90.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- pointer bottom-right (45 deg), strictly opposite the 16 kHz tick -->
+          <line x1="76.73" y1="82.73" x2="82.38" y2="88.38" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+          <line x1="76.73" y1="82.73" x2="82.38" y2="88.38" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="readout-band">
+        <div class="readout" tabindex="0" role="textbox" aria-label="HF boost frequency value, click to type; accepts only 3, 4, 5, 8, 10, 12 or 16 kHz">16 kHz</div>
+      </div>
+      <div class="scale-caption etch">STEPS 3&#8211;16 kHz</div>
+      <p class="note etch">Max: pointer down-right, on the tick; label &#8220;16&#8220; two digits, no collision.</p>
+    </section>
+
+    <!-- ================= S3: 3-position selector, MIN = 5 kHz (blue) ================= -->
+    <section class="card" aria-label="Sample S3, 3-position attenuation frequency selector at minimum">
+      <div class="card-head"><span class="card-id etch">S3 &#183; ATTEN FREQ &#183; 3-POS SELECTOR</span><span class="card-tag min etch">MIN &#183; i=0 &#183; 135&#176;</span></div>
+      <div class="glabel atten etch">ATTEN FREQ &#183; kHz</div>
+      <div class="knob" tabindex="0" role="slider"
+           aria-label="HF attenuation frequency, stepped control, 3 positions: 5, 10, 20 kilohertz"
+           aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-valuetext="5 kilohertz">
+        <svg width="128" height="136" viewBox="0 0 128 136" aria-hidden="true">
+          <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 37.13 96.87 A 38 38 0 0 1 35.77 95.42" fill="none" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+          <g stroke="#5A626E" stroke-width="2">
+            <line x1="64.00" y1="30.00" x2="64.00" y2="22.00"/>
+            <line x1="92.28" y1="98.28" x2="97.94" y2="103.94"/>
+          </g>
+          <line x1="35.72" y1="98.28" x2="30.06" y2="103.94" stroke="#6FB3D2" stroke-width="2.5"/>
+          <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#7C838C" text-anchor="middle">
+            <text x="24.40" y="113.10" fill="#ECEEF1" font-weight="700">5</text>
+            <text x="64.00" y="17.50">10</text>
+            <text x="103.60" y="113.10">20</text>
+          </g>
+          <circle class="body" cx="64" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+          <path d="M 37.22 79.75 A 28.5 28.5 0 0 0 90.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="64" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+          <circle class="bevel" cx="64" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+          <path d="M 37.69 79.58 A 28 28 0 0 1 90.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- pointer bottom-left (135 deg), strictly opposite the 5 kHz tick -->
+          <line x1="51.27" y1="82.73" x2="45.62" y2="88.38" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+          <line x1="51.27" y1="82.73" x2="45.62" y2="88.38" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="readout-band">
+        <div class="readout" tabindex="0" role="textbox" aria-label="HF attenuation frequency value, click to type; accepts only 5, 10 or 20 kHz">5 kHz</div>
+      </div>
+      <div class="scale-caption etch">STEPS 5&#8211;20 kHz</div>
+      <p class="note etch">Min: sparse scale (135&#176; detents); &#8220;5&#8220; bold opposite the pointer.</p>
+    </section>
+
+    <!-- ================= S4: 3-position selector, MAX = 20 kHz (blue) ================= -->
+    <section class="card" aria-label="Sample S4, 3-position attenuation frequency selector at maximum">
+      <div class="card-head"><span class="card-id etch">S4 &#183; ATTEN FREQ &#183; 3-POS SELECTOR</span><span class="card-tag max etch">MAX &#183; i=2 &#183; 405&#176;</span></div>
+      <div class="glabel atten etch">ATTEN FREQ &#183; kHz</div>
+      <div class="knob" tabindex="0" role="slider"
+           aria-label="HF attenuation frequency, stepped control, 3 positions: 5, 10, 20 kilohertz"
+           aria-valuemin="1" aria-valuemax="3" aria-valuenow="3" aria-valuetext="20 kilohertz">
+        <svg width="128" height="136" viewBox="0 0 128 136" aria-hidden="true">
+          <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 37.13 96.87 A 38 38 0 1 1 90.87 96.87" fill="none" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+          <g stroke="#5A626E" stroke-width="2">
+            <line x1="35.72" y1="98.28" x2="30.06" y2="103.94"/>
+            <line x1="64.00" y1="30.00" x2="64.00" y2="22.00"/>
+          </g>
+          <line x1="92.28" y1="98.28" x2="97.94" y2="103.94" stroke="#6FB3D2" stroke-width="2.5"/>
+          <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#7C838C" text-anchor="middle">
+            <text x="24.40" y="113.10">5</text>
+            <text x="64.00" y="17.50">10</text>
+            <text x="103.60" y="113.10" fill="#ECEEF1" font-weight="700">20</text>
+          </g>
+          <circle class="body" cx="64" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+          <path d="M 37.22 79.75 A 28.5 28.5 0 0 0 90.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="64" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+          <circle class="bevel" cx="64" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+          <path d="M 37.69 79.58 A 28 28 0 0 1 90.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- pointer bottom-right (45 deg), strictly opposite the 20 kHz tick -->
+          <line x1="76.73" y1="82.73" x2="82.38" y2="88.38" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+          <line x1="76.73" y1="82.73" x2="82.38" y2="88.38" stroke="#6FB3D2" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="readout-band">
+        <div class="readout" tabindex="0" role="textbox" aria-label="HF attenuation frequency value, click to type; accepts only 5, 10 or 20 kHz">20 kHz</div>
+      </div>
+      <div class="scale-caption etch">STEPS 5&#8211;20 kHz</div>
+      <p class="note etch">Max: full blue arc, pointer down-right; &#8220;20&#8220; bold, clear of the readout.</p>
+    </section>
+
+    <!-- ================= S5: continuous BOOST = 6.4 (amber) ================= -->
+    <section class="card" aria-label="Sample S5, continuous boost knob at fractional value 6.4">
+      <div class="card-head"><span class="card-id etch">S5 &#183; BOOST &#183; CONTINUOUS</span><span class="card-tag etch">FRACTIONAL &#183; 307.8&#176;</span></div>
+      <div class="glabel boost etch">BOOST</div>
+      <div class="knob" tabindex="0" role="slider" aria-label="HF boost, unitless scale 0 to 10 (proposal)"
+           aria-valuemin="0" aria-valuemax="10" aria-valuenow="6.4" aria-valuetext="6.4">
+        <svg width="116" height="136" viewBox="0 0 116 136" aria-hidden="true">
+          <path d="M 31.13 96.87 A 38 38 0 1 1 84.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 31.13 96.87 A 38 38 0 0 1 81.29 39.97" fill="none" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+          <g stroke="#464D58" stroke-width="1">
+            <line x1="19.96" y1="82.36" x2="16.15" y2="83.60"/>
+            <line x1="18.49" y1="63.74" x2="14.54" y2="63.12"/>
+            <line x1="25.64" y1="46.49" x2="22.40" y2="44.14"/>
+            <line x1="39.84" y1="34.36" x2="38.02" y2="30.80"/>
+            <line x1="76.16" y1="34.36" x2="77.98" y2="30.80"/>
+            <line x1="90.36" y1="46.49" x2="93.60" y2="44.14"/>
+            <line x1="97.51" y1="63.74" x2="101.46" y2="63.12"/>
+            <line x1="96.04" y1="82.36" x2="99.85" y2="83.60"/>
+          </g>
+          <g stroke="#5A626E" stroke-width="1.5">
+            <line x1="29.72" y1="98.28" x2="25.47" y2="102.53"/>
+            <line x1="58.00" y1="30.00" x2="58.00" y2="24.00"/>
+            <line x1="86.28" y1="98.28" x2="90.53" y2="102.53"/>
+          </g>
+          <g font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#7C838C" text-anchor="middle">
+            <text x="21.23" y="110.27">0</text>
+            <text x="58.00" y="21.50">5</text>
+            <text x="94.77" y="110.27">10</text>
+          </g>
+          <circle class="body" cx="58" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+          <path d="M 31.22 79.75 A 28.5 28.5 0 0 0 84.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="58" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+          <circle class="bevel" cx="58" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+          <path d="M 31.69 79.58 A 28 28 0 0 1 84.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- pointer at v=6.4: angle = 135 + 27 x 6.4 = 307.8 deg (fractional, between ticks 6 and 7) -->
+          <line x1="69.03" y1="55.78" x2="73.94" y2="49.46" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+          <line x1="69.03" y1="55.78" x2="73.94" y2="49.46" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="readout-band">
+        <div class="readout" tabindex="0" role="textbox" aria-label="HF boost value, click to type">6.4</div>
+      </div>
+      <div class="scale-caption etch">SCALE 0&#8211;10</div>
+      <p class="note etch">Fractional 6.4: pointer rests between minor ticks 6 and 7, arc end matches it.</p>
+    </section>
+
+    <!-- ================= S6: continuous BANDWIDTH = 2.7, SHARP/BROAD (amber) ================= -->
+    <section class="card" aria-label="Sample S6, continuous bandwidth knob at fractional value 2.7 with SHARP and BROAD labels">
+      <div class="card-head"><span class="card-id etch">S6 &#183; BANDWIDTH &#183; CONTINUOUS</span><span class="card-tag etch">FRACTIONAL &#183; 207.9&#176;</span></div>
+      <div class="glabel boost etch">BANDWIDTH</div>
+      <div class="knob" tabindex="0" role="slider" aria-label="HF boost bandwidth, unitless scale 0 to 10, sharp to broad (proposal)"
+           aria-valuemin="0" aria-valuemax="10" aria-valuenow="2.7" aria-valuetext="2.7">
+        <svg width="116" height="136" viewBox="0 0 116 136" aria-hidden="true">
+          <path d="M 31.13 96.87 A 38 38 0 1 1 84.87 96.87" fill="none" stroke="#2E333C" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 31.13 96.87 A 38 38 0 0 1 24.42 52.22" fill="none" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+          <g stroke="#464D58" stroke-width="1">
+            <line x1="19.96" y1="82.36" x2="16.15" y2="83.60"/>
+            <line x1="18.49" y1="63.74" x2="14.54" y2="63.12"/>
+            <line x1="25.64" y1="46.49" x2="22.40" y2="44.14"/>
+            <line x1="39.84" y1="34.36" x2="38.02" y2="30.80"/>
+            <line x1="76.16" y1="34.36" x2="77.98" y2="30.80"/>
+            <line x1="90.36" y1="46.49" x2="93.60" y2="44.14"/>
+            <line x1="97.51" y1="63.74" x2="101.46" y2="63.12"/>
+            <line x1="96.04" y1="82.36" x2="99.85" y2="83.60"/>
+          </g>
+          <g stroke="#5A626E" stroke-width="1.5">
+            <line x1="29.72" y1="98.28" x2="25.47" y2="102.53"/>
+            <line x1="58.00" y1="30.00" x2="58.00" y2="24.00"/>
+            <line x1="86.28" y1="98.28" x2="90.53" y2="102.53"/>
+          </g>
+          <!-- directional words replace 0/10 at the lower ends (SHARP left, BROAD right), 5 kept -->
+          <g font-family="Cascadia Mono, Consolas, monospace" font-size="8" fill="#A7AEB8" text-anchor="middle" letter-spacing="0.5">
+            <text x="21.23" y="110.27">SHARP</text>
+            <text x="94.77" y="110.27">BROAD</text>
+          </g>
+          <text x="58.00" y="21.50" font-family="Cascadia Mono, Consolas, monospace" font-size="10" fill="#7C838C" text-anchor="middle">5</text>
+          <circle class="body" cx="58" cy="70" r="30" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="1" filter="url(#knobShadowSm)"/>
+          <path d="M 31.22 79.75 A 28.5 28.5 0 0 0 84.78 79.75" fill="none" stroke="#000000" stroke-opacity="0.30" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="58" cy="70" r="24.5" fill="url(#capKnob)" stroke="#14171C" stroke-width="1"/>
+          <circle class="bevel" cx="58" cy="70" r="29.5" fill="none" stroke="url(#bevKnob)" stroke-width="1.5"/>
+          <path d="M 31.69 79.58 A 28 28 0 0 1 84.31 79.58" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- pointer at v=2.7: angle = 135 + 27 x 2.7 = 207.9 deg (between minor ticks 2 and 3) -->
+          <line x1="42.09" y1="61.58" x2="35.02" y2="57.83" stroke="#0A0C0F" stroke-opacity="0.60" stroke-width="5" stroke-linecap="round"/>
+          <line x1="42.09" y1="61.58" x2="35.02" y2="57.83" stroke="#E3A857" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="readout-band">
+        <div class="readout" tabindex="0" role="textbox" aria-label="Bandwidth value, click to type">2.7</div>
+      </div>
+      <div class="scale-caption etch">SCALE 0&#8211;10</div>
+      <p class="note etch">Fractional 2.7 with SHARP / BROAD words at the lower ends, readable (not color-only).</p>
+    </section>
+
+  </div>
+
+  <div class="sheet-foot">
+    <span class="foot-tag etch">KNOB COMPONENT &#183; 2 MODES &#183; SWEEP 270&#176; &#183; MIN 135&#176; / MAX 405&#176;</span>
+    <span class="foot-tag etch">DESIGN PROPOSAL v0.1 &#183; 2026-11-22</span>
+  </div>
+</div>
+</body>
+</html>

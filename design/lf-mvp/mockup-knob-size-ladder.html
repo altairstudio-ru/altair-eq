@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<!--
+  AltaiR EQ - UI design (KNOB SIZE LADDER - decision artifact for A5.3 "Reference Density")
+  Date: 2026-11-23. Status: RESEARCH/DECISION MOCKUP (static, no behavior).
+  Purpose: the SAME knob component family (continuous 0-10 at value 6.40; stepped 7-position
+  selector at "8 kHz") rendered at 1:1 at block sizes 156 / 112 / 88 / 72 / 64 / 56 logical px,
+  so the owner can SEE where the 7 dial numerals stop being readable. Nothing is faked:
+  tick font scales as 0.09 x S exactly as a naive "shrink the A5.2 component" would do.
+  Column C shows the proposed way out at small sizes: dial carries ticks only, the 7 numerals
+  move to a FIXED 10px engraved scale line under the knob (UAD-style linear scale), plus the
+  permanent value field at a fixed readable 12px.
+  Geometry family inherited from A5.1/A5.2: one component, two modes; continuous
+  angle = -135deg + 27deg*v (min bottom-left, max bottom-right, 270deg sweep); stepped 7x45deg;
+  pointer strictly on the tick; amber #E3A857 fill arc; materials/palette per 02-ui-spec.md.
+  SVG is emitted by an inline deterministic script (a render helper only); no interaction.
+  Fonts Bahnschrift + Cascadia Mono; self-contained, no network resources.
+-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>AltaiR EQ - knob size ladder (A5.3 decision)</title>
+<style>
+  :root{
+    color-scheme:dark;
+    --plate:#262B33; --text-hi:#ECEEF1; --text-mid:#A7AEB8; --text-low:#7C838C;
+    --boost:#E3A857; --line:#2E333C; --readout-bg:#101216;
+    --font-ui:Bahnschrift,"Segoe UI",sans-serif;
+    --font-mono:"Cascadia Mono",Consolas,monospace;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:960px; overflow:hidden;}
+  body{font-family:var(--font-ui); color:var(--text-hi); background:#12151A;
+    -webkit-font-smoothing:antialiased;}
+  .defs{position:absolute; width:0; height:0; overflow:hidden;}
+  .head{padding:14px 20px 10px; }
+  .head h1{font-size:15px; font-weight:700; letter-spacing:0.6px;}
+  .head p{font-size:11px; color:var(--text-mid); margin-top:4px; line-height:1.45;}
+  .head b{color:var(--text-hi);}
+  .colhdr{display:flex; gap:0; padding:2px 20px 6px;}
+  .colhdr span{font-size:10px; letter-spacing:1.2px; color:var(--text-low); font-weight:600;}
+  .row{display:flex; align-items:flex-start; gap:0; padding:8px 20px; background:#171A20;
+    border-top:1px solid #22262D;}
+  .info{flex:0 0 168px; padding-top:6px;}
+  .info .sz{font-size:14px; font-weight:700; color:var(--text-hi); letter-spacing:0.4px;}
+  .info .meta{font-family:var(--font-mono); font-size:10px; color:var(--text-mid); line-height:1.5; margin-top:3px;}
+  .info .meta em{font-style:normal; color:var(--text-low);}
+  .cell{display:flex; flex-direction:column; align-items:center; width:196px;}
+  .cell.wide{width:190px;}
+  .knob{position:relative;}
+  .knob svg{display:block;}
+  .field{font-family:var(--font-mono); color:var(--text-hi); background:linear-gradient(180deg,#0B0D10,var(--readout-bg));
+    border:1px solid var(--line); border-radius:4px; display:flex; align-items:center; justify-content:center;
+    box-shadow:inset 0 2px 4px rgba(0,0,0,0.65); margin-top:5px; height:24px; padding:0 8px; white-space:nowrap;}
+  .scaleline{font-family:var(--font-mono); font-size:10px; color:var(--text-mid); letter-spacing:0;
+    margin-top:5px; display:flex; gap:7px; align-items:baseline; white-space:nowrap;}
+  .scaleline .on{color:var(--text-hi); font-weight:700;}
+  .scaleline-cap{font-size:8.5px; letter-spacing:0.8px; color:var(--text-low); margin-top:2px;}
+  .foot{padding:10px 20px 14px; font-size:11px; color:var(--text-mid); line-height:1.5;}
+  .foot b{color:var(--text-hi);}
+</style>
+</head>
+<body>
+
+<svg class="defs" aria-hidden="true"><defs>
+  <radialGradient id="gradKnob" cx="40%" cy="30%" r="78%">
+    <stop offset="0%" stop-color="#3B4250"/><stop offset="32%" stop-color="#2A2F39"/>
+    <stop offset="70%" stop-color="#1F232B"/><stop offset="100%" stop-color="#171A20"/>
+  </radialGradient>
+  <radialGradient id="capKnob" cx="42%" cy="32%" r="80%">
+    <stop offset="0%" stop-color="#2C313B"/><stop offset="65%" stop-color="#23272F"/>
+    <stop offset="100%" stop-color="#1A1D24"/>
+  </radialGradient>
+  <linearGradient id="bevKnob" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#576172"/><stop offset="45%" stop-color="#2E333C"/>
+    <stop offset="100%" stop-color="#15181D"/>
+  </linearGradient>
+  <filter id="knobShadow" x="-25%" y="-25%" width="150%" height="150%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.5"/>
+  </filter>
+</defs></svg>
+
+<div class="head">
+  <h1>Лестница размеров ручки — кандидат A5.3 «Reference Density»</h1>
+  <p>Один и тот же компонент A5.2 в масштабе <b>1:1</b> при диаметрах блока <b>156 / 112 / 88 / 72 / 64 / 56 px</b>.
+  Шрифт циферблатных тиков масштабируется честно: <b>0.09 × S</b> (как при простом уменьшении A5.2).
+  Колонка <b>C</b> — предлагаемый выход для мелких размеров: тики остаются на циферблате, <b>7 цифр перенесены в
+  гравированную строку-шкалу 10 px</b> под ручкой (приём UAD), поле значения фиксированных <b>12 px</b>.
+  Значения: плавная 0–10 = <b>6.40</b> (янтарь); селектор 7 положений = <b>8 kHz</b>.</p>
+</div>
+<div class="colhdr">
+  <span style="flex:0 0 168px">РАЗМЕР</span>
+  <span class="cell">A · ПЛАВНАЯ 0–10</span>
+  <span class="cell">B · СЕЛЕКТОР 7×45°</span>
+  <span class="cell wide">C · ВЫХОД: ШКАЛА ПОД РУЧКОЙ</span>
+</div>
+<div id="rows"></div>
+<div class="foot" id="foot"></div>
+
+<script>
+/* deterministic static builder — render aid only, no interaction */
+const AMBER='#E3A857', TRACK='#2E333C', TICK='#5A626E', MINOR='#464D58';
+const HI='#ECEEF1', MID='#A7AEB8';
+const r2=n=>Math.round(n*100)/100;
+function pt(cx,cy,t,r){const a=t*Math.PI/180;return [r2(cx+r*Math.sin(a)), r2(cy-r*Math.cos(a))];}
+function arcPath(cx,cy,r,t0,t1){
+  const [x0,y0]=pt(cx,cy,t0,r), [x1,y1]=pt(cx,cy,t1,r);
+  const large=Math.abs(t1-t0)>180?1:0;
+  return `M ${x0} ${y0} A ${r2(r)} ${r2(r)} 0 ${large} 1 ${x1} ${y1}`;
+}
+/* o = {S, mode:'cont'|'sel', v|idx, n, labels, dial:boolean} */
+function knobSVG(o){
+  const S=o.S, dial=o.dial!==false;
+  const W=dial? S+16 : S+6;
+  const cx=W/2, cy=S/2+2;
+  const R=0.36*S, rb=0.28*S, rl=0.47*S;
+  const fs=r2(0.09*S);
+  const swT=Math.max(1,0.024*S), swF=Math.max(1.2,0.028*S);
+  const start=-135, end=135;
+  let cur=start, ticks='', labels='';
+  const P=[];
+  if(o.mode==='cont'){
+    cur=start+27*o.v;
+    [start,0,end].forEach(t=>{
+      const [x1,y1]=pt(cx,cy,t,R), [x2,y2]=pt(cx,cy,t,R+0.06*S);
+      ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${TICK}" stroke-width="${r2(0.02*S)}" stroke-linecap="round"/>`;
+    });
+    for(let k=1;k<8;k++){const t=start+k*(270/8); if(Math.abs(t)%135===0&&k!==0) {}
+      const [x1,y1]=pt(cx,cy,t,R-0.012*S), [x2,y2]=pt(cx,cy,t,R+0.045*S);
+      ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${MINOR}" stroke-width="${r2(Math.max(.8,0.013*S))}" stroke-linecap="round"/>`;}
+    if(dial){
+      const L=[['0',start],['5',0],['10',end]];
+      L.forEach(([s,t])=>{const [x,y]=pt(cx,cy,t,rl);
+        labels+=`<text x="${x}" y="${r2(y+fs*0.34)}" font-size="${fs}" fill="${MID}" text-anchor="middle">${s}</text>`;});
+    }
+  } else {
+    const n=o.n, step=270/(n-1);
+    cur=start+o.idx*step;
+    for(let i=0;i<n;i++){const t=start+i*step;
+      const [x1,y1]=pt(cx,cy,t,R-0.008*S), [x2,y2]=pt(cx,cy,t,R+0.05*S);
+      ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${TICK}" stroke-width="${r2(Math.max(1,0.026*S))}" stroke-linecap="round"/>`;
+      if(dial){const [x,y]=pt(cx,cy,t,rl);
+        const on=i===o.idx;
+        labels+=`<text x="${x}" y="${r2(y+fs*0.34)}" font-size="${fs}" fill="${on?HI:MID}"${on?' font-weight="700"':''} text-anchor="middle">${o.labels[i]}</text>`;}
+    }
+  }
+  const [px1,py1]=pt(cx,cy,cur,0.55*rb), [px2,py2]=pt(cx,cy,cur,0.94*rb);
+  const shadow=(S>=100)?' filter="url(#knobShadow)"':'';
+  return `<svg width="${W}" height="${S}" viewBox="0 0 ${W} ${S}" aria-hidden="true">
+    <path d="${arcPath(cx,cy,R,start,end)}" fill="none" stroke="${TRACK}" stroke-width="${r2(swT)}" stroke-linecap="round"/>
+    <path d="${arcPath(cx,cy,R,start,cur)}" fill="none" stroke="${AMBER}" stroke-width="${r2(swF)}" stroke-linecap="round"/>
+    ${ticks}${labels}
+    <circle cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(rb)}" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="${r2(Math.max(.8,0.011*S))}"${shadow}/>
+    <path d="${arcPath(cx,cy,0.93*rb,45,135)}" fill="none" stroke="#000" stroke-opacity="0.3" stroke-width="${r2(Math.max(1,0.04*S))}" stroke-linecap="round"/>
+    <circle cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(0.8*rb)}" fill="url(#capKnob)" stroke="#14171C" stroke-width="${r2(Math.max(.7,0.009*S))}"/>
+    <circle cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(0.99*rb)}" fill="none" stroke="url(#bevKnob)" stroke-width="${r2(Math.max(.9,0.015*S))}"/>
+    <path d="${arcPath(cx,cy,0.9*rb,-125,125)}" fill="none" stroke="#FFF" stroke-opacity="0.16" stroke-width="${r2(Math.max(1,0.028*S))}" stroke-linecap="round"/>
+    <line x1="${px1}" y1="${py1}" x2="${px2}" y2="${py2}" stroke="#0A0C0F" stroke-opacity="0.6" stroke-width="${r2(Math.max(2.2,0.05*S))}" stroke-linecap="round"/>
+    <line x1="${px1}" y1="${py1}" x2="${px2}" y2="${py2}" stroke="${AMBER}" stroke-width="${r2(Math.max(1.4,0.03*S))}" stroke-linecap="round"/>
+  </svg>`;
+}
+const SEL=['3','4','5','8','10','12','16'], SELIDX=3;
+const sizes=[156,112,88,72,64,56];
+const host=document.getElementById('rows');
+let yAcc=0, rowTops=[];
+sizes.forEach((S,i)=>{
+  const tickFs=(0.09*S).toFixed(1);
+  const fieldFs=Math.max(0.13*S,9).toFixed(1);
+  const row=document.createElement('div');
+  row.className='row';
+  row.style.height=(S+74)+'px';
+  rowTops.push({top:yAcc+121, h:S+74+8, S});
+  yAcc+=S+74+8+1; /* +border 1px handled by border-top; close enough for crops */
+  const cont=`<div class="cell"><div class="knob">${knobSVG({S,mode:'cont',v:6.4,dial:true})}</div>
+    <div class="field" style="font-size:${fieldFs}px; min-width:${Math.max(56,0.7*S)}px; height:${Math.max(20,0.21*S)}px">6.40</div></div>`;
+  const sel=`<div class="cell"><div class="knob">${knobSVG({S,mode:'sel',n:7,labels:SEL,idx:SELIDX,dial:true})}</div>
+    <div class="field" style="font-size:${fieldFs}px; min-width:${Math.max(60,0.7*S)}px; height:${Math.max(20,0.21*S)}px">8 kHz</div></div>`;
+  const sel2=`<div class="cell wide"><div class="knob">${knobSVG({S,mode:'sel',n:7,labels:SEL,idx:SELIDX,dial:false})}</div>
+    <div class="scaleline">${SEL.map((s,k)=>`<span${k===SELIDX?' class="on"':''}>${s}</span>`).join('')}</div>
+    <div class="scaleline-cap">kHz · STEPS 3–16</div>
+    <div class="field" style="font-size:12px; min-width:64px; height:20px">8 kHz</div></div>`;
+  row.innerHTML=`<div class="info"><div class="sz">Ø блока ${S} px</div>
+    <div class="meta">тики: ${tickFs} px = 0.09·S<br>поле: ${fieldFs} px<br>
+    <em>${S<=88?'поле на полу 9–11 px':''}</em></div></div>${cont}${sel}${sel2}`;
+  host.appendChild(row);
+});
+document.getElementById('foot').innerHTML=
+  '<b>Как читать:</b> B при 88 px и ниже — цифры 7 положений вокруг ручки сливаются; C остаётся читаемой при любом Ø, '+
+  'т.к. 10-px шкала не зависит от размера ручки. Порог device-пикселей: 6.5 logical px при userScale 0.75 = 4.9 device px — '+
+  'ниже любого различимого кегля (см. 09-variant-refsize.md).';
+document.body.style.height=(121+yAcc+64)+'px';
+</script>
+</body>
+</html>

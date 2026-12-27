@@ -1,0 +1,3446 @@
+{
+  "band_hz": [
+    1000,
+    18000
+  ],
+  "rows": [
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08122581615666924,
+      "deg": 0.11891769263775404
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 2.317849762769769,
+        "deg": 7.7819537161476795
+      },
+      "db": 0.21323510994324812,
+      "deg": 0.7862244975969261
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.33688310943517186,
+        "deg": 0.8684024648907034
+      },
+      "db": 0.08769941882245469,
+      "deg": 0.19861759618389038
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20070281097392,
+        "deg": 0.8461779480094901
+      },
+      "db": 0.09498598503493147,
+      "deg": 0.11237731683793585
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.3247213749038111,
+        "deg": 1.4952643180468148
+      },
+      "db": 0.07695953445670896,
+      "deg": 0.4816472688087982
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.7111140980844051,
+        "deg": 2.5020740596814774
+      },
+      "db": 0.47341096896277235,
+      "deg": 1.7263579528373432
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.9019644966321474,
+        "deg": 3.0277238933610904
+      },
+      "db": 0.862447674496589,
+      "deg": 2.950676613280111
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.47920366108169565,
+        "deg": 3.5191989624815085
+      },
+      "db": 0.16002783437616033,
+      "deg": 0.7285664915561263
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.6245138100934643,
+        "deg": 1.551017798566284
+      },
+      "db": 0.09425108392465342,
+      "deg": 0.3108051701270664
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.509774322436493,
+        "deg": 1.3403918215006212
+      },
+      "db": 0.04581786097098116,
+      "deg": 0.23454359828870244
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3477419652628466,
+        "deg": 0.7800773383280182
+      },
+      "db": 0.11569359263930755,
+      "deg": 0.1630682982592776
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3215153576506932,
+        "deg": 0.6050432520216995
+      },
+      "db": 0.11152934314185543,
+      "deg": 0.1577122194822676
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19423038665085268,
+        "deg": 0.9610674869400052
+      },
+      "db": 0.06299984444240572,
+      "deg": 0.42988096893269956
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.3768094730816013,
+        "deg": 1.6387626104070683
+      },
+      "db": 0.33256349021870113,
+      "deg": 1.2762838045382805
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6206873158549463,
+        "deg": 2.2607122287212267
+      },
+      "db": 0.6667336386891571,
+      "deg": 2.3268619722766535
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08291826375784844,
+      "deg": 0.22681189350043374
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.7622039714757578,
+        "deg": 7.753886767549986
+      },
+      "db": 0.21498701354385286,
+      "deg": 0.8286251226214111
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.33695882426945645,
+        "deg": 1.2613019690066485
+      },
+      "db": 0.08374241716166758,
+      "deg": 0.1990004016571412
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20108057882987074,
+        "deg": 0.8502434871359786
+      },
+      "db": 0.09505689487073073,
+      "deg": 0.3488902684426491
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.30912967144429143,
+        "deg": 1.502813832435581
+      },
+      "db": 0.07010175456785024,
+      "deg": 0.48940906788964045
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.6940357105168702,
+        "deg": 2.516628682291944
+      },
+      "db": 0.4632872891451611,
+      "deg": 1.7238363942026196
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.8837902187233604,
+        "deg": 3.037341795139263
+      },
+      "db": 0.8493635877567558,
+      "deg": 2.947538750630627
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4403540522736771,
+        "deg": 3.613006912950372
+      },
+      "db": 0.16186985022966688,
+      "deg": 0.7275793423843318
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.5698975427537848,
+        "deg": 1.5565873919402176
+      },
+      "db": 0.09511211166021855,
+      "deg": 0.33359595433092526
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.4414478149466827,
+        "deg": 1.3933108356648596
+      },
+      "db": 0.04217668068756503,
+      "deg": 0.23967342497541846
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34807988403374507,
+        "deg": 1.291781774888173
+      },
+      "db": 0.11219104215820777,
+      "deg": 0.3397314461138909
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3223089749425578,
+        "deg": 1.1676743722158442
+      },
+      "db": 0.10870038512844725,
+      "deg": 0.3960320795843694
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19431817975546606,
+        "deg": 0.9661755382108981
+      },
+      "db": 0.07441376769058365,
+      "deg": 0.4370425752018285
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.36072561254574304,
+        "deg": 1.6445606105703499
+      },
+      "db": 0.32340589331996394,
+      "deg": 1.2792224273770973
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6036889301051165,
+        "deg": 2.2738798063258217
+      },
+      "db": 0.6553761209584583,
+      "deg": 2.3258244480073027
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08459707707827135,
+      "deg": 0.23317874199057373
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.0629361113461386,
+        "deg": 7.244570721948792
+      },
+      "db": 0.2161778763928987,
+      "deg": 0.8327652912536728
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.33784890014990865,
+        "deg": 1.263725311494831
+      },
+      "db": 0.06814541731025643,
+      "deg": 0.22833289251811226
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20127319947332692,
+        "deg": 0.8614231483125151
+      },
+      "db": 0.09517649672395469,
+      "deg": 0.37228483680581226
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.2649201414306918,
+        "deg": 1.5061941345666772
+      },
+      "db": 0.06955186136774717,
+      "deg": 0.49751889109812364
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.6394483686981369,
+        "deg": 2.515672718968549
+      },
+      "db": 0.43947232628167937,
+      "deg": 1.7465348534240652
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.8242887612143461,
+        "deg": 3.0387401894855675
+      },
+      "db": 0.8117870307024626,
+      "deg": 2.9555995697391806
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4411459288791333,
+        "deg": 3.1205361600194332
+      },
+      "db": 0.1630754053183528,
+      "deg": 0.7663926040396352
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.45697854975429825,
+        "deg": 1.575456181476243
+      },
+      "db": 0.095955361213412,
+      "deg": 0.34291446201586995
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.3592087154125674,
+        "deg": 1.3867897007365497
+      },
+      "db": 0.03619912035980665,
+      "deg": 0.2694996968384569
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34861363566718956,
+        "deg": 1.294745427805809
+      },
+      "db": 0.0999358611003553,
+      "deg": 0.35747236838843144
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3228888988750301,
+        "deg": 1.1723920138272672
+      },
+      "db": 0.10214714929525767,
+      "deg": 0.4130928434691194
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19511058424848277,
+        "deg": 0.9754807086668924
+      },
+      "db": 0.07437733813002076,
+      "deg": 0.4461605814259094
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.3144329386778216,
+        "deg": 1.6478386203623339
+      },
+      "db": 0.3062192259899835,
+      "deg": 1.3003278081037128
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.5513027111606205,
+        "deg": 2.2783289607708554
+      },
+      "db": 0.6254337352204482,
+      "deg": 2.33285080099635
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08101117379615946,
+      "deg": 0.135802849471035
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 2.313374381388499,
+        "deg": 7.7426044041178645
+      },
+      "db": 0.2123055504368207,
+      "deg": 0.7891351118313298
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.3370041099182008,
+        "deg": 0.869986487676254
+      },
+      "db": 0.08194914528224861,
+      "deg": 0.1801650613881252
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20098165903881524,
+        "deg": 0.8446226232642177
+      },
+      "db": 0.09331497661249426,
+      "deg": 0.12373549811341814
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.32142301641532417,
+        "deg": 1.4978331810874537
+      },
+      "db": 0.07794520397996882,
+      "deg": 0.4881086496478033
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.7095051330837515,
+        "deg": 2.507010367925697
+      },
+      "db": 0.4753632406668892,
+      "deg": 1.7233557968984827
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.8999131405411747,
+        "deg": 3.0320881486831928
+      },
+      "db": 0.8641340948129079,
+      "deg": 2.9472666000164605
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4578930015694682,
+        "deg": 3.543039804545786
+      },
+      "db": 0.16086525146163533,
+      "deg": 0.7190405751170582
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.6271022016163662,
+        "deg": 1.5477161492459826
+      },
+      "db": 0.09449032527933207,
+      "deg": 0.29384534770825826
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.5125164965167127,
+        "deg": 1.340403012865828
+      },
+      "db": 0.040919882339101835,
+      "deg": 0.21590219670471722
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3480298487830514,
+        "deg": 0.7824682997806789
+      },
+      "db": 0.11000636644357353,
+      "deg": 0.1593212925277911
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3220398899771043,
+        "deg": 0.6075495020245147
+      },
+      "db": 0.10616512720119542,
+      "deg": 0.15266503003796522
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19446838616908022,
+        "deg": 0.958274032979144
+      },
+      "db": 0.06342796280102321,
+      "deg": 0.43528597385688594
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.37363795618092777,
+        "deg": 1.6379654260005807
+      },
+      "db": 0.3341252459893956,
+      "deg": 1.2815832223191546
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6186066389778698,
+        "deg": 2.263390175709074
+      },
+      "db": 0.6687081685635357,
+      "deg": 2.3242643224910187
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08157831627548656,
+      "deg": 0.2226919164348132
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.7498408767996863,
+        "deg": 7.862194433629201
+      },
+      "db": 0.21231325179433383,
+      "deg": 0.8281073148687735
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.33695668256048483,
+        "deg": 1.2593423197143971
+      },
+      "db": 0.08362417325027025,
+      "deg": 0.20917942898568567
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20125830474764095,
+        "deg": 0.8504332183494601
+      },
+      "db": 0.09511774139048203,
+      "deg": 0.3514205875325376
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.30780968664055985,
+        "deg": 1.4988345479622112
+      },
+      "db": 0.07225816297588379,
+      "deg": 0.4944803715120897
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.6928219851056692,
+        "deg": 2.5096461442534492
+      },
+      "db": 0.46466444692809167,
+      "deg": 1.7352660415760233
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.8818805483063878,
+        "deg": 3.0331524533426104
+      },
+      "db": 0.8507151036889615,
+      "deg": 2.9508027045653886
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.44205107781172515,
+        "deg": 3.617854002456603
+      },
+      "db": 0.16084792878456602,
+      "deg": 0.7281889969854566
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.5614916902987903,
+        "deg": 1.5602131286443914
+      },
+      "db": 0.09588473001516912,
+      "deg": 0.33492740753210243
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.4342981933319525,
+        "deg": 1.3776651944186196
+      },
+      "db": 0.04146911604953729,
+      "deg": 0.24625609162387258
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.347682494884931,
+        "deg": 1.2898476677628785
+      },
+      "db": 0.11187498035180121,
+      "deg": 0.3401045466412358
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3214910291913269,
+        "deg": 1.168577096816927
+      },
+      "db": 0.10818682292087325,
+      "deg": 0.39755169164982096
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19455306776518866,
+        "deg": 0.9628075847711365
+      },
+      "db": 0.07367221691636648,
+      "deg": 0.4419925633800716
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.35941768022834436,
+        "deg": 1.6413479293124642
+      },
+      "db": 0.32525398729181815,
+      "deg": 1.291262560254021
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6025656763212324,
+        "deg": 2.2664152551191505
+      },
+      "db": 0.6567048984508448,
+      "deg": 2.331444363230699
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08384619000710948,
+      "deg": 0.23465339930309054
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.06293342111724,
+        "deg": 7.25583772858905
+      },
+      "db": 0.21378328714568992,
+      "deg": 0.835262325337901
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.33720494270286283,
+        "deg": 1.2682013826692748
+      },
+      "db": 0.06840939703379834,
+      "deg": 0.23180939409508527
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20182480397345204,
+        "deg": 0.870563699089115
+      },
+      "db": 0.09585868601155596,
+      "deg": 0.37562088810998334
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.26362181116444994,
+        "deg": 1.5090070150481196
+      },
+      "db": 0.06911760540374078,
+      "deg": 0.503168512693287
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.638107776216109,
+        "deg": 2.5209065308089205
+      },
+      "db": 0.43783182166524703,
+      "deg": 1.7332524096684538
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.8227602880132766,
+        "deg": 3.05019584030111
+      },
+      "db": 0.8117124653659376,
+      "deg": 2.9596490642592155
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4391625479990726,
+        "deg": 3.0949111209980193
+      },
+      "db": 0.16228567213540485,
+      "deg": 0.7666655045582894
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.45568215907476994,
+        "deg": 1.5711297075875528
+      },
+      "db": 0.09539475989114192,
+      "deg": 0.3515808843201739
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.35868209081552116,
+        "deg": 1.3695654433409574
+      },
+      "db": 0.035724971469203476,
+      "deg": 0.2740298919261463
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3479742474705748,
+        "deg": 1.2994588513679566
+      },
+      "db": 0.10029210177369324,
+      "deg": 0.3605234365945342
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3231111601812715,
+        "deg": 1.1753106475492212
+      },
+      "db": 0.10291946289171218,
+      "deg": 0.4166583193884744
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.1960435442617246,
+        "deg": 0.9830609812022242
+      },
+      "db": 0.07439672052781031,
+      "deg": 0.44984851867575915
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.3131050763546677,
+        "deg": 1.6535689645083516
+      },
+      "db": 0.30413200433822224,
+      "deg": 1.289021520856315
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.5499578663117797,
+        "deg": 2.273822472216308
+      },
+      "db": 0.6245781989668563,
+      "deg": 2.3303923060262717
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08086611202495224,
+      "deg": 0.15224801485689188
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 2.304130831456907,
+        "deg": 7.704273562482278
+      },
+      "db": 0.21266867626574099,
+      "deg": 0.7869032897829603
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.33712034430872795,
+        "deg": 0.8692572840635342
+      },
+      "db": 0.08718563256194461,
+      "deg": 0.19477233581998482
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20054496881395767,
+        "deg": 0.8417944032237509
+      },
+      "db": 0.09485240588193572,
+      "deg": 0.13798292138555732
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.32356864437843225,
+        "deg": 1.4965419696364044
+      },
+      "db": 0.07814153335109486,
+      "deg": 0.4855344911638746
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.711768357994208,
+        "deg": 2.507734127460641
+      },
+      "db": 0.47640719583683017,
+      "deg": 1.721183451578041
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.9021219665050695,
+        "deg": 3.0303357836638587
+      },
+      "db": 0.8662988279516816,
+      "deg": 2.94620529397062
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4673996412189394,
+        "deg": 3.5525544569664804
+      },
+      "db": 0.16092673390446743,
+      "deg": 0.7225602021895899
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.6144564490017821,
+        "deg": 1.5533798013782019
+      },
+      "db": 0.09450061728696676,
+      "deg": 0.30139208068645806
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.5050573636115804,
+        "deg": 1.3551747909204888
+      },
+      "db": 0.04553268122028311,
+      "deg": 0.22579438750315875
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34817641280358186,
+        "deg": 0.7815219957791588
+      },
+      "db": 0.11524059237730663,
+      "deg": 0.17624556232841532
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.32191735173314806,
+        "deg": 0.6066623183924874
+      },
+      "db": 0.11134806308447898,
+      "deg": 0.15684748119564376
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.1938260671717134,
+        "deg": 0.9562544531771027
+      },
+      "db": 0.06417044585702811,
+      "deg": 0.432221102779758
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.375862475760383,
+        "deg": 1.6389926701933144
+      },
+      "db": 0.3348984844915632,
+      "deg": 1.273177211859421
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6208942816427847,
+        "deg": 2.271017566880465
+      },
+      "db": 0.6703265332734586,
+      "deg": 2.322672825124032
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08277914857443587,
+      "deg": 0.21992458160599418
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.7621083767271966,
+        "deg": 7.8506249984952285
+      },
+      "db": 0.2140517643476808,
+      "deg": 0.8295676401365236
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.3373927895587731,
+        "deg": 1.2590967084370308
+      },
+      "db": 0.07906822244098423,
+      "deg": 0.22637955456835948
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.2010744920234027,
+        "deg": 0.8517424173098516
+      },
+      "db": 0.09462826013689361,
+      "deg": 0.34660351433282494
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.31076384854591516,
+        "deg": 1.4934834848456815
+      },
+      "db": 0.07411291703741932,
+      "deg": 0.4998840512418532
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.6968148161455716,
+        "deg": 2.513042320095341
+      },
+      "db": 0.4663254782491117,
+      "deg": 1.7287316690232863
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.8863630690458428,
+        "deg": 3.034436234922323
+      },
+      "db": 0.8518067652174526,
+      "deg": 2.9500811866402126
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4375495217210311,
+        "deg": 3.6468825384308743
+      },
+      "db": 0.16138142788685142,
+      "deg": 0.7301135238624156
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.5563672801209797,
+        "deg": 1.5528994237515596
+      },
+      "db": 0.09480182297906924,
+      "deg": 0.3304775037723694
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.4340307802447924,
+        "deg": 1.369517206404098
+      },
+      "db": 0.037488690727435714,
+      "deg": 0.2608234519823784
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3483776769687083,
+        "deg": 1.2899912574279262
+      },
+      "db": 0.10680167308052761,
+      "deg": 0.33599129434766656
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3221307272444417,
+        "deg": 1.1675764477669628
+      },
+      "db": 0.10270119378933093,
+      "deg": 0.3929011470661499
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.1946328185983664,
+        "deg": 0.9672007741542082
+      },
+      "db": 0.0735076132338775,
+      "deg": 0.44726544044044964
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.36255471669225164,
+        "deg": 1.6363179772934988
+      },
+      "db": 0.3270034880820588,
+      "deg": 1.2816287841381844
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6063323298333978,
+        "deg": 2.271300507970566
+      },
+      "db": 0.6582943303191877,
+      "deg": 2.329536864867892
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "pchip",
+      "db": 0.08294559712136045,
+      "deg": 0.23735977489255475
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.0619804190829287,
+        "deg": 7.2640538043558145
+      },
+      "db": 0.21482630670562125,
+      "deg": 0.8357952786537091
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_1",
+      "training": {
+        "db": 0.3374111947918939,
+        "deg": 1.2603341554730436
+      },
+      "db": 0.06806057555970796,
+      "deg": 0.2558884935246555
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20095378320894403,
+        "deg": 0.8554121543555322
+      },
+      "db": 0.09573932652275632,
+      "deg": 0.37567903513113327
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_2",
+      "training": {
+        "db": 0.2663591856221665,
+        "deg": 1.5149182361231066
+      },
+      "db": 0.06874674890395896,
+      "deg": 0.49976046563972715
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_3",
+      "training": {
+        "db": 0.6414724668232294,
+        "deg": 2.5175882538190337
+      },
+      "db": 0.4412202488530087,
+      "deg": 1.7353866521019048
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "power_4",
+      "training": {
+        "db": 0.8264003414436252,
+        "deg": 3.034897353063486
+      },
+      "db": 0.813287062528863,
+      "deg": 2.9619229650372323
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.443313637989402,
+        "deg": 3.1721533866010834
+      },
+      "db": 0.16149189503939315,
+      "deg": 0.7692144718180437
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.45435767344603645,
+        "deg": 1.5671664005728247
+      },
+      "db": 0.09574153267064966,
+      "deg": 0.3642700156816448
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.3586341451767872,
+        "deg": 1.3830547475354324
+      },
+      "db": 0.03583529598205691,
+      "deg": 0.2935065700317906
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34826314560496313,
+        "deg": 1.292182992125113
+      },
+      "db": 0.10058562204218774,
+      "deg": 0.3612696708425454
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.32285567453070124,
+        "deg": 1.1723996754113397
+      },
+      "db": 0.10268243362985918,
+      "deg": 0.4173368734858888
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19519368040876944,
+        "deg": 0.9748661257748795
+      },
+      "db": 0.07391452441778884,
+      "deg": 0.44796387963636797
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.315967974956817,
+        "deg": 1.6570064180485544
+      },
+      "db": 0.3081331213673153,
+      "deg": 1.2866022858126338
+    },
+    {
+      "dataset": "pultec_hf_exact_axes",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 4,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.5531941173221022,
+        "deg": 2.2723891515705654
+      },
+      "db": 0.6271112889419928,
+      "deg": 2.33634494248214
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "pchip",
+      "db": 0.017695026262259314,
+      "deg": 0.18038136813984743
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.0629361113461386,
+        "deg": 7.244570721948792
+      },
+      "db": 0.17240631005583318,
+      "deg": 0.7093345153331471
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_1",
+      "training": {
+        "db": 0.33784890014990865,
+        "deg": 1.263725311494831
+      },
+      "db": 0.24246631688019676,
+      "deg": 0.9488972987971734
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20127319947332692,
+        "deg": 0.8614231483125151
+      },
+      "db": 0.18875930034794552,
+      "deg": 0.6459795577134947
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_2",
+      "training": {
+        "db": 0.2649201414306918,
+        "deg": 1.5061941345666772
+      },
+      "db": 0.21339350365358078,
+      "deg": 1.2732733300488226
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_3",
+      "training": {
+        "db": 0.6394483686981369,
+        "deg": 2.515672718968549
+      },
+      "db": 0.7096925978720685,
+      "deg": 2.774426314975211
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_4",
+      "training": {
+        "db": 0.8242887612143461,
+        "deg": 3.0387401894855675
+      },
+      "db": 1.083587914065597,
+      "deg": 3.9372250145806174
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4411459288791333,
+        "deg": 3.1205361600194332
+      },
+      "db": 0.05161180026441354,
+      "deg": 0.31712800588190054
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.45697854975429825,
+        "deg": 1.575456181476243
+      },
+      "db": 0.1225634350353332,
+      "deg": 0.48408019324929225
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.3592087154125674,
+        "deg": 1.3867897007365497
+      },
+      "db": 0.1884659420026473,
+      "deg": 0.7448672511100098
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34861363566718956,
+        "deg": 1.294745427805809
+      },
+      "db": 0.2683710396053608,
+      "deg": 1.0327430903133672
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3228888988750301,
+        "deg": 1.1723920138272672
+      },
+      "db": 0.25851575504585955,
+      "deg": 0.9635273516929003
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19511058424848277,
+        "deg": 0.9754807086668924
+      },
+      "db": 0.15617217140073847,
+      "deg": 0.9084344956803082
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.3144329386778216,
+        "deg": 1.6478386203623339
+      },
+      "db": 0.41620801566960236,
+      "deg": 1.8748499016818945
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.5513027111606205,
+        "deg": 2.2783289607708554
+      },
+      "db": 0.7615387814898174,
+      "deg": 2.93253414254614
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "pchip",
+      "db": 1.4876786154450918,
+      "deg": 5.876548956233179
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.7622039714757578,
+        "deg": 7.753886767549986
+      },
+      "db": 1.015844817982275,
+      "deg": 3.6764280790898747
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_1",
+      "training": {
+        "db": 0.33695882426945645,
+        "deg": 1.2613019690066485
+      },
+      "db": 0.3413338879987701,
+      "deg": 1.4981055423790002
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20108057882987074,
+        "deg": 0.8502434871359786
+      },
+      "db": 0.8127105178096878,
+      "deg": 3.402897450623725
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_2",
+      "training": {
+        "db": 0.30912967144429143,
+        "deg": 1.502813832435581
+      },
+      "db": 1.3821261399493612,
+      "deg": 5.100658179718797
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_3",
+      "training": {
+        "db": 0.6940357105168702,
+        "deg": 2.516628682291944
+      },
+      "db": 2.401688927422898,
+      "deg": 8.344927470046766
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_4",
+      "training": {
+        "db": 0.8837902187233604,
+        "deg": 3.037341795139263
+      },
+      "db": 3.4948236866722837,
+      "deg": 11.91181595035917
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4403540522736771,
+        "deg": 3.613006912950372
+      },
+      "db": 1.5405199645552161,
+      "deg": 6.362993118645261
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.5698975427537848,
+        "deg": 1.5565873919402176
+      },
+      "db": 0.3709916463241443,
+      "deg": 2.6298331160222466
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.4414478149466827,
+        "deg": 1.3933108356648596
+      },
+      "db": 0.3669408678706673,
+      "deg": 1.7680033403090631
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34807988403374507,
+        "deg": 1.291781774888173
+      },
+      "db": 0.251926645966814,
+      "deg": 1.7530550025953788
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3223089749425578,
+        "deg": 1.1676743722158442
+      },
+      "db": 0.514263264198432,
+      "deg": 2.504454814254858
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19431817975546606,
+        "deg": 0.9661755382108981
+      },
+      "db": 1.4517901642754527,
+      "deg": 5.329854804518454
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.36072561254574304,
+        "deg": 1.6445606105703499
+      },
+      "db": 2.69871822685956,
+      "deg": 9.34994784364639
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6036889301051165,
+        "deg": 2.2738798063258217
+      },
+      "db": 4.119164399264598,
+      "deg": 13.98024655059013
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "pchip",
+      "db": 2.976084045623928,
+      "deg": 12.078351290446548
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_0.5",
+      "training": {
+        "db": 2.317849762769769,
+        "deg": 7.7819537161476795
+      },
+      "db": 0.7300550713396238,
+      "deg": 2.0854427245373532
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_1",
+      "training": {
+        "db": 0.33688310943517186,
+        "deg": 0.8684024648907034
+      },
+      "db": 0.39552692989324906,
+      "deg": 2.2035342308026977
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20070281097392,
+        "deg": 0.8461779480094901
+      },
+      "db": 1.2986496685182858,
+      "deg": 4.9463234863847205
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_2",
+      "training": {
+        "db": 0.3247213749038111,
+        "deg": 1.4952643180468148
+      },
+      "db": 2.0440964935157995,
+      "deg": 7.296458793291164
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_3",
+      "training": {
+        "db": 0.7111140980844051,
+        "deg": 2.5020740596814774
+      },
+      "db": 3.303875922361952,
+      "deg": 11.335695513517628
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_4",
+      "training": {
+        "db": 0.9019644966321474,
+        "deg": 3.0277238933610904
+      },
+      "db": 4.394137032274477,
+      "deg": 14.86666843548775
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.47920366108169565,
+        "deg": 3.5191989624815085
+      },
+      "db": 2.347643361216121,
+      "deg": 7.9078503960782704
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.6245138100934643,
+        "deg": 1.551017798566284
+      },
+      "db": 1.046566279424252,
+      "deg": 4.182121164797337
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.509774322436493,
+        "deg": 1.3403918215006212
+      },
+      "db": 0.5640471219931928,
+      "deg": 2.7115211228799536
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3477419652628466,
+        "deg": 0.7800773383280182
+      },
+      "db": 0.5640962919743107,
+      "deg": 2.6708599564075377
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3215153576506932,
+        "deg": 0.6050432520216995
+      },
+      "db": 1.0198515058530404,
+      "deg": 4.06852612153106
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19423038665085268,
+        "deg": 0.9610674869400052
+      },
+      "db": 2.4450979716703887,
+      "deg": 8.595380015306967
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.3768094730816013,
+        "deg": 1.6387626104070683
+      },
+      "db": 4.017422721095148,
+      "deg": 13.665142294481042
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 44100,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6206873158549463,
+        "deg": 2.2607122287212267
+      },
+      "db": 5.30479462615026,
+      "deg": 17.857785802706026
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "pchip",
+      "db": 0.01958664295039088,
+      "deg": 0.20429605241561352
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.06293342111724,
+        "deg": 7.25583772858905
+      },
+      "db": 0.17241787361300565,
+      "deg": 0.7029033076998121
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_1",
+      "training": {
+        "db": 0.33720494270286283,
+        "deg": 1.2682013826692748
+      },
+      "db": 0.241618759141726,
+      "deg": 0.9411380136823984
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20182480397345204,
+        "deg": 0.870563699089115
+      },
+      "db": 0.1882515518650104,
+      "deg": 0.6463731324033076
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_2",
+      "training": {
+        "db": 0.26362181116444994,
+        "deg": 1.5090070150481196
+      },
+      "db": 0.209863508497859,
+      "deg": 1.2725904379231678
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_3",
+      "training": {
+        "db": 0.638107776216109,
+        "deg": 2.5209065308089205
+      },
+      "db": 0.7081196782468064,
+      "deg": 2.765761086089342
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_4",
+      "training": {
+        "db": 0.8227602880132766,
+        "deg": 3.05019584030111
+      },
+      "db": 1.0839416627254748,
+      "deg": 3.9316191065957877
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4391625479990726,
+        "deg": 3.0949111209980193
+      },
+      "db": 0.05172690556008285,
+      "deg": 0.3105683136279463
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.45568215907476994,
+        "deg": 1.5711297075875528
+      },
+      "db": 0.12231973377173547,
+      "deg": 0.483192385091459
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.35868209081552116,
+        "deg": 1.3695654433409574
+      },
+      "db": 0.1881085752011166,
+      "deg": 0.7427368998191827
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3479742474705748,
+        "deg": 1.2994588513679566
+      },
+      "db": 0.26752546886467116,
+      "deg": 1.0258953519091496
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3231111601812715,
+        "deg": 1.1753106475492212
+      },
+      "db": 0.2583660418320418,
+      "deg": 0.9621847796558924
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.1960435442617246,
+        "deg": 0.9830609812022242
+      },
+      "db": 0.15512565301045653,
+      "deg": 0.8991322999025
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.3131050763546677,
+        "deg": 1.6535689645083516
+      },
+      "db": 0.4133617364164325,
+      "deg": 1.8760413323456624
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.5499578663117797,
+        "deg": 2.273822472216308
+      },
+      "db": 0.7602576460001599,
+      "deg": 2.9255721233597707
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "pchip",
+      "db": 1.4816877739471233,
+      "deg": 5.862980782731696
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.7498408767996863,
+        "deg": 7.862194433629201
+      },
+      "db": 1.0195891093457234,
+      "deg": 3.6795295784558504
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_1",
+      "training": {
+        "db": 0.33695668256048483,
+        "deg": 1.2593423197143971
+      },
+      "db": 0.34219987747721003,
+      "deg": 1.5060030946770313
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20125830474764095,
+        "deg": 0.8504332183494601
+      },
+      "db": 0.8113255967374364,
+      "deg": 3.4113290786826114
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_2",
+      "training": {
+        "db": 0.30780968664055985,
+        "deg": 1.4988345479622112
+      },
+      "db": 1.3767234438927862,
+      "deg": 5.094763782701944
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_3",
+      "training": {
+        "db": 0.6928219851056692,
+        "deg": 2.5096461442534492
+      },
+      "db": 2.392512656596449,
+      "deg": 8.346450390647991
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_4",
+      "training": {
+        "db": 0.8818805483063878,
+        "deg": 3.0331524533426104
+      },
+      "db": 3.484571983545934,
+      "deg": 11.907827356004487
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.44205107781172515,
+        "deg": 3.617854002456603
+      },
+      "db": 1.5351311648136665,
+      "deg": 6.367679001417068
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.5614916902987903,
+        "deg": 1.5602131286443914
+      },
+      "db": 0.37081701833522335,
+      "deg": 2.61400307273667
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.4342981933319525,
+        "deg": 1.3776651944186196
+      },
+      "db": 0.3682982104712085,
+      "deg": 1.7732438134837099
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.347682494884931,
+        "deg": 1.2898476677628785
+      },
+      "db": 0.251207993850765,
+      "deg": 1.7435075399806252
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3214910291913269,
+        "deg": 1.168577096816927
+      },
+      "db": 0.5140255610714707,
+      "deg": 2.509869637483513
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19455306776518866,
+        "deg": 0.9628075847711365
+      },
+      "db": 1.44643749361101,
+      "deg": 5.324682636676986
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.35941768022834436,
+        "deg": 1.6413479293124642
+      },
+      "db": 2.6909644485841255,
+      "deg": 9.346989180367089
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6025656763212324,
+        "deg": 2.2664152551191505
+      },
+      "db": 4.110128741262317,
+      "deg": 13.985074392090924
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "pchip",
+      "db": 2.990486152876828,
+      "deg": 12.143741664527235
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_0.5",
+      "training": {
+        "db": 2.313374381388499,
+        "deg": 7.7426044041178645
+      },
+      "db": 0.7163260374377787,
+      "deg": 2.0968472970972853
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_1",
+      "training": {
+        "db": 0.3370041099182008,
+        "deg": 0.869986487676254
+      },
+      "db": 0.39824421920140857,
+      "deg": 2.2315209061648873
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20098165903881524,
+        "deg": 0.8446226232642177
+      },
+      "db": 1.3039084891653439,
+      "deg": 4.935337486078127
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_2",
+      "training": {
+        "db": 0.32142301641532417,
+        "deg": 1.4978331810874537
+      },
+      "db": 2.0521791915549987,
+      "deg": 7.289593917455389
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_3",
+      "training": {
+        "db": 0.7095051330837515,
+        "deg": 2.507010367925697
+      },
+      "db": 3.320473848822626,
+      "deg": 11.330441129512126
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_4",
+      "training": {
+        "db": 0.8999131405411747,
+        "deg": 3.0320881486831928
+      },
+      "db": 4.411479458456264,
+      "deg": 14.890940501771553
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4578930015694682,
+        "deg": 3.543039804545786
+      },
+      "db": 2.3646895820164855,
+      "deg": 7.874165014055464
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.6271022016163662,
+        "deg": 1.5477161492459826
+      },
+      "db": 1.0499522846008467,
+      "deg": 4.164577888655461
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.5125164965167127,
+        "deg": 1.340403012865828
+      },
+      "db": 0.5666496160185132,
+      "deg": 2.7493626020237585
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3480298487830514,
+        "deg": 0.7824682997806789
+      },
+      "db": 0.5671883675851497,
+      "deg": 2.706253005638814
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3220398899771043,
+        "deg": 0.6075495020245147
+      },
+      "db": 1.0243489305207218,
+      "deg": 4.070176209185327
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19446838616908022,
+        "deg": 0.958274032979144
+      },
+      "db": 2.457063073143871,
+      "deg": 8.600987393808442
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.37363795618092777,
+        "deg": 1.6379654260005807
+      },
+      "db": 4.033620691329274,
+      "deg": 13.686116656802897
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 48000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6186066389778698,
+        "deg": 2.263390175709074
+      },
+      "db": 5.321709089892944,
+      "deg": 17.86359183066107
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "pchip",
+      "db": 0.01920888104696168,
+      "deg": 0.17366108033764918
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.0619804190829287,
+        "deg": 7.2640538043558145
+      },
+      "db": 0.1698733382008774,
+      "deg": 0.7070334367986338
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_1",
+      "training": {
+        "db": 0.3374111947918939,
+        "deg": 1.2603341554730436
+      },
+      "db": 0.24209188325505976,
+      "deg": 0.9442932981588632
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20095378320894403,
+        "deg": 0.8554121543555322
+      },
+      "db": 0.18862405313453878,
+      "deg": 0.646184780489352
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_2",
+      "training": {
+        "db": 0.2663591856221665,
+        "deg": 1.5149182361231066
+      },
+      "db": 0.20764240869187142,
+      "deg": 1.2688219577428421
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_3",
+      "training": {
+        "db": 0.6414724668232294,
+        "deg": 2.5175882538190337
+      },
+      "db": 0.705168123940709,
+      "deg": 2.7721965358188894
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "power_4",
+      "training": {
+        "db": 0.8264003414436252,
+        "deg": 3.034897353063486
+      },
+      "db": 1.080763747881959,
+      "deg": 3.9418484191951455
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.443313637989402,
+        "deg": 3.1721533866010834
+      },
+      "db": 0.05310673661343175,
+      "deg": 0.31444082673870627
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.45435767344603645,
+        "deg": 1.5671664005728247
+      },
+      "db": 0.12241447279109358,
+      "deg": 0.48867139540061405
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.3586341451767872,
+        "deg": 1.3830547475354324
+      },
+      "db": 0.1880631815480565,
+      "deg": 0.745241434047214
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34826314560496313,
+        "deg": 1.292182992125113
+      },
+      "db": 0.2679357470259016,
+      "deg": 1.0290243645053807
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.32285567453070124,
+        "deg": 1.1723996754113397
+      },
+      "db": 0.25773520436336633,
+      "deg": 0.9641758524741583
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.19519368040876944,
+        "deg": 0.9748661257748795
+      },
+      "db": 0.15581728052174398,
+      "deg": 0.9061065019555022
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.315967974956817,
+        "deg": 1.6570064180485544
+      },
+      "db": 0.41088763187810184,
+      "deg": 1.8752688824624208
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 20,
+      "cut": 3,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.5531941173221022,
+        "deg": 2.2723891515705654
+      },
+      "db": 0.7572543643056138,
+      "deg": 2.928907895949828
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "pchip",
+      "db": 1.4774651906937963,
+      "deg": 5.837187783938837
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_0.5",
+      "training": {
+        "db": 1.7621083767271966,
+        "deg": 7.8506249984952285
+      },
+      "db": 1.0179941039123297,
+      "deg": 3.6711350801815654
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_1",
+      "training": {
+        "db": 0.3373927895587731,
+        "deg": 1.2590967084370308
+      },
+      "db": 0.3413702745769641,
+      "deg": 1.5169780176232401
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.2010744920234027,
+        "deg": 0.8517424173098516
+      },
+      "db": 0.8105908056006962,
+      "deg": 3.400861097332018
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_2",
+      "training": {
+        "db": 0.31076384854591516,
+        "deg": 1.4934834848456815
+      },
+      "db": 1.377277453667448,
+      "deg": 5.109056552806412
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_3",
+      "training": {
+        "db": 0.6968148161455716,
+        "deg": 2.513042320095341
+      },
+      "db": 2.3934471501559385,
+      "deg": 8.34030636600562
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "power_4",
+      "training": {
+        "db": 0.8863630690458428,
+        "deg": 3.034436234922323
+      },
+      "db": 3.484091679747264,
+      "deg": 11.902044054843179
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4375495217210311,
+        "deg": 3.6468825384308743
+      },
+      "db": 1.5307954993792001,
+      "deg": 6.357931435154785
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.5563672801209797,
+        "deg": 1.5528994237515596
+      },
+      "db": 0.3657518833859006,
+      "deg": 2.643483896447167
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.4340307802447924,
+        "deg": 1.369517206404098
+      },
+      "db": 0.3670583325496539,
+      "deg": 1.787957475917324
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.3483776769687083,
+        "deg": 1.2899912574279262
+      },
+      "db": 0.25137722625539044,
+      "deg": 1.7644717343020915
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.3221307272444417,
+        "deg": 1.1675764477669628
+      },
+      "db": 0.5128535292171119,
+      "deg": 2.506944396784753
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.1946328185983664,
+        "deg": 0.9672007741542082
+      },
+      "db": 1.4471631408089294,
+      "deg": 5.338935144261417
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.36255471669225164,
+        "deg": 1.6363179772934988
+      },
+      "db": 2.690861695992651,
+      "deg": 9.343167639559955
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 10,
+      "cut": 7,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6063323298333978,
+        "deg": 2.271300507970566
+      },
+      "db": 4.1079967832447,
+      "deg": 13.987183679935647
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "pchip",
+      "db": 2.99839292852996,
+      "deg": 12.208704478153109
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_0.5",
+      "training": {
+        "db": 2.304130831456907,
+        "deg": 7.704273562482278
+      },
+      "db": 0.718727842704429,
+      "deg": 2.093014139882048
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_1",
+      "training": {
+        "db": 0.33712034430872795,
+        "deg": 0.8692572840635342
+      },
+      "db": 0.39609981739904093,
+      "deg": 2.202088301350201
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_1.5",
+      "training": {
+        "db": 0.20054496881395767,
+        "deg": 0.8417944032237509
+      },
+      "db": 1.3051510610469916,
+      "deg": 4.962556981809687
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_2",
+      "training": {
+        "db": 0.32356864437843225,
+        "deg": 1.4965419696364044
+      },
+      "db": 2.056406623539692,
+      "deg": 7.310450595404858
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_3",
+      "training": {
+        "db": 0.711768357994208,
+        "deg": 2.507734127460641
+      },
+      "db": 3.322886897303297,
+      "deg": 11.350009593044737
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "power_4",
+      "training": {
+        "db": 0.9021219665050695,
+        "deg": 3.0303357836638587
+      },
+      "db": 4.4131443399137495,
+      "deg": 14.869631629247543
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-4",
+      "training": {
+        "db": 0.4673996412189394,
+        "deg": 3.5525544569664804
+      },
+      "db": 2.363014044554829,
+      "deg": 7.893065967584397
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-2",
+      "training": {
+        "db": 0.6144564490017821,
+        "deg": 1.5533798013782019
+      },
+      "db": 1.05075852854163,
+      "deg": 4.193107765193803
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_-1",
+      "training": {
+        "db": 0.5050573636115804,
+        "deg": 1.3551747909204888
+      },
+      "db": 0.5653651269967259,
+      "deg": 2.738628118554712
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_1",
+      "training": {
+        "db": 0.34817641280358186,
+        "deg": 0.7815219957791588
+      },
+      "db": 0.5658116144253017,
+      "deg": 2.691596361072005
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_2",
+      "training": {
+        "db": 0.32191735173314806,
+        "deg": 0.6066623183924874
+      },
+      "db": 1.024503801746855,
+      "deg": 4.091288180260902
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_4",
+      "training": {
+        "db": 0.1938260671717134,
+        "deg": 0.9562544531771027
+      },
+      "db": 2.461082348601334,
+      "deg": 8.622820932599312
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_6",
+      "training": {
+        "db": 0.375862475760383,
+        "deg": 1.6389926701933144
+      },
+      "db": 4.035921687194551,
+      "deg": 13.669134346669795
+    },
+    {
+      "dataset": "pultec_hf_validation",
+      "rate": 96000,
+      "cut_khz": 5,
+      "cut": 9,
+      "method": "log_taper_8",
+      "training": {
+        "db": 0.6208942816427847,
+        "deg": 2.271017566880465
+      },
+      "db": 5.323842094749784,
+      "deg": 17.842557636302207
+    }
+  ]
+}

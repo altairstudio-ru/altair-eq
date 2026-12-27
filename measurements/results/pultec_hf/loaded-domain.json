@@ -1,0 +1,556 @@
+{
+  "delay": 8,
+  "taps": 128,
+  "fft_size": 8192,
+  "levels": [
+    0,
+    0.01,
+    2,
+    5,
+    7.5,
+    10
+  ],
+  "widths": [
+    0,
+    2,
+    5,
+    7.5,
+    10
+  ],
+  "random_per_pair": 8,
+  "tested": 11844,
+  "neutral": 315,
+  "worst": {
+    "fullband_peak": {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "linear": 10.791658249135994,
+      "db": 20.66176367237167,
+      "hz": 3149.23095703125,
+      "channel": 0
+    },
+    "above_measured_peak": {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "linear": 3.945926022806751,
+      "db": 11.922978779053427,
+      "hz": 18965.36865234375,
+      "channel": 0
+    }
+  },
+  "pairs": [
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.8348754871495,
+      "above_measured_peak": 1.226362093016216
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.83488671494972,
+      "above_measured_peak": 1.226362093016216
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 10.791658249135994,
+      "above_measured_peak": 1.226362093016216
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.832445936812311,
+      "above_measured_peak": 1.4458340289134808
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.832445936812311,
+      "above_measured_peak": 1.4458340289134808
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 10.598209338666017,
+      "above_measured_peak": 1.4458340289134808
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.836749670805323,
+      "above_measured_peak": 1.4595813606365928
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.836749670805323,
+      "above_measured_peak": 1.4595813606365928
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 10.242887313421164,
+      "above_measured_peak": 1.4595813606365928
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.833712371975974,
+      "above_measured_peak": 2.2193281884570624
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.833712371975974,
+      "above_measured_peak": 2.2193281884570624
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.833712371975974,
+      "above_measured_peak": 2.2193281884570624
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.859704631657053,
+      "above_measured_peak": 3.3728550537979434
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.859704631657053,
+      "above_measured_peak": 3.3728550537979434
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.859704631657053,
+      "above_measured_peak": 3.3728550537979434
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.858106889165612,
+      "above_measured_peak": 3.8488343631626436
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.858106889165612,
+      "above_measured_peak": 3.8488343631626436
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.858106889165612,
+      "above_measured_peak": 3.8488343631626436
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.908549091738854,
+      "above_measured_peak": 3.945926022806751
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.908549091738854,
+      "above_measured_peak": 3.945926022806751
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.908549091738854,
+      "above_measured_peak": 3.945926022806751
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.832632564702164,
+      "above_measured_peak": 1.1949114012774464
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.832647685438197,
+      "above_measured_peak": 1.1949114012774464
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 10.770362640577572,
+      "above_measured_peak": 1.1949114012774464
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.83172156294313,
+      "above_measured_peak": 1.388202816023767
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.83172156294313,
+      "above_measured_peak": 1.388202816023767
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 10.613929150901484,
+      "above_measured_peak": 1.388202816023767
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.832725300318636,
+      "above_measured_peak": 1.398293186578844
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.832725300318636,
+      "above_measured_peak": 1.398293186578844
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 10.204086693223383,
+      "above_measured_peak": 1.398293186578844
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.835426496151282,
+      "above_measured_peak": 2.0656780979806513
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.835426496151282,
+      "above_measured_peak": 2.0656780979806513
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.835426496151282,
+      "above_measured_peak": 2.0656780979806513
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.854505039487245,
+      "above_measured_peak": 3.0251039629892125
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.854505039487245,
+      "above_measured_peak": 3.0251039629892125
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.854505039487245,
+      "above_measured_peak": 3.0251039629892125
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.869483411632382,
+      "above_measured_peak": 3.350510747667144
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.869483411632382,
+      "above_measured_peak": 3.350510747667144
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.869483411632382,
+      "above_measured_peak": 3.350510747667144
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.880647043496078,
+      "above_measured_peak": 3.022629598628618
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.880647043496078,
+      "above_measured_peak": 3.022629598628618
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.880647043496078,
+      "above_measured_peak": 3.022629598628618
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.711520597242604,
+      "above_measured_peak": 1.177955848425311
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.711548696886108,
+      "above_measured_peak": 1.177955848425311
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.936675264215285,
+      "above_measured_peak": 1.177955848425311
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.818721738406834,
+      "above_measured_peak": 1.3589029882118864
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.818721738406834,
+      "above_measured_peak": 1.3589029882118864
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 10.097341061481258,
+      "above_measured_peak": 1.3589029882118864
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.820698133089438,
+      "above_measured_peak": 1.3673581613523442
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.820698133089438,
+      "above_measured_peak": 1.3673581613523442
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.82072590262082,
+      "above_measured_peak": 1.3673581613523442
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.836802437004735,
+      "above_measured_peak": 1.9904496814673547
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.836802437004735,
+      "above_measured_peak": 1.9904496814673547
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.836802437004735,
+      "above_measured_peak": 1.9904496814673547
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.846241958786324,
+      "above_measured_peak": 2.8467899388532634
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.846241958786324,
+      "above_measured_peak": 2.8467899388532634
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.846241958786324,
+      "above_measured_peak": 2.8467899388532634
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.87061754601624,
+      "above_measured_peak": 3.095964063790374
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.87061754601624,
+      "above_measured_peak": 3.095964063790374
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.87061754601624,
+      "above_measured_peak": 3.095964063790374
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "passed": 188,
+      "fullband_peak": 9.870824686919976,
+      "above_measured_peak": 2.6347103205449844
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "passed": 188,
+      "fullband_peak": 9.870824686919976,
+      "above_measured_peak": 2.6347103205449844
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "passed": 188,
+      "fullband_peak": 9.870824686919976,
+      "above_measured_peak": 2.6347103205449844
+    }
+  ],
+  "errors": []
+}

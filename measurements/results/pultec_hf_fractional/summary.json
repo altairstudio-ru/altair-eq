@@ -1,0 +1,154 @@
+{
+  "schema": "altair-eq.pultec-hf-response/1",
+  "inputs": {
+    "44100": {
+      "source": "measurements/signals/sweep_log_m36-44100-tail.wav",
+      "sha256": "5302bfe4065dc452567dd13a9a3c239ff0c9d126401c4916b8a55f582a0b80b2",
+      "channels": 2,
+      "samples": 771750,
+      "frequency_hz": [
+        20.0,
+        18960.0
+      ]
+    },
+    "48000": {
+      "source": "measurements/signals/sweep_log_m36-48000-tail.wav",
+      "sha256": "b614384cfcc54d3659f6a34720ac636dd4b4313dd56e2cc553eff699c6960040",
+      "channels": 2,
+      "samples": 840000,
+      "frequency_hz": [
+        20.0,
+        20640.0
+      ]
+    },
+    "96000": {
+      "source": "measurements/signals/sweep_log_m36-96000-tail.wav",
+      "sha256": "d9181022fdf42a40df9c78793625926f4c8373122694e79271190556303e0f01",
+      "channels": 2,
+      "samples": 1680000,
+      "frequency_hz": [
+        20.0,
+        22000.0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "rate": 44100,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 0,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 0.0,
+      "sha256": "b84778ee2f86439801899e647803d0d677c1207860019406f2b69cc9bd4c8e01"
+    },
+    {
+      "rate": 44100,
+      "group": "joint_fractional",
+      "boost_khz": 5,
+      "boost": 4.5,
+      "bandwidth": 6.5,
+      "cut_khz": 10,
+      "cut": 3.5,
+      "index": 1,
+      "min_db": -1.7214904196680758,
+      "max_db": 1.1142345959783209,
+      "sha256": "1dbefae64a707b415eecbde160898b548f9ce8b505d7ef3842aca10b61f0ebe3"
+    },
+    {
+      "rate": 44100,
+      "group": "joint_fractional",
+      "boost_khz": 12,
+      "boost": 8.5,
+      "bandwidth": 1.5,
+      "cut_khz": 5,
+      "cut": 8.5,
+      "index": 2,
+      "min_db": -6.825711939312654,
+      "max_db": 2.3528676137963167,
+      "sha256": "0e5c9f15d47f906ae372ea574a1c7ec148889408598c374a9c0bb9de5bd97535"
+    },
+    {
+      "rate": 48000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 3,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 0.0,
+      "sha256": "29443016f5870d7d91c8439612f4350bdb9e32648be9cfe6482428c3331559c0"
+    },
+    {
+      "rate": 48000,
+      "group": "joint_fractional",
+      "boost_khz": 5,
+      "boost": 4.5,
+      "bandwidth": 6.5,
+      "cut_khz": 10,
+      "cut": 3.5,
+      "index": 4,
+      "min_db": -1.8148104161281975,
+      "max_db": 1.1143217395923608,
+      "sha256": "e5033d1651ea2eb2940c181f3bf40d5bff960eb94161ae55c70db35468eba499"
+    },
+    {
+      "rate": 48000,
+      "group": "joint_fractional",
+      "boost_khz": 12,
+      "boost": 8.5,
+      "bandwidth": 1.5,
+      "cut_khz": 5,
+      "cut": 8.5,
+      "index": 5,
+      "min_db": -6.832943032319517,
+      "max_db": 2.3540608354563526,
+      "sha256": "1b924bdba0c4785a820b9184eb0178c3d15cb6965223535897b78a59a1b8aeb6"
+    },
+    {
+      "rate": 96000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 6,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 0.0,
+      "sha256": "c2fa7637c68519667743f6d33e9dd41550abaa403dff7a4fade40792801243a2"
+    },
+    {
+      "rate": 96000,
+      "group": "joint_fractional",
+      "boost_khz": 5,
+      "boost": 4.5,
+      "bandwidth": 6.5,
+      "cut_khz": 10,
+      "cut": 3.5,
+      "index": 7,
+      "min_db": -1.8763547948540749,
+      "max_db": 1.1139608303579283,
+      "sha256": "94a386fe0a8a114344dcdd0efba8dfd862f39d0e97ccdab826ff0ab7da9ef719"
+    },
+    {
+      "rate": 96000,
+      "group": "joint_fractional",
+      "boost_khz": 12,
+      "boost": 8.5,
+      "bandwidth": 1.5,
+      "cut_khz": 5,
+      "cut": 8.5,
+      "index": 8,
+      "min_db": -6.829478105862192,
+      "max_db": 2.3531033547512266,
+      "sha256": "0cec57f3c2ae6cd6bf2f7d0c56607f07009ea0de679d3294cff6362ab59116e3"
+    }
+  ]
+}

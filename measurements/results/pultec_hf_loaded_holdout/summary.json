@@ -1,0 +1,193 @@
+{
+  "schema": "altair-eq.pultec-hf-response/1",
+  "inputs": {
+    "44100": {
+      "source": "measurements/signals/sweep_log_m36-44100-tail.wav",
+      "sha256": "5302bfe4065dc452567dd13a9a3c239ff0c9d126401c4916b8a55f582a0b80b2",
+      "channels": 2,
+      "samples": 771750,
+      "frequency_hz": [
+        20.0,
+        18960.0
+      ]
+    },
+    "48000": {
+      "source": "measurements/signals/sweep_log_m36-48000-tail.wav",
+      "sha256": "b614384cfcc54d3659f6a34720ac636dd4b4313dd56e2cc553eff699c6960040",
+      "channels": 2,
+      "samples": 840000,
+      "frequency_hz": [
+        20.0,
+        20640.0
+      ]
+    },
+    "96000": {
+      "source": "measurements/signals/sweep_log_m36-96000-tail.wav",
+      "sha256": "d9181022fdf42a40df9c78793625926f4c8373122694e79271190556303e0f01",
+      "channels": 2,
+      "samples": 1680000,
+      "frequency_hz": [
+        20.0,
+        22000.0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "rate": 44100,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 0,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 0.0,
+      "sha256": "b84778ee2f86439801899e647803d0d677c1207860019406f2b69cc9bd4c8e01"
+    },
+    {
+      "rate": 44100,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 4,
+      "boost": 2.5,
+      "bandwidth": 8,
+      "cut_khz": 5,
+      "cut": 6,
+      "index": 1,
+      "min_db": -5.331043552793724,
+      "max_db": -0.0024903705145578893,
+      "sha256": "b662bb7146106fc67594059e8acd61e34ef30f419365f147be65f8f04097e261"
+    },
+    {
+      "rate": 44100,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 10,
+      "boost": 7.5,
+      "bandwidth": 4,
+      "cut_khz": 20,
+      "cut": 5.5,
+      "index": 2,
+      "min_db": -6.316220959062533e-05,
+      "max_db": 4.029338808633209,
+      "sha256": "7c2509a68c70c7231e51b9d706f58153984c582584da44afd6f1eab2f6ed4b77"
+    },
+    {
+      "rate": 44100,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 16,
+      "boost": 9.5,
+      "bandwidth": 1,
+      "cut_khz": 10,
+      "cut": 9.5,
+      "index": 3,
+      "min_db": -9.805287672696359,
+      "max_db": 4.937168081737465,
+      "sha256": "13673bc807e2e6a48de8f91367e0dcbdadd779d07ab2be507060853ad1b5fae5"
+    },
+    {
+      "rate": 48000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 4,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 0.0,
+      "sha256": "29443016f5870d7d91c8439612f4350bdb9e32648be9cfe6482428c3331559c0"
+    },
+    {
+      "rate": 48000,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 4,
+      "boost": 2.5,
+      "bandwidth": 8,
+      "cut_khz": 5,
+      "cut": 6,
+      "index": 5,
+      "min_db": -5.357574290189424,
+      "max_db": -0.0025313571442254924,
+      "sha256": "baca3b449bea6cbfe8b45810de704c2382f721bec75cf0f29d487247e4c085d4"
+    },
+    {
+      "rate": 48000,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 10,
+      "boost": 7.5,
+      "bandwidth": 4,
+      "cut_khz": 20,
+      "cut": 5.5,
+      "index": 6,
+      "min_db": -5.113487116983519e-05,
+      "max_db": 4.027429732570126,
+      "sha256": "d785457e9a28925973a028d1c78879197a6e8006a55ebf1493a095bd9580aa76"
+    },
+    {
+      "rate": 48000,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 16,
+      "boost": 9.5,
+      "bandwidth": 1,
+      "cut_khz": 10,
+      "cut": 9.5,
+      "index": 7,
+      "min_db": -9.814657791635554,
+      "max_db": 4.939527411152589,
+      "sha256": "4d0695afe140ee8de1a817c41b87a8b0dc014173db123a21540654ee18d62156"
+    },
+    {
+      "rate": 96000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 8,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 0.0,
+      "sha256": "c2fa7637c68519667743f6d33e9dd41550abaa403dff7a4fade40792801243a2"
+    },
+    {
+      "rate": 96000,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 4,
+      "boost": 2.5,
+      "bandwidth": 8,
+      "cut_khz": 5,
+      "cut": 6,
+      "index": 9,
+      "min_db": -5.377591570510285,
+      "max_db": -0.0025483280413485117,
+      "sha256": "9b4f580494762006398f97caa280acd765bc780cb3645e00c3456a126aaf4f87"
+    },
+    {
+      "rate": 96000,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 10,
+      "boost": 7.5,
+      "bandwidth": 4,
+      "cut_khz": 20,
+      "cut": 5.5,
+      "index": 10,
+      "min_db": -7.82488039620397e-05,
+      "max_db": 4.026177002762302,
+      "sha256": "3045634bf000ab76c6a4c0478bc2c94c07e21d9f9e4a757bdf1d6353ca856b4d"
+    },
+    {
+      "rate": 96000,
+      "group": "joint_loaded_holdout",
+      "boost_khz": 16,
+      "boost": 9.5,
+      "bandwidth": 1,
+      "cut_khz": 10,
+      "cut": 9.5,
+      "index": 11,
+      "min_db": -9.80612798328051,
+      "max_db": 4.939905467760998,
+      "sha256": "082f9161e6d82651c8ea39e1aaa0b160ea0d3a16cf20ad60a7be6a8b10a14a58"
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<!--
+  AltaiR EQ — A6 “Rack Strip” candidate, 24.11.2026.
+  Design mockup only: no DSP, host automation, audio, or product integration.
+  Window 960×168; module 944×156 at (8,6); 8 px rack ears; 928 px faceplate.
+  One control row: LF 264 + 8 + HF 456 + 8 + master 168 = 904 px.
+  A5.3 knob geometry retained at S=68 / SVG 72×68; visible body Ø38.08.
+  EQ IN convention: OFF left / ON right. Built v0.1.4 uses the opposite polarity.
+  ON by default; #off renders OFF. Fonts are local Bahnschrift + Cascadia Mono.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=960, initial-scale=1">
+<title>AltaiR EQ — A6 Rack Strip candidate</title>
+<style>
+  :root{
+    color-scheme:dark;
+    --bg:#14161A; --surface:#1B1E24; --surface-2:#262B33; --raised:#2E343E;
+    --line:#2E333C; --line-soft:#23272E; --line-strong:#454C58;
+    --text-hi:#ECEEF1; --text-mid:#B9C0C9;
+    --boost:#EDB76E; --atten:#86C3E1; --trim:#C5CBD3;
+    --focus:#8AB4F8; --readout-bg:#101216;
+    --chip-line:#3A404A; --select-bar:#DDE1E6;
+    --plate-hi:#2C313A; --plate-mid:#262B33; --plate-lo:#1F232B;
+    --ear-hi:#262B33; --ear-mid:#1E222A; --ear-lo:#171A20;
+    --font-ui:Bahnschrift,"Segoe UI",sans-serif;
+    --font-mono:"Cascadia Mono",Consolas,monospace;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:960px; height:168px;}
+  body{font-family:var(--font-ui); color:var(--text-hi); -webkit-font-smoothing:antialiased;
+    background:radial-gradient(140% 130% at 50% 0%, #12151A 0%, #0B0D10 55%, #070809 100%);}
+  .defs{position:absolute; width:0; height:0; overflow:hidden;}
+  .etch{text-shadow:0 -1px 0 rgba(0,0,0,0.55), 0 1px 0 rgba(255,255,255,0.06);}
+  .scene{position:relative; width:960px; height:168px;}
+  .module{position:absolute; left:8px; top:6px; width:944px; height:156px; display:flex;
+    border-radius:4px; box-shadow:0 5px 14px rgba(0,0,0,0.58), 0 2px 6px rgba(0,0,0,0.46);}
+
+  .ear{flex:0 0 8px; display:flex; flex-direction:column; align-items:center;
+    justify-content:space-between; padding:6px 0;
+    background:linear-gradient(90deg, var(--ear-hi), var(--ear-mid) 55%, var(--ear-lo));}
+  .ear-l{border-radius:3px 0 0 3px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.07), inset 0 -1px 0 rgba(0,0,0,0.5),
+      inset 1px 0 0 rgba(255,255,255,0.05), inset -2px 0 3px -2px rgba(0,0,0,0.8);}
+  .ear-r{border-radius:0 3px 3px 0; background:linear-gradient(270deg, var(--ear-hi), var(--ear-mid) 55%, var(--ear-lo));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.07), inset 0 -1px 0 rgba(0,0,0,0.5),
+      inset -1px 0 0 rgba(255,255,255,0.05), inset 2px 0 3px -2px rgba(0,0,0,0.8);}
+  .ear-screw{display:block; width:8px; height:8px; filter:drop-shadow(0 1px 1px rgba(0,0,0,0.6));}
+
+  .faceplate{flex:1 1 auto; min-inline-size:0; position:relative; isolation:isolate; display:flex; flex-direction:column;
+    border-radius:3px; background:linear-gradient(160deg, var(--plate-hi) 0%, var(--plate-mid) 45%, var(--plate-lo) 100%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.10), inset 0 -1px 0 rgba(0,0,0,0.6),
+      inset 2px 0 2px -2px rgba(255,255,255,0.05), inset -2px 0 2px -2px rgba(255,255,255,0.5);}
+  .fp-grain{position:absolute; inset:0; width:100%; height:100%; opacity:0.5; pointer-events:none; z-index:0;
+    -webkit-mask-image:url(#plateGrainMask); mask-image:url(#plateGrainMask);
+    -webkit-mask-mode:luminance; mask-mode:luminance; -webkit-mask-size:928px 156px; mask-size:928px 156px;
+    -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat;}
+  .corner-screw{position:absolute; z-index:20; width:8px; height:8px; filter:drop-shadow(0 1px 1px rgba(0,0,0,0.65));}
+  .cs-tl{top:4px; left:4px;} .cs-tr{top:4px; right:4px;}
+  .cs-bl{bottom:4px; left:4px;} .cs-br{bottom:4px; right:4px;}
+
+  .fp-header{flex:0 0 20px; height:20px; display:flex; align-items:center; padding:0 12px;
+    border-bottom:1px solid rgba(0,0,0,0.55); box-shadow:0 1px 0 rgba(255,255,255,0.05); z-index:10;}
+  .nameplate{display:flex; align-items:center; height:15px; padding:0 7px; border-radius:3px;
+    background:linear-gradient(180deg, #333944, #252A32); border:1px solid #10131A;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,0.12), inset 0 -1px 0 rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.45);}
+  .brand{font-size:10.5px; line-height:15px; font-weight:700; letter-spacing:0.4px; color:var(--text-hi); white-space:nowrap;}
+  .hdr-version{margin-left:auto; font-family:var(--font-mono); font-size:9px; line-height:14px; font-weight:600;
+    letter-spacing:0.6px; color:var(--text-mid); padding:0 6px; border-radius:3px;
+    background:rgba(11,13,16,0.55); border:1px solid var(--line);
+    box-shadow:inset 0 1px 2px rgba(0,0,0,0.5); white-space:nowrap;}
+
+  .fp-main{flex:0 0 136px; height:136px; padding:5px 12px; z-index:10;}
+  .strip{width:904px; height:126px; display:grid; grid-template-columns:264px 8px 456px 8px 168px; align-items:start;}
+  .group{height:126px; min-inline-size:0; display:grid; grid-template-rows:9px 117px; align-items:start;}
+  .group-lf{grid-template-columns:104px 72px 72px; column-gap:8px;}
+  .group-hf{grid-template-columns:104px 72px 72px 104px 72px; column-gap:8px;}
+  .group-master{grid-template-columns:72px 88px; column-gap:8px;}
+  .group-label{grid-column:1 / -1; display:flex; align-items:center; gap:6px; height:9px;
+    font-size:8px; line-height:9px; font-weight:600; letter-spacing:1.2px; color:var(--text-mid); white-space:nowrap;}
+  .group-label::after{content:""; flex:1 1 auto; height:1px;
+    background:linear-gradient(90deg, #7A8390, rgba(122,131,144,0.12));}
+  .controls{grid-column:1 / -1; display:grid; height:117px; align-items:start;}
+  .group-lf .controls{grid-template-columns:104px 72px 72px; column-gap:8px;}
+  .group-hf .controls{grid-template-columns:104px 72px 72px 104px 72px; column-gap:8px;}
+  .group-master .controls{grid-template-columns:72px 88px; column-gap:8px;}
+  .divider{position:relative; width:8px; height:126px;}
+  .divider::before{content:""; position:absolute; top:12px; bottom:0; left:3px; width:2px;
+    background:linear-gradient(90deg, #14171C, #7A8390); box-shadow:0 0 0 1px rgba(0,0,0,0.25);}
+  .group-hf .control:nth-child(4){position:relative;}
+  .group-hf .control:nth-child(4)::before{content:""; position:absolute; left:-4px; top:22px; bottom:0; width:1px;
+    background:rgba(0,0,0,0.42); box-shadow:1px 0 0 rgba(255,255,255,0.045);}
+
+  .control{width:100%; height:117px; min-inline-size:0; display:grid;
+    grid-template-rows:11px 68px 11px 18px; row-gap:3px; justify-items:center; align-items:center;}
+  .control-label{width:100%; height:11px; font-size:8.5px; line-height:11px; font-weight:600;
+    letter-spacing:0.4px; color:var(--text-mid); text-align:center; white-space:nowrap;}
+  .control-label.boost{color:var(--boost);}
+  .control-label.atten{color:var(--atten);}
+  .control-label.trim{color:var(--trim);}
+  .knob-block{width:100%; height:68px; display:flex; align-items:center; justify-content:center;}
+  .knob{position:relative; width:72px; height:68px; cursor:ns-resize; outline:none; touch-action:none;
+    border-radius:4px; user-select:none; -webkit-user-select:none;}
+  .knob svg,.toggle svg{display:block;}
+  .knob svg{isolation:isolate;}
+  .knob-rim-grain{mix-blend-mode:soft-light;}
+  .knob svg,.toggle svg{transition:filter 120ms ease-out;}
+  .knob:hover svg{filter:brightness(1.07);}
+  .knob:active svg{filter:brightness(0.96);}
+  .knob:focus-visible,.toggle:focus-visible{outline:2px solid var(--focus); outline-offset:2px;}
+
+  .scaleline{width:100%; height:11px; display:flex; align-items:baseline; justify-content:space-between;
+    font-family:var(--font-mono); font-size:9px; line-height:11px; color:var(--text-mid); white-space:nowrap;}
+  .scaleline strong{font-weight:400;}
+  .scaleline .is-active{color:var(--text-hi); font-weight:700;}
+  .scaleline .unit{font-size:8px; letter-spacing:0.2px;}
+  .scaleline.narrow{font-size:8.5px; letter-spacing:0;}
+  .scaleline.centered{justify-content:center; gap:5px;}
+  .readout{width:64px; height:18px; display:flex; align-items:center; justify-content:center;
+    padding:0 4px; white-space:nowrap; background:linear-gradient(180deg, #0B0D10, var(--readout-bg));
+    border:1px solid var(--chip-line); border-radius:3px;
+    box-shadow:inset 0 2px 3px rgba(0,0,0,0.65), inset 0 -1px 0 rgba(255,255,255,0.04), 0 1px 0 rgba(255,255,255,0.05);
+    font-family:var(--font-mono); font-size:12px; line-height:16px; color:var(--text-hi);}
+  .stepped .readout{width:88px;}
+  .readout.trim-readout{font-size:11px;}
+  .toggle-block{position:relative; width:88px; height:68px; display:flex; align-items:center; justify-content:center;}
+  .toggle{position:absolute; inset-inline:0; bottom:0; width:88px; height:40px; display:block; padding:0; border:0; border-radius:5px;
+    background:transparent; color:inherit; cursor:pointer; outline:none; appearance:none; -webkit-appearance:none;}
+  .toggle:hover svg{filter:brightness(1.08);}
+  .toggle:active svg{filter:brightness(0.95);}
+  .toggle-scale{width:88px;}
+  .lever-off{display:none;}
+  .is-off .lever-on{display:none;}
+  .is-off .lever-off{display:inline;}
+  .eq-status-light{position:absolute; top:5px; left:50%; width:12px; height:12px; transform:translateX(-50%);
+    display:flex; align-items:center; justify-content:center; border-radius:50%;
+    background:linear-gradient(180deg,#20242C,#0D0F13);
+    box-shadow:inset 0 1px 2px rgba(0,0,0,0.8),0 1px 0 rgba(255,255,255,0.06);}
+  .eq-status-core{width:6px; height:6px; border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#D8FFC9,#86D97E 55%,#3F753A 100%);
+    box-shadow:0 0 7px rgba(134,217,126,0.5),0 0 2px rgba(134,217,126,0.8);
+    transition:background 120ms ease-out,box-shadow 120ms ease-out;}
+  .toggle-block.is-off .eq-status-core{background:#252A31; box-shadow:inset 0 1px 2px rgba(0,0,0,0.8);}
+  .eq-readout{width:88px; font-size:11px; letter-spacing:0.5px;}
+  .lbl{font-family:var(--font-mono);}
+  @media (prefers-reduced-motion: reduce){
+    .knob svg,.toggle svg,.eq-status-core{transition:none;}
+  }
+  @media (forced-colors: active){
+    .knob:focus-visible,.toggle:focus-visible{outline:2px solid Highlight; outline-offset:2px;}
+    .readout{border:1px solid CanvasText;}
+    .scaleline .is-active{text-decoration:underline; text-underline-offset:2px;}
+  }
+</style>
+</head>
+<body>
+
+<svg class="defs" aria-hidden="true">
+  <defs>
+    <!-- Local mask geometry mirrors knobSVG: body r=0.28*S, track R=0.36*S,
+         S=68. Only the physical body, track and engraved ticks are grain-free. -->
+    <circle id="knobCleanBody" cx="0" cy="0" r="20.25" fill="#000000" filter="url(#knobCleanEdge)"/>
+    <g id="knobCleanContinuous" fill="#000000" stroke="#000000" stroke-linecap="round"><use href="#knobCleanBody"/><path d="M -17.31 17.31 A 24.48 24.48 0 1 1 17.31 17.31" fill="none" stroke-width="2.1"/><line x1="-17.31" y1="17.31" x2="-20.19" y2="20.19" stroke-width="1.36"/><line x1="0.0" y1="-24.48" x2="0.0" y2="-28.56" stroke-width="1.36"/><line x1="17.31" y1="17.31" x2="20.19" y2="20.19" stroke-width="1.36"/><line x1="-23.21" y1="4.62" x2="-27.01" y2="5.37" stroke-width="0.9"/><line x1="-21.86" y1="-9.06" x2="-25.44" y2="-10.54" stroke-width="0.9"/><line x1="-13.15" y1="-19.68" x2="-15.3" y2="-22.9" stroke-width="0.9"/><line x1="0.0" y1="-23.66" x2="0.0" y2="-27.54" stroke-width="0.9"/><line x1="13.15" y1="-19.68" x2="15.3" y2="-22.9" stroke-width="0.9"/><line x1="21.86" y1="-9.06" x2="25.44" y2="-10.54" stroke-width="0.9"/><line x1="23.21" y1="4.62" x2="27.01" y2="5.37" stroke-width="0.9"/></g>
+    <g id="knobClean4" fill="#000000" stroke="#000000" stroke-linecap="round"><use href="#knobCleanBody"/><path d="M -17.31 17.31 A 24.48 24.48 0 1 1 17.31 17.31" fill="none" stroke-width="2.1"/><line x1="-16.93" y1="16.93" x2="-19.71" y2="19.71" stroke-width="1.77"/><line x1="-16.93" y1="-16.93" x2="-19.71" y2="-19.71" stroke-width="1.77"/><line x1="16.93" y1="-16.93" x2="19.71" y2="-19.71" stroke-width="1.77"/><line x1="16.93" y1="16.93" x2="19.71" y2="19.71" stroke-width="1.77"/></g>
+    <g id="knobClean7" fill="#000000" stroke="#000000" stroke-linecap="round"><use href="#knobCleanBody"/><path d="M -17.31 17.31 A 24.48 24.48 0 1 1 17.31 17.31" fill="none" stroke-width="2.1"/><line x1="-16.93" y1="16.93" x2="-19.71" y2="19.71" stroke-width="1.77"/><line x1="-23.94" y1="0.0" x2="-27.88" y2="0.0" stroke-width="1.77"/><line x1="-16.93" y1="-16.93" x2="-19.71" y2="-19.71" stroke-width="1.77"/><line x1="0.0" y1="-23.94" x2="0.0" y2="-27.88" stroke-width="1.77"/><line x1="16.93" y1="-16.93" x2="19.71" y2="-19.71" stroke-width="1.77"/><line x1="23.94" y1="0.0" x2="27.88" y2="0.0" stroke-width="1.77"/><line x1="16.93" y1="16.93" x2="19.71" y2="19.71" stroke-width="1.77"/></g>
+    <g id="knobClean3" fill="#000000" stroke="#000000" stroke-linecap="round"><use href="#knobCleanBody"/><path d="M -17.31 17.31 A 24.48 24.48 0 1 1 17.31 17.31" fill="none" stroke-width="2.1"/><line x1="-16.93" y1="16.93" x2="-19.71" y2="19.71" stroke-width="1.77"/><line x1="0.0" y1="-23.94" x2="0.0" y2="-27.88" stroke-width="1.77"/><line x1="16.93" y1="16.93" x2="19.71" y2="19.71" stroke-width="1.77"/></g>
+    <g id="knobCleanTrim" fill="#000000" stroke="#000000" stroke-linecap="round"><use href="#knobCleanBody"/><path d="M -17.31 17.31 A 24.48 24.48 0 1 1 17.31 17.31" fill="none" stroke-width="2.1"/><line x1="-16.93" y1="16.93" x2="-19.47" y2="19.47" stroke-width="1.0"/><line x1="-23.94" y1="0.0" x2="-27.54" y2="0.0" stroke-width="1.0"/><line x1="-16.93" y1="-16.93" x2="-19.47" y2="-19.47" stroke-width="1.0"/><line x1="0.0" y1="-23.94" x2="0.0" y2="-27.54" stroke-width="1.0"/><line x1="16.93" y1="-16.93" x2="19.47" y2="-19.47" stroke-width="1.0"/><line x1="23.94" y1="0.0" x2="27.54" y2="0.0" stroke-width="1.0"/><line x1="16.93" y1="16.93" x2="19.47" y2="19.47" stroke-width="1.0"/></g>
+    <mask id="plateGrainMask" x="0" y="0" width="928" height="156" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" style="mask-type:luminance">
+      <rect width="928" height="156" fill="#FFFFFF"/>
+      <g fill="#000000">
+        <rect x="11" y="1" width="66" height="17" rx="3"/>
+        <rect x="877" y="0.5" width="40" height="18" rx="3"/>
+        <use href="#knobClean4" class="knob-clean" transform="translate(64 84)"/>
+        <use href="#knobCleanContinuous" class="knob-clean" transform="translate(160 84)"/>
+        <use href="#knobCleanContinuous" class="knob-clean" transform="translate(240 84)"/>
+        <use href="#knobClean7" class="knob-clean" transform="translate(336 84)"/>
+        <use href="#knobCleanContinuous" class="knob-clean" transform="translate(432 84)"/>
+        <use href="#knobCleanContinuous" class="knob-clean" transform="translate(512 84)"/>
+        <use href="#knobClean3" class="knob-clean" transform="translate(608 84)"/>
+        <use href="#knobCleanContinuous" class="knob-clean" transform="translate(704 84)"/>
+        <use href="#knobCleanTrim" class="knob-clean" transform="translate(784 84)"/>
+        <rect x="18" y="131" width="92" height="20" rx="3"/><rect x="126" y="131" width="68" height="20" rx="3"/>
+        <rect x="206" y="131" width="68" height="20" rx="3"/><rect x="290" y="131" width="92" height="20" rx="3"/>
+        <rect x="398" y="131" width="68" height="20" rx="3"/><rect x="478" y="131" width="68" height="20" rx="3"/>
+        <rect x="562" y="131" width="92" height="20" rx="3"/><rect x="670" y="131" width="68" height="20" rx="3"/>
+        <rect x="750" y="131" width="68" height="20" rx="3"/><rect x="826" y="131" width="92" height="20" rx="3"/>
+      </g>
+    </mask>
+    <filter id="grainF" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0.75  0 0 0 0 0.78  0 0 0 0 0.82  0 0 0 0 0.10 0"/>
+    </filter>
+    <radialGradient id="gradScrew" cx="38%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#5A626E"/><stop offset="45%" stop-color="#343A44"/>
+      <stop offset="100%" stop-color="#191C22"/>
+    </radialGradient>
+    <g id="screw12">
+      <circle cx="7" cy="7" r="5.8" fill="url(#gradScrew)" stroke="#0B0D10" stroke-width="1"/>
+      <path d="M 2.3 5.5 A 5 5 0 0 1 11.7 5.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round"/>
+      <g stroke="#0D1015" stroke-width="2.1" stroke-linecap="round">
+        <line x1="3.4" y1="7" x2="10.6" y2="7"/><line x1="7" y1="3.4" x2="7" y2="10.6"/>
+      </g>
+      <g stroke="#6B7482" stroke-opacity="0.45" stroke-width="0.8" stroke-linecap="round">
+        <line x1="3.4" y1="7.8" x2="10.6" y2="7.8"/><line x1="7.8" y1="3.4" x2="7.8" y2="10.6"/>
+      </g>
+    </g>
+    <radialGradient id="gradKnob" cx="40%" cy="30%" r="78%">
+      <stop offset="0%" stop-color="#3B4250"/><stop offset="32%" stop-color="#2A2F39"/>
+      <stop offset="70%" stop-color="#1F232B"/><stop offset="100%" stop-color="#171A20"/>
+    </radialGradient>
+    <radialGradient id="capKnob" cx="42%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#2C313B"/><stop offset="65%" stop-color="#23272F"/>
+      <stop offset="100%" stop-color="#1A1D24"/>
+    </radialGradient>
+    <linearGradient id="bevKnob" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#576172"/><stop offset="45%" stop-color="#2E333C"/>
+      <stop offset="100%" stop-color="#15181D"/>
+    </linearGradient>
+    <filter id="knobShadowSm" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="knobCleanEdge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.42" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="0.45" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="knobContactRough" x="-15%" y="-15%" width="130%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.32" numOctaves="2" seed="13" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="0.65" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <mask id="knobRimMask" x="0" y="0" width="72" height="68" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" style="mask-type:luminance">
+      <circle cx="36" cy="36" r="18.65" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.6"/>
+    </mask>
+    <filter id="knobRimNoise0" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="11" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise1" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="23" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise2" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="37" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise3" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="41" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise4" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="53" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise5" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="67" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise6" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="71" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise7" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="83" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <filter id="knobRimNoise8" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68 2.4" numOctaves="3" seed="97" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g"><feFuncR type="linear" slope="1.35" intercept="-0.175"/><feFuncG type="linear" slope="1.35" intercept="-0.175"/><feFuncB type="linear" slope="1.35" intercept="-0.175"/><feFuncA type="linear" slope="0.62"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="leverSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD1DA"/><stop offset="30%" stop-color="#9AA2AD"/>
+      <stop offset="58%" stop-color="#5A626D"/><stop offset="86%" stop-color="#333943"/>
+      <stop offset="100%" stop-color="#2A2F37"/>
+    </linearGradient>
+    <radialGradient id="collarSteel" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#7E8794"/><stop offset="45%" stop-color="#4A515C"/>
+      <stop offset="80%" stop-color="#2B303A"/><stop offset="100%" stop-color="#1D2129"/>
+    </radialGradient>
+    <linearGradient id="bezelRecess" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C0E12"/><stop offset="100%" stop-color="#13161C"/>
+    </linearGradient>
+    <radialGradient id="ledHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EDB76E" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#EDB76E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#EDB76E" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="leverShadow" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.8" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="scene">
+  <div class="module">
+    <div class="ear ear-l" aria-hidden="true">
+      <svg class="ear-screw" viewBox="0 0 20 20"><use href="#screw12"/></svg>
+      <svg class="ear-screw" viewBox="0 0 20 20"><use href="#screw12"/></svg>
+    </div>
+
+    <div class="faceplate">
+      <svg class="fp-grain" aria-hidden="true">
+        <defs>
+          <radialGradient id="platePatina" cx="28%" cy="16%" r="92%">
+            <stop offset="0%" stop-color="#D7DCE3" stop-opacity="0.035"/>
+            <stop offset="48%" stop-color="#69717D" stop-opacity="0.012"/>
+            <stop offset="100%" stop-color="#05070A" stop-opacity="0.16"/>
+          </radialGradient>
+          <linearGradient id="edgeWear" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#E5E9EE" stop-opacity="0.10"/>
+            <stop offset="7%" stop-color="#E5E9EE" stop-opacity="0"/>
+            <stop offset="91%" stop-color="#05070A" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#05070A" stop-opacity="0.20"/>
+          </linearGradient>
+        </defs>
+        <rect class="plate-patina" x="0" y="0" width="100%" height="100%" fill="url(#platePatina)"/>
+        <rect x="0" y="0" width="100%" height="100%" fill="url(#edgeWear)"/>
+        <rect x="0" y="0" width="100%" height="100%" filter="url(#grainF)"/>
+        <g class="wear-scratch" fill="none" stroke="#090B0E" stroke-opacity="0.20" stroke-width="0.65" stroke-linecap="round" transform="translate(0 0.7)">
+          <path d="M18 11l34-1 M63 7l13-.4 M146 5l21-.5"/>
+          <path d="M812 151l37 1 M862 146l18 .4 M735 153l26-.6"/>
+          <path d="M7 58l1 22 M10 99l.6 13 M921 42l-.7 19 M918 104l-.5 24"/>
+        </g>
+        <g class="wear-scratch" fill="none" stroke="#D9DEE5" stroke-opacity="0.13" stroke-width="0.45" stroke-linecap="round">
+          <path d="M18 11l34-1 M63 7l13-.4 M146 5l21-.5"/>
+          <path d="M812 151l37 1 M862 146l18 .4 M735 153l26-.6"/>
+          <path d="M7 58l1 22 M10 99l.6 13 M921 42l-.7 19 M918 104l-.5 24"/>
+        </g>
+        <g fill="#0A0C10" fill-opacity="0.24">
+          <path d="M4 28l2.5-.6.7 1.8-2.2.7z M916 128l2.4-.8 1 1.5-2.5 1.1z"/>
+          <path d="M111 151l1.8-.5.8 1.1-1.9.7z M884 5l2.1-.4.5 1.2-2 .6z"/>
+        </g>
+      </svg>
+      <svg class="corner-screw cs-tl" aria-hidden="true"><use href="#screw12"/></svg>
+      <svg class="corner-screw cs-tr" aria-hidden="true"><use href="#screw12"/></svg>
+      <svg class="corner-screw cs-bl" aria-hidden="true"><use href="#screw12"/></svg>
+      <svg class="corner-screw cs-br" aria-hidden="true"><use href="#screw12"/></svg>
+
+      <header class="fp-header">
+        <h1 class="nameplate"><span class="brand etch">AltaiR EQ</span></h1>
+        <span class="hdr-version etch">v0.2</span>
+      </header>
+
+      <main class="fp-main">
+        <div class="strip">
+          <section class="group group-lf" aria-label="Low-frequency controls">
+            <div class="group-label etch" aria-hidden="true">LF</div>
+            <div class="controls">
+              <div class="control stepped" data-control="lf-freq">
+                <div class="control-label etch" id="lf-freq-label">LF FREQ</div>
+                <div class="knob-block"><div class="knob" id="lf-freq" role="slider" tabindex="0"
+                  aria-labelledby="lf-freq-label" aria-valuemin="1" aria-valuemax="4" aria-valuenow="3" aria-valuetext="60 Hz"
+                  data-knob='{"mode":"sel","n":4,"idx":2,"values":[20,30,60,100],"unit":"Hz","accent":"#E3A857"}'></div></div>
+                <div class="scaleline etch" aria-hidden="true">
+                  <span data-scale-index="0">20</span><span data-scale-index="1">30</span>
+                  <strong class="is-active" data-scale-index="2">60</strong><span data-scale-index="3">100</span><span class="unit">Hz</span>
+                </div>
+                <output class="readout" id="lf-freq-value" for="lf-freq" aria-live="off">60 Hz</output>
+              </div>
+
+              <div class="control continuous" data-control="lf-boost">
+                <div class="control-label boost etch" id="lf-boost-label">LF BOOST</div>
+                <div class="knob-block"><div class="knob" id="lf-boost" role="slider" tabindex="0"
+                  aria-labelledby="lf-boost-label" aria-valuemin="0" aria-valuemax="10" aria-valuenow="6.4" aria-valuetext="6.40"
+                  data-knob='{"mode":"cont","v":6.4,"accent":"#E3A857"}'></div></div>
+                <div class="scaleline centered etch" aria-hidden="true"><span>0</span><span>…</span><span>10</span></div>
+                <output class="readout" id="lf-boost-value" for="lf-boost" aria-live="off">6.40</output>
+              </div>
+
+              <div class="control continuous" data-control="lf-atten">
+                <div class="control-label atten etch" id="lf-atten-label">LF ATTEN</div>
+                <div class="knob-block"><div class="knob" id="lf-atten" role="slider" tabindex="0"
+                  aria-labelledby="lf-atten-label" aria-valuemin="0" aria-valuemax="10" aria-valuenow="4.2" aria-valuetext="4.20"
+                  data-knob='{"mode":"cont","v":4.2,"accent":"#6FB3D2"}'></div></div>
+                <div class="scaleline centered etch" aria-hidden="true"><span>0</span><span>…</span><span>10</span></div>
+                <output class="readout" id="lf-atten-value" for="lf-atten" aria-live="off">4.20</output>
+              </div>
+            </div>
+          </section>
+
+          <div class="divider" aria-hidden="true"></div>
+
+          <section class="group group-hf" aria-label="High-frequency controls">
+            <div class="group-label etch" aria-hidden="true">HF</div>
+            <div class="controls">
+              <div class="control stepped" data-control="hf-boost-freq">
+                <div class="control-label boost etch" id="hf-boost-freq-label">HF BOOST FREQ</div>
+                <div class="knob-block"><div class="knob" id="hf-boost-freq" role="slider" tabindex="0"
+                  aria-labelledby="hf-boost-freq-label" aria-valuemin="1" aria-valuemax="7" aria-valuenow="4" aria-valuetext="8 kHz"
+                  data-knob='{"mode":"sel","n":7,"idx":3,"values":[3,4,5,8,10,12,16],"unit":"kHz","accent":"#E3A857"}'></div></div>
+                <div class="scaleline etch" aria-hidden="true">
+                  <span data-scale-index="0">3</span><span data-scale-index="1">4</span><span data-scale-index="2">5</span>
+                  <strong class="is-active" data-scale-index="3">8</strong><span data-scale-index="4">10</span>
+                  <span data-scale-index="5">12</span><span data-scale-index="6">16</span><span class="unit">kHz</span>
+                </div>
+                <output class="readout" id="hf-boost-freq-value" for="hf-boost-freq" aria-live="off">8 kHz</output>
+              </div>
+
+              <div class="control continuous" data-control="hf-boost">
+                <div class="control-label boost etch" id="hf-boost-label">HF BOOST</div>
+                <div class="knob-block"><div class="knob" id="hf-boost" role="slider" tabindex="0"
+                  aria-labelledby="hf-boost-label" aria-valuemin="0" aria-valuemax="10" aria-valuenow="7" aria-valuetext="7.00"
+                  data-knob='{"mode":"cont","v":7,"accent":"#E3A857"}'></div></div>
+                <div class="scaleline centered etch" aria-hidden="true"><span>0</span><span>…</span><span>10</span></div>
+                <output class="readout" id="hf-boost-value" for="hf-boost" aria-live="off">7.00</output>
+              </div>
+
+              <div class="control continuous" data-control="hf-bandwidth">
+                <div class="control-label boost etch" id="hf-bandwidth-label">HF BANDWIDTH</div>
+                <div class="knob-block"><div class="knob" id="hf-bandwidth" role="slider" tabindex="0"
+                  aria-labelledby="hf-bandwidth-label" aria-valuemin="0" aria-valuemax="10" aria-valuenow="3" aria-valuetext="3.00"
+                  data-knob='{"mode":"bw","v":3,"accent":"#E3A857"}'></div></div>
+                <div class="scaleline narrow centered etch" aria-hidden="true"><span>SHARP</span><span>…</span><span>BROAD</span></div>
+                <output class="readout" id="hf-bandwidth-value" for="hf-bandwidth" aria-live="off">3.00</output>
+              </div>
+
+              <div class="control stepped" data-control="hf-atten-freq">
+                <div class="control-label atten etch" id="hf-atten-freq-label">HF ATTEN FREQ</div>
+                <div class="knob-block"><div class="knob" id="hf-atten-freq" role="slider" tabindex="0"
+                  aria-labelledby="hf-atten-freq-label" aria-valuemin="1" aria-valuemax="3" aria-valuenow="3" aria-valuetext="20 kHz"
+                  data-knob='{"mode":"sel","n":3,"idx":2,"values":[5,10,20],"unit":"kHz","accent":"#6FB3D2"}'></div></div>
+                <div class="scaleline etch" aria-hidden="true">
+                  <span data-scale-index="0">5</span><span data-scale-index="1">10</span>
+                  <strong class="is-active" data-scale-index="2">20</strong><span class="unit">kHz</span>
+                </div>
+                <output class="readout" id="hf-atten-freq-value" for="hf-atten-freq" aria-live="off">20 kHz</output>
+              </div>
+
+              <div class="control continuous" data-control="hf-atten">
+                <div class="control-label atten etch" id="hf-atten-label">HF ATTEN</div>
+                <div class="knob-block"><div class="knob" id="hf-atten" role="slider" tabindex="0"
+                  aria-labelledby="hf-atten-label" aria-valuemin="0" aria-valuemax="10" aria-valuenow="4" aria-valuetext="4.00"
+                  data-knob='{"mode":"cont","v":4,"accent":"#6FB3D2"}'></div></div>
+                <div class="scaleline centered etch" aria-hidden="true"><span>0</span><span>…</span><span>10</span></div>
+                <output class="readout" id="hf-atten-value" for="hf-atten" aria-live="off">4.00</output>
+              </div>
+            </div>
+          </section>
+
+          <div class="divider" aria-hidden="true"></div>
+
+          <section class="group group-master" aria-label="Global controls">
+            <div class="group-label etch" aria-hidden="true">MASTER</div>
+            <div class="controls">
+              <div class="control trim" data-control="output-trim">
+                <div class="control-label trim etch" id="output-trim-label">OUTPUT TRIM</div>
+                <div class="knob-block"><div class="knob" id="output-trim" role="slider" tabindex="0"
+                  aria-labelledby="output-trim-label" aria-valuemin="-12" aria-valuemax="12" aria-valuenow="0" aria-valuetext="+0.0 dB"
+                  data-knob='{"mode":"trim","v":0,"accent":"#A7AEB8"}'></div></div>
+                <div class="scaleline narrow centered etch" aria-hidden="true"><span>−12</span><span>…</span><span>+12 dB</span></div>
+                <output class="readout trim-readout" id="output-trim-value" for="output-trim" aria-live="off">+0.0 dB</output>
+              </div>
+
+              <div class="control toggle-control" data-control="eq-in">
+                <div class="control-label etch" id="eq-in-label">EQ IN</div>
+                <div class="toggle-block">
+                  <span class="eq-status-light" aria-hidden="true"><span class="eq-status-core"></span></span>
+                  <button class="toggle" id="eq-in" type="button" role="switch"
+                    aria-checked="true" aria-labelledby="eq-in-label" aria-describedby="eq-in-value"
+                    title="EQ IN — section enable for the whole unit; not host bypass">
+                    <svg width="88" height="40" viewBox="0 0 88 40" aria-hidden="true">
+                      <rect x="2" y="12" width="84" height="26" rx="12" fill="url(#bezelRecess)" stroke="#060709" stroke-width="1"/>
+                      <rect x="3.5" y="13.5" width="81" height="23" rx="10.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+                      <rect x="13" y="19" width="62" height="10" rx="5" fill="#08090C" stroke="#050608" stroke-width="1"/>
+                      <circle cx="21" cy="24" r="7.5" fill="#060709"/>
+                      <circle cx="67" cy="24" r="7.5" fill="#060709"/>
+                      <line x1="15" y1="24" x2="73" y2="24" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+                      <g filter="url(#leverShadow)">
+                        <circle cx="44" cy="24" r="10" fill="url(#collarSteel)" stroke="#101318" stroke-width="1"/>
+                      </g>
+                      <path d="M 34.7 21 A 9.3 9.3 0 0 1 53.3 21" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
+                      <circle cx="44" cy="24" r="5.2" fill="#0A0C0F" stroke="#060709" stroke-width="1"/>
+                      <g class="lever-on" filter="url(#leverShadow)">
+                        <rect x="44" y="20.5" width="22" height="7" rx="3.5" fill="url(#leverSteel)"/>
+                        <line x1="47" y1="22" x2="63" y2="22" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.1" stroke-linecap="round"/>
+                        <circle cx="64.5" cy="24" r="5" fill="url(#leverSteel)"/>
+                        <path d="M 61.8 22 A 4.2 4.2 0 0 1 67.2 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.9" stroke-linecap="round"/>
+                      </g>
+                      <g class="lever-off" filter="url(#leverShadow)">
+                        <rect x="22" y="20.5" width="22" height="7" rx="3.5" fill="url(#leverSteel)"/>
+                        <line x1="25" y1="22" x2="41" y2="22" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.1" stroke-linecap="round"/>
+                        <circle cx="23.5" cy="24" r="5" fill="url(#leverSteel)"/>
+                        <path d="M 20.8 22 A 4.2 4.2 0 0 1 26.2 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.9" stroke-linecap="round"/>
+                      </g>
+                    </svg>
+                  </button>
+                </div>
+                <div class="scaleline toggle-scale" aria-hidden="true">
+                  <strong data-switch-state="off">OFF</strong><strong class="is-active" data-switch-state="on">ON</strong>
+                </div>
+                <output class="readout eq-readout" id="eq-in-value" for="eq-in" aria-live="off">ON</output>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <div class="ear ear-r" aria-hidden="true">
+      <svg class="ear-screw" viewBox="0 0 20 20"><use href="#screw12"/></svg>
+      <svg class="ear-screw" viewBox="0 0 20 20"><use href="#screw12"/></svg>
+    </div>
+  </div>
+</div>
+
+<script>
+/* A5.3 geometry family; only S and SVG width W change (68 and 72).
+   SVG angle θ is measured from 12 o'clock, clockwise. Thus θ=-135+27v
+   is the same sweep as screen-polar angle 135°+27°·v. */
+const S=68, W=72, TRACK='#2E333C', TICK='#5A626E', MINOR='#464D58';
+const r2=n=>Math.round(n*100)/100;
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+function pt(cx,cy,t,r){const a=t*Math.PI/180;return [r2(cx+r*Math.sin(a)), r2(cy-r*Math.cos(a))];}
+function arcPath(cx,cy,r,t0,t1){
+  const [x0,y0]=pt(cx,cy,t0,r), [x1,y1]=pt(cx,cy,t1,r);
+  return `M ${x0} ${y0} A ${r2(r)} ${r2(r)} 0 ${Math.abs(t1-t0)>180?1:0} 1 ${x1} ${y1}`;
+}
+function knobRimFlutes(seed){
+  const cx=W/2,cy=S/2+2,phase=(seed*31)%360;
+  let lines='';
+  for(let i=0;i<40;i++){
+    const t=phase+i*(360/40)+Math.sin(i*1.91+seed)*0.38;
+    const r0=17.45+Math.sin(i*2.17+seed)*0.12, r1=18.92+Math.cos(i*1.33+seed)*0.1;
+    const [x1,y1]=pt(cx,cy,t,r0), [x2,y2]=pt(cx,cy,t,r1);
+    const [lx1,ly1]=pt(cx,cy,t+0.55,r0), [lx2,ly2]=pt(cx,cy,t+0.55,r1);
+    const facing=Math.max(0,Math.cos((t+45)*Math.PI/180));
+    const dark=0.12+0.07*facing, light=0.025+0.035*Math.max(0,Math.sin((t-20)*Math.PI/180));
+    lines+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#05070A" stroke-opacity="${dark.toFixed(3)}" stroke-width="${(0.26+0.04*facing).toFixed(2)}"/>`;
+    lines+=`<line x1="${lx1}" y1="${ly1}" x2="${lx2}" y2="${ly2}" stroke="#D8DEE7" stroke-opacity="${light.toFixed(3)}" stroke-width="0.2"/>`;
+  }
+  return `<g class="knob-rim-flutes" stroke-linecap="round">${lines}</g>`;
+}
+function knobRimWear(seed){
+  const cx=W/2,cy=S/2+2,phase=(seed*47)%360;
+  const spans=[2.8,4.6,1.9,6.2,3.4,2.2,5.1,3.8,2.6,4.4];
+  return `<g class="knob-rim-wear" fill="none" stroke="#DCE3EC" stroke-linecap="round">${spans.map((span,i)=>{
+    const t=phase+i*36.1+Math.sin(i*1.73+seed)*2.4, r=18.98+Math.sin(i*2.07+seed)*0.08;
+    return `<path d="${arcPath(cx,cy,r,t,t+span)}" stroke-opacity="${(0.11+(i%4)*0.035).toFixed(3)}" stroke-width="${i%3===0?0.5:0.38}"/>`;
+  }).join('')}</g>`;
+}
+function knobSVG(o){
+  const cx=W/2, cy=S/2+2, R=0.36*S, rb=0.28*S, seed=o.seed??0;
+  const start=-135, end=135;
+  let cur, ticks='';
+  if(o.mode==='sel'){
+    const step=270/(o.n-1); cur=start+o.idx*step;
+    for(let i=0;i<o.n;i++){
+      const t=start+i*step;
+      const [x1,y1]=pt(cx,cy,t,R-0.008*S), [x2,y2]=pt(cx,cy,t,R+0.05*S);
+      ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${i===o.idx?o.accent:TICK}" stroke-width="${r2(Math.max(1,0.026*S))}" stroke-linecap="round"/>`;
+    }
+  } else if(o.mode==='trim'){
+    cur=o.v*11.25;
+    [-135,-90,-45,0,45,90,135].forEach(t=>{
+      const [x1,y1]=pt(cx,cy,t,R-0.008*S), [x2,y2]=pt(cx,cy,t,R+0.045*S);
+      ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${t===0?'#8A919B':TICK}" stroke-width="1" stroke-linecap="round"/>`;
+    });
+  } else {
+    cur=start+27*o.v;
+    [start,0,end].forEach(t=>{
+      const [x1,y1]=pt(cx,cy,t,R), [x2,y2]=pt(cx,cy,t,R+0.06*S);
+      ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${TICK}" stroke-width="${r2(0.02*S)}" stroke-linecap="round"/>`;
+    });
+    for(let k=1;k<8;k++){
+      const t=start+k*(270/8);
+      const [x1,y1]=pt(cx,cy,t,R-0.012*S), [x2,y2]=pt(cx,cy,t,R+0.045*S);
+      ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${MINOR}" stroke-width="0.9" stroke-linecap="round"/>`;
+    }
+  }
+  const fillEnd=o.mode==='trim'?0:cur;
+  const [px1,py1]=pt(cx,cy,cur,0.55*rb), [px2,py2]=pt(cx,cy,cur,0.94*rb);
+  return `<svg width="${W}" height="${S}" viewBox="0 0 ${W} ${S}" aria-hidden="true">
+    <path d="${arcPath(cx,cy,R,start,end)}" fill="none" stroke="${TRACK}" stroke-width="1.7" stroke-linecap="round"/>
+    ${o.mode==='trim'?`<path d="${arcPath(cx,cy,R,start,0)}" fill="none" stroke="#8A919B" stroke-width="1.7" stroke-linecap="round" stroke-opacity="0.55"/>`
+      :`<path d="${arcPath(cx,cy,R,start,cur)}" fill="none" stroke="${o.accent}" stroke-width="2" stroke-linecap="round"/>`}
+    ${ticks}
+    <circle class="knob-contact-shadow" cx="${cx}" cy="${cy}" r="20.15" fill="none" stroke="#05070A" stroke-opacity="0.46" stroke-width="1.4" filter="url(#knobContactRough)"/>
+    <circle cx="${cx}" cy="${cy}" r="${r2(rb)}" fill="url(#gradKnob)" stroke="#3A404A" stroke-width="0.8" filter="url(#knobShadowSm)"/>
+    <path d="${arcPath(cx,cy,0.93*rb,45,135)}" fill="none" stroke="#000" stroke-opacity="0.3" stroke-width="2.6" stroke-linecap="round"/>
+    <g class="knob-rim-grain" mask="url(#knobRimMask)" opacity="0.32"><rect x="0" y="0" width="${W}" height="${S}" filter="url(#knobRimNoise${seed})"/></g>
+    ${knobRimFlutes(seed)}
+    ${knobRimWear(seed)}
+    <circle cx="${cx}" cy="${cy}" r="${r2(0.8*rb)}" fill="url(#capKnob)" stroke="#14171C" stroke-width="0.7"/>
+    <circle cx="${cx}" cy="${cy}" r="${r2(0.99*rb)}" fill="none" stroke="url(#bevKnob)" stroke-width="1.1"/>
+    <path d="${arcPath(cx,cy,0.9*rb,-125,125)}" fill="none" stroke="#FFF" stroke-opacity="0.16" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="${px1}" y1="${py1}" x2="${px2}" y2="${py2}" stroke="#0A0C0F" stroke-opacity="0.6" stroke-width="3.4" stroke-linecap="round"/>
+    <line x1="${px1}" y1="${py1}" x2="${px2}" y2="${py2}" stroke="${o.accent}" stroke-width="2.1" stroke-linecap="round"/>
+  </svg>`;
+}
+
+const knobStates=new Map();
+function angleFor(o){
+  if(o.mode==='sel') return -135+o.idx*(270/(o.n-1));
+  if(o.mode==='trim') return o.v*11.25;
+  return -135+27*o.v;
+}
+function normalized(o){return o.mode==='sel'?o.idx/(o.n-1):o.mode==='trim'?(o.v+12)/24:o.v/10;}
+function denormalize(o,n){
+  n=clamp(n,0,1);
+  if(o.mode==='sel') o.idx=Math.round(n*(o.n-1));
+  else if(o.mode==='trim') o.v=Math.round((n*24-12)*10)/10;
+  else o.v=Math.round(n*1000)/100;
+}
+function valueText(o){
+  if(o.mode==='sel') return `${o.values[o.idx]} ${o.unit}`;
+  if(o.mode==='trim') return `${o.v>=0?'+':''}${o.v.toFixed(1)} dB`;
+  return o.v.toFixed(2);
+}
+function renderKnob(el){
+  const o=knobStates.get(el);
+  const text=valueText(o), angle=angleFor(o);
+  el.innerHTML=knobSVG(o);
+  el.dataset.angle=angle.toFixed(2);
+  el.dataset.bodyDiameter=(0.56*S).toFixed(2);
+  if(o.mode==='sel'){
+    el.setAttribute('aria-valuenow',String(o.idx+1));
+    el.closest('.control').querySelectorAll('[data-scale-index]').forEach(node=>{
+      node.classList.toggle('is-active',Number(node.dataset.scaleIndex)===o.idx);
+    });
+  } else {
+    el.setAttribute('aria-valuenow',String(o.v));
+  }
+  el.setAttribute('aria-valuetext',text);
+  document.getElementById(`${el.id}-value`).textContent=text;
+}
+function setNormalized(el,n){denormalize(knobStates.get(el),n); renderKnob(el);}
+
+document.querySelectorAll('.knob[role="slider"][data-knob]').forEach((el,index)=>{
+  const o=JSON.parse(el.dataset.knob);
+  o.seed=index;
+  knobStates.set(el,o);
+  renderKnob(el);
+  let drag=null;
+  el.addEventListener('pointerdown',event=>{
+    if(event.button!==0) return;
+    event.preventDefault();
+    el.focus({preventScroll:true});
+    drag={id:event.pointerId,y:event.clientY,n:normalized(o)};
+    el.setPointerCapture(event.pointerId);
+  });
+  el.addEventListener('pointermove',event=>{
+    if(!drag || event.pointerId!==drag.id) return;
+    setNormalized(el,drag.n+(drag.y-event.clientY)/200);
+  });
+  const endDrag=event=>{
+    if(!drag || event.pointerId!==drag.id) return;
+    if(el.hasPointerCapture(event.pointerId)) el.releasePointerCapture(event.pointerId);
+    drag=null;
+  };
+  el.addEventListener('pointerup',endDrag);
+  el.addEventListener('pointercancel',endDrag);
+  el.addEventListener('lostpointercapture',()=>{drag=null;});
+  el.addEventListener('keydown',event=>{
+    const o=knobStates.get(el);
+    let handled=true;
+    if(event.key==='ArrowUp' || event.key==='ArrowRight'){
+      if(o.mode==='sel') o.idx=clamp(o.idx+1,0,o.n-1);
+      else o.v=clamp(o.v+(event.shiftKey?(o.mode==='trim'?0.1:0.01):0.1),o.mode==='trim'?-12:0,o.mode==='trim'?12:10);
+    } else if(event.key==='ArrowDown' || event.key==='ArrowLeft'){
+      if(o.mode==='sel') o.idx=clamp(o.idx-1,0,o.n-1);
+      else o.v=clamp(o.v-(event.shiftKey?(o.mode==='trim'?0.1:0.01):0.1),o.mode==='trim'?-12:0,o.mode==='trim'?12:10);
+    } else if(event.key==='PageUp'){
+      if(o.mode==='sel') o.idx=clamp(o.idx+1,0,o.n-1); else o.v=clamp(o.v+1,o.mode==='trim'?-12:0,o.mode==='trim'?12:10);
+    } else if(event.key==='PageDown'){
+      if(o.mode==='sel') o.idx=clamp(o.idx-1,0,o.n-1); else o.v=clamp(o.v-1,o.mode==='trim'?-12:0,o.mode==='trim'?12:10);
+    } else if(event.key==='Home'){
+      if(o.mode==='sel') o.idx=0; else o.v=o.mode==='trim'?-12:0;
+    } else if(event.key==='End'){
+      if(o.mode==='sel') o.idx=o.n-1; else o.v=o.mode==='trim'?12:10;
+    } else handled=false;
+    if(handled){event.preventDefault(); renderKnob(el);}
+  });
+});
+
+const toggle=document.getElementById('eq-in');
+const toggleBlock=toggle.closest('.toggle-block');
+const toggleValue=document.getElementById('eq-in-value');
+function setSwitch(on){
+  toggle.setAttribute('aria-checked',String(on));
+  toggle.classList.toggle('is-off',!on);
+  toggleBlock.classList.toggle('is-off',!on);
+  toggleValue.textContent=on?'ON':'OFF';
+  toggle.closest('.control').querySelectorAll('[data-switch-state]').forEach(node=>{
+    const active=(node.dataset.switchState==='on')===on;
+    node.classList.toggle('is-active',active);
+  });
+}
+toggle.addEventListener('click',()=>setSwitch(toggle.getAttribute('aria-checked')!=='true'));
+function syncHash(){
+  if(location.hash==='#off') setSwitch(false);
+  else if(location.hash==='#on') setSwitch(true);
+}
+window.addEventListener('hashchange',syncHash);
+syncHash();
+document.documentElement.dataset.ready='true';
+</script>
+</body>
+</html>

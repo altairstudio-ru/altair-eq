@@ -1,0 +1,2042 @@
+[
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.764415046836323e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.764415046836323e-15
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.764415046836323e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 5.964374012592969e-15
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      3,
+      3,
+      7,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.017441504732896115,
+      "deg": 0.11786089276460891
+    },
+    "peak": 1.2007580789063532,
+    "db": 0.0345526206808629,
+    "deg": 0.270655363732343
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      3,
+      3,
+      7,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.017441504732896115,
+      "deg": 0.11786089276460891
+    },
+    "peak": 1.1995437581996442,
+    "db": 0.020735004250686875,
+    "deg": 0.14808356404125422
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      20,
+      3
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213148e-15,
+      "deg": 1.704838114671912e-15
+    },
+    "peak": 1.000258439057038,
+    "db": 0.041570603424650875,
+    "deg": 0.27307337025883066
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      20,
+      3
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213148e-15,
+      "deg": 1.704838114671912e-15
+    },
+    "peak": 0.9999311901913602,
+    "db": 0.012357020970185852,
+    "deg": 0.09543021754978971
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      3,
+      3,
+      7,
+      20,
+      3
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.01618611608158037,
+      "deg": 0.12923285464175077
+    },
+    "peak": 1.1326011890424643,
+    "db": 0.06825764491391415,
+    "deg": 0.48981656621570197
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      3,
+      3,
+      7,
+      20,
+      3
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.01618611608158037,
+      "deg": 0.12923285464175077
+    },
+    "peak": 1.1307361060209689,
+    "db": 0.021761630469251413,
+    "deg": 0.18097773266983883
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      6,
+      6,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.04668757149210983,
+      "deg": 0.1422669077780641
+    },
+    "peak": 2.1459770863649936,
+    "db": 0.14174904926241538,
+    "deg": 1.0541257836063085
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      6,
+      6,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.04668757149210983,
+      "deg": 0.1422669077780641
+    },
+    "peak": 1.7394635813565882,
+    "db": 0.08456494150616307,
+    "deg": 0.19344028171778396
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      7
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 5.890945514306004e-15
+    },
+    "peak": 1.0003306154410017,
+    "db": 0.09052623038786235,
+    "deg": 0.6884433082211774
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      7
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 5.890945514306004e-15
+    },
+    "peak": 0.9999265353355451,
+    "db": 0.02426161501962516,
+    "deg": 0.15350367385892325
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      6,
+      6,
+      10,
+      7
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.06972665576139206,
+      "deg": 0.28340790749430345
+    },
+    "peak": 1.1003579217608879,
+    "db": 0.20880853810550332,
+    "deg": 1.587385508412756
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      6,
+      6,
+      10,
+      7
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.06972665576139206,
+      "deg": 0.28340790749430345
+    },
+    "peak": 0.9999398010375611,
+    "db": 0.09786492487101361,
+    "deg": 0.2827397927098089
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      16,
+      9,
+      2,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.17515525135243376,
+      "deg": 0.6262744985196755
+    },
+    "peak": 5.21028818241837,
+    "db": 0.40640082396121213,
+    "deg": 1.7633883104865278
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      16,
+      9,
+      2,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.17515525135243376,
+      "deg": 0.6262744985196755
+    },
+    "peak": 4.195289456435821,
+    "db": 0.19928396057231657,
+    "deg": 0.8527013491922876
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      5,
+      9
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 1.2672851843372411e-14
+    },
+    "peak": 1.0002798979122,
+    "db": 0.1646029004778497,
+    "deg": 1.0791757259095842
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      5,
+      9
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 1.2672851843372411e-14
+    },
+    "peak": 0.999870843288191,
+    "db": 0.04096499337763724,
+    "deg": 0.30719254144381364
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      44100,
+      16,
+      9,
+      2,
+      5,
+      9
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.3746291904835093,
+      "deg": 1.6826209151347509
+    },
+    "peak": 1.4801950425175725,
+    "db": 0.6374541985823573,
+    "deg": 3.153032973483776
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      44100,
+      16,
+      9,
+      2,
+      5,
+      9
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.3746291904835093,
+      "deg": 1.6826209151347509
+    },
+    "peak": 1.2525156633382901,
+    "db": 0.27425680394190105,
+    "deg": 1.5264504314242928
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.3719779102738405e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.3719779102738405e-15
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.3719779102738405e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 5.587655138551825e-15
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      3,
+      3,
+      7,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.015011351246241702,
+      "deg": 0.10368401925716915
+    },
+    "peak": 1.2007471464711963,
+    "db": 0.03310795146257136,
+    "deg": 0.24528551615898975
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      3,
+      3,
+      7,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.015011351246241702,
+      "deg": 0.10368401925716915
+    },
+    "peak": 1.1995578909241114,
+    "db": 0.013514206128872792,
+    "deg": 0.10914850080391406
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      20,
+      3
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213148e-15,
+      "deg": 1.6287573546029777e-15
+    },
+    "peak": 1.000242862293243,
+    "db": 0.03691142709810147,
+    "deg": 0.24742828661403077
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      20,
+      3
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213148e-15,
+      "deg": 1.6287573546029777e-15
+    },
+    "peak": 0.9999252075091095,
+    "db": 0.01263331127189792,
+    "deg": 0.08149240887297998
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      3,
+      3,
+      7,
+      20,
+      3
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.01859536823065829,
+      "deg": 0.13734634287725317
+    },
+    "peak": 1.1325266717992208,
+    "db": 0.06271732911739607,
+    "deg": 0.4171743161417387
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      3,
+      3,
+      7,
+      20,
+      3
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.01859536823065829,
+      "deg": 0.13734634287725317
+    },
+    "peak": 1.130704413176513,
+    "db": 0.013556264605664,
+    "deg": 0.12269136292102238
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      6,
+      6,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.037519973457471496,
+      "deg": 0.13323499021381044
+    },
+    "peak": 2.1193541296475,
+    "db": 0.13419220862146528,
+    "deg": 0.8693503910508947
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      6,
+      6,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.037519973457471496,
+      "deg": 0.13323499021381044
+    },
+    "peak": 1.739231143500581,
+    "db": 0.023823617622362268,
+    "deg": 0.1858504999934608
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      7
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 6.055436074409368e-15
+    },
+    "peak": 1.0003079378041497,
+    "db": 0.08849734726315553,
+    "deg": 0.5830445422687139
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      7
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 6.055436074409368e-15
+    },
+    "peak": 0.9999359932826908,
+    "db": 0.025693752657210897,
+    "deg": 0.137776718799137
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      6,
+      6,
+      10,
+      7
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.06573618080524474,
+      "deg": 0.3075322274155067
+    },
+    "peak": 1.0786692861366776,
+    "db": 0.1914812964932976,
+    "deg": 1.3403862536404223
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      6,
+      6,
+      10,
+      7
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.06573618080524474,
+      "deg": 0.3075322274155067
+    },
+    "peak": 0.9999370516759023,
+    "db": 0.042574190023244946,
+    "deg": 0.17165331232434544
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      16,
+      9,
+      2,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.17523420892219477,
+      "deg": 0.6265230283979318
+    },
+    "peak": 4.816720910519314,
+    "db": 0.3976827882518491,
+    "deg": 1.4643459253670152
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      16,
+      9,
+      2,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.17523420892219477,
+      "deg": 0.6265230283979318
+    },
+    "peak": 4.195463120541775,
+    "db": 0.18834205249865923,
+    "deg": 0.7305031429834901
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      5,
+      9
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 1.066445779144604e-14
+    },
+    "peak": 1.0002576690224843,
+    "db": 0.14026073391371602,
+    "deg": 1.0151858241224896
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      5,
+      9
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 1.066445779144604e-14
+    },
+    "peak": 0.9998263819179338,
+    "db": 0.046513265728446676,
+    "deg": 0.28563463058014427
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      48000,
+      16,
+      9,
+      2,
+      5,
+      9
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.33033186046971874,
+      "deg": 1.6361505591960257
+    },
+    "peak": 1.3265082864374718,
+    "db": 0.6061806462153638,
+    "deg": 2.825393652085515
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      48000,
+      16,
+      9,
+      2,
+      5,
+      9
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.33033186046971874,
+      "deg": 1.6361505591960257
+    },
+    "peak": 1.2517769060609958,
+    "db": 0.2616931765563907,
+    "deg": 1.4986975606292683
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.464363093198912e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.464363093198912e-15
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.464363093198912e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 4.7793394477154905e-15
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      3,
+      3,
+      7,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.01318578506268452,
+      "deg": 0.10009617213047614
+    },
+    "peak": 1.1995568564642298,
+    "db": 0.011632256437062012,
+    "deg": 0.10115000898923195
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      3,
+      3,
+      7,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.01318578506268452,
+      "deg": 0.10009617213047614
+    },
+    "peak": 1.1994437611459978,
+    "db": 0.013055315719534773,
+    "deg": 0.09981313160788992
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      20,
+      3
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213148e-15,
+      "deg": 1.897542522620006e-15
+    },
+    "peak": 1.000076097071263,
+    "db": 0.01376121885011211,
+    "deg": 0.09965512007206886
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      20,
+      3
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213148e-15,
+      "deg": 1.897542522620006e-15
+    },
+    "peak": 0.9999978334776434,
+    "db": 0.010575452264885528,
+    "deg": 0.06730894185582065
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      3,
+      3,
+      7,
+      20,
+      3
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.013878411336760998,
+      "deg": 0.12583617513884388
+    },
+    "peak": 1.1309626087087137,
+    "db": 0.016252919881628268,
+    "deg": 0.0915580865986412
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      3,
+      3,
+      7,
+      20,
+      3
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.013878411336760998,
+      "deg": 0.12583617513884388
+    },
+    "peak": 1.1305867211733032,
+    "db": 0.013167210861725367,
+    "deg": 0.10612144624711027
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      6,
+      6,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.036291603276642936,
+      "deg": 0.14482824818860598
+    },
+    "peak": 1.7401589377402016,
+    "db": 0.023521032147379925,
+    "deg": 0.15228994794175094
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      6,
+      6,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.036291603276642936,
+      "deg": 0.14482824818860598
+    },
+    "peak": 1.7386116812362484,
+    "db": 0.0257134651429178,
+    "deg": 0.17208069833651546
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      7
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 6.0284261217998926e-15
+    },
+    "peak": 1.0001814630914558,
+    "db": 0.046683818811246315,
+    "deg": 0.3539435168638331
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      7
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 6.0284261217998926e-15
+    },
+    "peak": 0.9999494358561241,
+    "db": 0.023090185815736016,
+    "deg": 0.1357493663217942
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      6,
+      6,
+      10,
+      7
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.06360456843863117,
+      "deg": 0.33348809855208805
+    },
+    "peak": 1.0003106066020553,
+    "db": 0.04179366482576829,
+    "deg": 0.314069648472834
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      6,
+      6,
+      10,
+      7
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.06360456843863117,
+      "deg": 0.33348809855208805
+    },
+    "peak": 1.000345701610339,
+    "db": 0.03798969365085774,
+    "deg": 0.16503259972937576
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      16,
+      9,
+      2,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.17535462797969417,
+      "deg": 0.6390682420908786
+    },
+    "peak": 4.184519059347618,
+    "db": 0.16728445111802104,
+    "deg": 0.7284464034936592
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      16,
+      9,
+      2,
+      10,
+      0
+    ],
+    "group": "boost",
+    "mapping": {
+      "db": 0.17535462797969417,
+      "deg": 0.6390682420908786
+    },
+    "peak": 4.186579774260684,
+    "db": 0.17524707715806012,
+    "deg": 0.58127430302218
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      5,
+      9
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 1.1197794146034958e-14
+    },
+    "peak": 0.9989288589662894,
+    "db": 0.12561892989089188,
+    "deg": 1.0160182407263496
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      5,
+      9
+    ],
+    "group": "cut",
+    "mapping": {
+      "db": 3.857309866213149e-15,
+      "deg": 1.1197794146034958e-14
+    },
+    "peak": 0.9910428215142703,
+    "db": 0.07110029487059519,
+    "deg": 0.48556975671665464
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "direct",
+    "settings": [
+      96000,
+      16,
+      9,
+      2,
+      5,
+      9
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.31926199398042526,
+      "deg": 1.7302988095166658
+    },
+    "peak": 1.2460126275595222,
+    "db": 0.2917833684335977,
+    "deg": 1.2807639702470455
+  },
+  {
+    "dataset": "pultec_hf_validation",
+    "method": "delay8",
+    "settings": [
+      96000,
+      16,
+      9,
+      2,
+      5,
+      9
+    ],
+    "group": "joint_validation",
+    "mapping": {
+      "db": 0.31926199398042526,
+      "deg": 1.7302988095166658
+    },
+    "peak": 1.2482557981084197,
+    "db": 0.2820944259221469,
+    "deg": 1.3113862098036861
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.764415046836323e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.764415046836323e-15
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.764415046836323e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 5.964374012592969e-15
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      44100,
+      5,
+      4.5,
+      6.5,
+      10,
+      3.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.05916370870306179,
+      "deg": 0.25524002823906455
+    },
+    "peak": 1.1375463630603844,
+    "db": 0.1499840580548081,
+    "deg": 0.8272997796185977
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      44100,
+      5,
+      4.5,
+      6.5,
+      10,
+      3.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.05916370870306179,
+      "deg": 0.25524002823906455
+    },
+    "peak": 1.1335245181427276,
+    "db": 0.05747209523599639,
+    "deg": 0.3090869200424382
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      44100,
+      12,
+      8.5,
+      1.5,
+      5,
+      8.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.1398579031774477,
+      "deg": 0.70550681261381
+    },
+    "peak": 1.9215256704936743,
+    "db": 0.34495190219644917,
+    "deg": 2.327665486216031
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      44100,
+      12,
+      8.5,
+      1.5,
+      5,
+      8.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.1398579031774477,
+      "deg": 0.70550681261381
+    },
+    "peak": 1.3100032117711338,
+    "db": 0.14561074185088158,
+    "deg": 0.43537336490360967
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.3719779102738405e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.3719779102738405e-15
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.3719779102738405e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 5.587655138551825e-15
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      48000,
+      5,
+      4.5,
+      6.5,
+      10,
+      3.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.05646894291148386,
+      "deg": 0.22925731826384443
+    },
+    "peak": 1.1375574212202963,
+    "db": 0.13836561001011874,
+    "deg": 0.562059621478681
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      48000,
+      5,
+      4.5,
+      6.5,
+      10,
+      3.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.05646894291148386,
+      "deg": 0.22925731826384443
+    },
+    "peak": 1.1336238715334175,
+    "db": 0.05621763269086679,
+    "deg": 0.24600093749165614
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      48000,
+      12,
+      8.5,
+      1.5,
+      5,
+      8.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.11380643926871875,
+      "deg": 0.6532506737442364
+    },
+    "peak": 1.8290108998959669,
+    "db": 0.3315339893155139,
+    "deg": 1.8117412206128998
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      48000,
+      12,
+      8.5,
+      1.5,
+      5,
+      8.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.11380643926871875,
+      "deg": 0.6532506737442364
+    },
+    "peak": 1.3114982177321912,
+    "db": 0.058431752729414595,
+    "deg": 0.3448780637493716
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.464363093198912e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.464363093198912e-15
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.464363093198912e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 4.7793394477154905e-15
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      96000,
+      5,
+      4.5,
+      6.5,
+      10,
+      3.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.05779462025297388,
+      "deg": 0.22639480283079336
+    },
+    "peak": 1.1342987137030887,
+    "db": 0.05434547554138771,
+    "deg": 0.18150717165711386
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      96000,
+      5,
+      4.5,
+      6.5,
+      10,
+      3.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.05779462025297388,
+      "deg": 0.22639480283079336
+    },
+    "peak": 1.1335333813185602,
+    "db": 0.05146215376762035,
+    "deg": 0.2185555767228515
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "direct",
+    "settings": [
+      96000,
+      12,
+      8.5,
+      1.5,
+      5,
+      8.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.10150741456796022,
+      "deg": 0.6922173043076189
+    },
+    "peak": 1.3110773983392658,
+    "db": 0.07897381741322977,
+    "deg": 0.515858543799346
+  },
+  {
+    "dataset": "pultec_hf_fractional",
+    "method": "delay8",
+    "settings": [
+      96000,
+      12,
+      8.5,
+      1.5,
+      5,
+      8.5
+    ],
+    "group": "joint_fractional",
+    "mapping": {
+      "db": 0.10150741456796022,
+      "deg": 0.6922173043076189
+    },
+    "peak": 1.3133450703208083,
+    "db": 0.0535769497795413,
+    "deg": 0.40357642396164645
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.764415046836323e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.764415046836323e-15
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      44100,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.764415046836323e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 5.964374012592969e-15
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      44100,
+      4,
+      2.5,
+      8,
+      5,
+      6
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.048338110779521,
+      "deg": 0.26583687074066303
+    },
+    "peak": 1.0003430776512765,
+    "db": 0.07536524651113093,
+    "deg": 0.46412668753748315
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      44100,
+      4,
+      2.5,
+      8,
+      5,
+      6
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.048338110779521,
+      "deg": 0.26583687074066303
+    },
+    "peak": 0.9999085119109832,
+    "db": 0.053169198238971614,
+    "deg": 0.2889563519643945
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      44100,
+      10,
+      7.5,
+      4,
+      20,
+      5.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.06623011669131143,
+      "deg": 0.3921444728834079
+    },
+    "peak": 2.4849435894505763,
+    "db": 0.29069733163187844,
+    "deg": 1.8120488101127366
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      44100,
+      10,
+      7.5,
+      4,
+      20,
+      5.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.06623011669131143,
+      "deg": 0.3921444728834079
+    },
+    "peak": 1.5829200334861822,
+    "db": 0.07154113330219178,
+    "deg": 0.371362175814038
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      44100,
+      16,
+      9.5,
+      1,
+      10,
+      9.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.5362579934475209,
+      "deg": 2.743220737972275
+    },
+    "peak": 1.6552870637802284,
+    "db": 0.8100657005934544,
+    "deg": 4.406332841678702
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      44100,
+      16,
+      9.5,
+      1,
+      10,
+      9.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.5362579934475209,
+      "deg": 2.743220737972275
+    },
+    "peak": 1.686853591024425,
+    "db": 0.4300163600835364,
+    "deg": 2.5817300231965867
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.3719779102738405e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.3719779102738405e-15
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      48000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.3719779102738405e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 5.587655138551825e-15
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      48000,
+      4,
+      2.5,
+      8,
+      5,
+      6
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.04903137919291878,
+      "deg": 0.2583517096597728
+    },
+    "peak": 1.0003185780389843,
+    "db": 0.07765523215597668,
+    "deg": 0.4543210063338909
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      48000,
+      4,
+      2.5,
+      8,
+      5,
+      6
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.04903137919291878,
+      "deg": 0.2583517096597728
+    },
+    "peak": 0.9999060661770396,
+    "db": 0.058710845162871304,
+    "deg": 0.2807600248717535
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      48000,
+      10,
+      7.5,
+      4,
+      20,
+      5.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.06209017468400451,
+      "deg": 0.3711595704740488
+    },
+    "peak": 2.4506741903410934,
+    "db": 0.27684647834893494,
+    "deg": 1.3589222692050684
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      48000,
+      10,
+      7.5,
+      4,
+      20,
+      5.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.06209017468400451,
+      "deg": 0.3711595704740488
+    },
+    "peak": 1.5827813984735064,
+    "db": 0.06459197159481739,
+    "deg": 0.3567212787389216
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      48000,
+      16,
+      9.5,
+      1,
+      10,
+      9.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.5625872158022659,
+      "deg": 2.6558705902414936
+    },
+    "peak": 1.6625726346673186,
+    "db": 0.7528297741882762,
+    "deg": 3.8590632830129876
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      48000,
+      16,
+      9.5,
+      1,
+      10,
+      9.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.5625872158022659,
+      "deg": 2.6558705902414936
+    },
+    "peak": 1.6830220289990296,
+    "db": 0.42129099332417735,
+    "deg": 2.3543624919886774
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.464363093198912e-15
+    },
+    "peak": 1.0,
+    "db": 1.928654933106574e-15,
+    "deg": 4.464363093198912e-15
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      96000,
+      8,
+      0,
+      5,
+      10,
+      0
+    ],
+    "group": "neutral",
+    "mapping": {
+      "db": 1.928654933106574e-15,
+      "deg": 4.464363093198912e-15
+    },
+    "peak": 1.0000000000000002,
+    "db": 3.857309866213148e-15,
+    "deg": 4.7793394477154905e-15
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      96000,
+      4,
+      2.5,
+      8,
+      5,
+      6
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.04750163832956059,
+      "deg": 0.26621752151159206
+    },
+    "peak": 0.9997449746501719,
+    "db": 0.06864741348163902,
+    "deg": 0.4062822796495148
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      96000,
+      4,
+      2.5,
+      8,
+      5,
+      6
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.04750163832956059,
+      "deg": 0.26621752151159206
+    },
+    "peak": 0.9967820341437552,
+    "db": 0.05420260094987205,
+    "deg": 0.32394136712562294
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      96000,
+      10,
+      7.5,
+      4,
+      20,
+      5.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.06601677755124985,
+      "deg": 0.3504361221674966
+    },
+    "peak": 1.5846126493599544,
+    "db": 0.07600284748073036,
+    "deg": 0.24612601798959105
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      96000,
+      10,
+      7.5,
+      4,
+      20,
+      5.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.06601677755124985,
+      "deg": 0.3504361221674966
+    },
+    "peak": 1.582550428800159,
+    "db": 0.060354778909799525,
+    "deg": 0.40758696870308336
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "direct",
+    "settings": [
+      96000,
+      16,
+      9.5,
+      1,
+      10,
+      9.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.5534142191246187,
+      "deg": 2.671588089368344
+    },
+    "peak": 1.6751995249166771,
+    "db": 0.4739610362032163,
+    "deg": 2.0917018345183034
+  },
+  {
+    "dataset": "pultec_hf_loaded_holdout",
+    "method": "delay8",
+    "settings": [
+      96000,
+      16,
+      9.5,
+      1,
+      10,
+      9.5
+    ],
+    "group": "joint_loaded_holdout",
+    "mapping": {
+      "db": 0.5534142191246187,
+      "deg": 2.671588089368344
+    },
+    "peak": 1.6783500473177164,
+    "db": 0.457141839885937,
+    "deg": 2.1904341459097996
+  }
+]

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+  AltaiR EQ — A5.3 vs A6 Rack Strip, true 1:1 comparison.
+  Both source panels are embedded at intrinsic 960 px width; no CSS transform,
+  zoom, or width override is applied to either panel.
+  Reference line: the owner's UAD Pultec screenshot and built v0.1.4 are about
+  960×300. This is an orientation reference, not a copying target.
+-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=2040, initial-scale=1">
+<title>AltaiR EQ — A5.3 и A6 Rack Strip, масштаб 1:1</title>
+<style>
+  :root{color-scheme:dark;
+    --font-ui:Bahnschrift,"Segoe UI",sans-serif;
+    --font-mono:"Cascadia Mono",Consolas,monospace;
+    --text-hi:#ECEEF1; --text-mid:#A7AEB8; --line:#5A626E;
+    --boost:#E3A857; --atten:#6FB3D2; --ok:#79C267;}
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:2040px; height:500px;}
+  body{font-family:var(--font-ui); color:var(--text-hi);
+    background:radial-gradient(120% 100% at 50% 0%, #171A20 0%, #0E1013 58%, #090B0E 100%);}
+  .head{position:absolute; left:24px; top:16px; display:flex; align-items:baseline; gap:14px;
+    font-size:15px; line-height:20px; font-weight:700; letter-spacing:0.3px;}
+  .head span{font-size:11.5px; font-weight:400; color:var(--text-mid); letter-spacing:0.1px;}
+  .stage{position:absolute; left:24px; top:48px; width:1992px; height:436px;}
+  .panel{position:absolute; top:30px; display:block; outline:1px solid #454C58; outline-offset:0;}
+  .p53{left:0; width:960px; height:320px;}
+  .p6{left:1032px; width:960px; height:168px;}
+  .cap{position:absolute; top:0; font-size:12px; line-height:15px; font-weight:700; letter-spacing:0.6px;}
+  .cap small{display:block; margin-top:2px; font-size:10px; line-height:12px; font-weight:400; color:var(--text-mid); letter-spacing:0.2px;}
+  .c53{left:0; color:var(--ok);}
+  .c6{left:1032px; color:var(--boost);}
+  .dim{position:absolute; width:1px; background:var(--line);}
+  .dim::before,.dim::after{content:""; position:absolute; left:-3px; width:7px; height:1px; background:var(--line);}
+  .dim::before{top:0;} .dim::after{bottom:0;}
+  .dim.a6{background:var(--boost);}
+  .dim.a6::before,.dim.a6::after{background:var(--boost);}
+  .dim-label{position:absolute; font-family:var(--font-mono); font-size:11px; line-height:14px;
+    color:var(--text-hi); writing-mode:vertical-rl; transform:rotate(180deg); letter-spacing:1px; white-space:nowrap;}
+  .dim-label.a6{color:var(--boost);}
+  .width-line{position:absolute; height:1px; background:var(--line);}
+  .width-line::before,.width-line::after{content:""; position:absolute; top:-3px; width:1px; height:7px; background:var(--line);}
+  .width-line::before{left:0;} .width-line::after{right:0;}
+  .width-label{position:absolute; font-family:var(--font-mono); font-size:10px; line-height:12px; color:var(--text-mid); white-space:nowrap;}
+  .ref{position:absolute; left:0; right:0; top:330px; height:0; border-top:1.5px dashed var(--atten); opacity:0.9;}
+  .ref-label{position:absolute; right:0; top:314px; padding:2px 7px; font-family:var(--font-mono);
+    font-size:10.5px; line-height:14px; color:var(--atten); background:#101318; border:1px solid #2E333C; border-radius:3px; white-space:nowrap;}
+  .delta{position:absolute; left:1032px; top:224px; display:flex; align-items:baseline; gap:12px;}
+  .delta strong{font-family:var(--font-mono); font-size:18px; line-height:22px; color:var(--boost); font-weight:700;}
+  .delta span{font-size:11px; line-height:14px; color:var(--text-mid);}
+  .legend{position:absolute; left:0; right:0; top:394px; display:flex; align-items:center; gap:22px;
+    font-size:10.5px; line-height:15px; color:var(--text-mid);}
+  .legend-item{display:flex; align-items:center; gap:8px; white-space:nowrap;}
+  .swatch{display:inline-block; width:30px; height:0; border-top:1.5px dashed var(--atten);}
+  .swatch.solid{height:1px; border-top:1px solid var(--boost);}
+  .note{margin-left:auto; text-align:right; color:var(--text-mid);}
+</style>
+</head>
+<body>
+<div class="head">A5.3 «Reference Density» против A6 «Rack Strip» — один масштаб 1:1
+  <span>реальные PNG 960×320 и 960×168 · блок ручки 72 → 68 px · без CSS-уменьшения панелей</span>
+</div>
+<div class="stage">
+  <div class="cap c53">A5.3 · 960×320<small>две полосы; значение плавных ручек — чипом</small></div>
+  <div class="cap c6">A6 · 960×168<small>один ряд; постоянное поле под каждой ручкой</small></div>
+
+  <img class="panel p53" src="mockup-a5-3-refsize.png" width="960" height="320" alt="A5.3 Reference Density, панель 960 на 320 пикселей">
+  <img class="panel p6" src="mockup-a6-strip.png" width="960" height="168" alt="A6 Rack Strip, панель 960 на 168 пикселей">
+
+  <div class="dim" style="left:992px; top:30px; height:320px;"></div>
+  <div class="dim-label" style="left:1000px; top:176px;">320 px</div>
+  <div class="dim a6" style="left:2000px; top:30px; height:168px;"></div>
+  <div class="dim-label a6" style="left:1984px; top:184px;">168 px</div>
+
+  <div class="width-line" style="left:0; top:368px; width:960px;"></div>
+  <div class="width-label" style="left:432px; top:374px;">960 px</div>
+  <div class="width-line" style="left:1032px; top:216px; width:960px;"></div>
+  <div class="width-label" style="left:1464px; top:222px;">960 px</div>
+
+  <div class="ref" aria-hidden="true"></div>
+  <div class="ref-label">референс ≈ 960×300 · UAD Pultec / собранная v0.1.4</div>
+
+  <div class="delta"><strong>−152 px · −47.5%</strong><span>высота окна A6 против A5.3; ширина сохранена</span></div>
+
+  <div class="legend">
+    <span class="legend-item"><span class="swatch" aria-hidden="true"></span>линия референса ≈300 px — ориентир плотности, не цель копирования</span>
+    <span class="legend-item"><span class="swatch solid" aria-hidden="true"></span>размерная линия A6</span>
+    <span class="note">Обе панели встроены с intrinsic width=960 px и height=320/168 px; transform/zoom не применяются.</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,5214 @@
+{
+  "taps": 128,
+  "ridge": 0.3,
+  "edge_weight": 0.05,
+  "band_hz": [
+    1000,
+    18000
+  ],
+  "validation": [
+    {
+      "rate": 44100,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 0,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 1.928654933106574e-15,
+      "sha256": "b84778ee2f86439801899e647803d0d677c1207860019406f2b69cc9bd4c8e01",
+      "max_deg": 4.764415046836323e-15,
+      "mapping_max_db": 1.928654933106574e-15,
+      "projection_max_db": 0.0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "group": "boost",
+      "boost_khz": 3,
+      "boost": 3,
+      "bandwidth": 7,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 1,
+      "min_db": 6.645787336657762e-05,
+      "max_db": 0.07907817163689836,
+      "sha256": "857acb8d7d664c5ae4f7441795569fdd03e8f19d1ac39598e11c6edf9b504de3",
+      "max_deg": 0.491765977588814,
+      "mapping_max_db": 0.08673214838677833,
+      "projection_max_db": 0.03699262407927127,
+      "fullband_peak": 1.1895880977208233
+    },
+    {
+      "rate": 44100,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 20,
+      "cut": 3,
+      "index": 2,
+      "min_db": -1.7644245973098514,
+      "max_db": 0.052687610182351144,
+      "sha256": "32fba0d95377caa23c4c42b9e0bb3fd9a4ab19306a19bae0ff18e4aa7b375f32",
+      "max_deg": 0.30571544850064414,
+      "mapping_max_db": 0.017695026262259314,
+      "projection_max_db": 0.043188222473297115,
+      "fullband_peak": 1.0002193932928427
+    },
+    {
+      "rate": 44100,
+      "group": "joint_validation",
+      "boost_khz": 3,
+      "boost": 3,
+      "bandwidth": 7,
+      "cut_khz": 20,
+      "cut": 3,
+      "index": 3,
+      "min_db": -1.6606189197921115,
+      "max_db": 0.0819107093511117,
+      "sha256": "3e6ad690eb914e8d27d6856476d6c6dbfc1497427762a4752c0c39257bacc7bf",
+      "max_deg": 0.6233713022229512,
+      "mapping_max_db": 0.07087656187151074,
+      "projection_max_db": 0.07509682642631328,
+      "fullband_peak": 1.1238380039538027
+    },
+    {
+      "rate": 44100,
+      "group": "boost",
+      "boost_khz": 8,
+      "boost": 6,
+      "bandwidth": 6,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 4,
+      "min_db": -1.460043780237442e-05,
+      "max_db": 0.21917161521794204,
+      "sha256": "c71f5456d8bb7140c6a42a315a94652896f0020344f87aa57b9addf24b12a6a7",
+      "max_deg": 1.5355116927904588,
+      "mapping_max_db": 0.11332306093134807,
+      "projection_max_db": 0.16274314456062616,
+      "fullband_peak": 2.1108339386107344
+    },
+    {
+      "rate": 44100,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 7,
+      "index": 5,
+      "min_db": -7.037792953051091,
+      "max_db": 1.5964598701548538,
+      "sha256": "eb9e1428425c8b55ff3efd726691a1db11e09bb89b217fd7d993aef84c380648",
+      "max_deg": 5.488384013738923,
+      "mapping_max_db": 1.4876786154450918,
+      "projection_max_db": 0.1340236148215671,
+      "fullband_peak": 1.0006702340124103
+    },
+    {
+      "rate": 44100,
+      "group": "joint_validation",
+      "boost_khz": 8,
+      "boost": 6,
+      "bandwidth": 6,
+      "cut_khz": 10,
+      "cut": 7,
+      "index": 6,
+      "min_db": -4.167680234099482,
+      "max_db": 1.6794462928221425,
+      "sha256": "665776e4d6d33ccabeedab0712f4258fbb7b8c08e38c2479ed57c39231ac576b",
+      "max_deg": 7.230067285965086,
+      "mapping_max_db": 1.4815371782777982,
+      "projection_max_db": 0.26579633634860955,
+      "fullband_peak": 1.0016244133135777
+    },
+    {
+      "rate": 44100,
+      "group": "boost",
+      "boost_khz": 16,
+      "boost": 9,
+      "bandwidth": 2,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 7,
+      "min_db": -0.00027682721154580463,
+      "max_db": 1.3148934605636984,
+      "sha256": "b7b2cb2b816cff267c3ac514402777650acb4637239d8083ed264ca75d8115d9",
+      "max_deg": 6.5073255739671625,
+      "mapping_max_db": 1.4086533811531647,
+      "projection_max_db": 0.42806824243422553,
+      "fullband_peak": 5.158530668860769
+    },
+    {
+      "rate": 44100,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 5,
+      "cut": 9,
+      "index": 8,
+      "min_db": -12.90133594303059,
+      "max_db": 3.1854681101776117,
+      "sha256": "f8d38b79ebcc23c181409f44a4e4e50424dc78473b54496e27092542a9c78f49",
+      "max_deg": 11.114984544528012,
+      "mapping_max_db": 2.976084045623928,
+      "projection_max_db": 0.2909425172561088,
+      "fullband_peak": 1.000417763409759
+    },
+    {
+      "rate": 44100,
+      "group": "joint_validation",
+      "boost_khz": 16,
+      "boost": 9,
+      "bandwidth": 2,
+      "cut_khz": 5,
+      "cut": 9,
+      "index": 9,
+      "min_db": -10.606756450820134,
+      "max_db": 3.4001502247304933,
+      "sha256": "42dde47aeec8005bd317ec2ca1e53e6fd08dfeb15223563d5f137ec6c48f8174",
+      "max_deg": 10.661359251016705,
+      "mapping_max_db": 3.2852455138248655,
+      "projection_max_db": 0.6334477991558561,
+      "fullband_peak": 1.0709361588731283
+    },
+    {
+      "rate": 48000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 10,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 1.928654933106574e-15,
+      "sha256": "29443016f5870d7d91c8439612f4350bdb9e32648be9cfe6482428c3331559c0",
+      "max_deg": 4.3719779102738405e-15,
+      "mapping_max_db": 1.928654933106574e-15,
+      "projection_max_db": 0.0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "group": "boost",
+      "boost_khz": 3,
+      "boost": 3,
+      "bandwidth": 7,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 11,
+      "min_db": 6.819014718711166e-05,
+      "max_db": 0.07964453223569748,
+      "sha256": "714549bdc2b96dd43ca41bc646d01024bfb4969728c27029519d6fcf03624aad",
+      "max_deg": 0.4956008715168487,
+      "mapping_max_db": 0.08626364032250948,
+      "projection_max_db": 0.03359561371215455,
+      "fullband_peak": 1.1895445954372998
+    },
+    {
+      "rate": 48000,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 20,
+      "cut": 3,
+      "index": 12,
+      "min_db": -1.785258671513696,
+      "max_db": 0.05095672463056832,
+      "sha256": "cf848c8379f42626ec492bdde6a36287ad1702930e24be8094b6d4aef6180f67",
+      "max_deg": 0.2363485213220867,
+      "mapping_max_db": 0.01958664295039088,
+      "projection_max_db": 0.04148259114160262,
+      "fullband_peak": 1.000207411971028
+    },
+    {
+      "rate": 48000,
+      "group": "joint_validation",
+      "boost_khz": 3,
+      "boost": 3,
+      "bandwidth": 7,
+      "cut_khz": 20,
+      "cut": 3,
+      "index": 13,
+      "min_db": -1.6917792809750387,
+      "max_db": 0.08468160208879083,
+      "sha256": "063244eeae5de04962db93f460186c51c31f307bc4ec0a7ff00808e542541697",
+      "max_deg": 0.5946068244839272,
+      "mapping_max_db": 0.07044709819024972,
+      "projection_max_db": 0.06832302237216156,
+      "fullband_peak": 1.1238546709385295
+    },
+    {
+      "rate": 48000,
+      "group": "boost",
+      "boost_khz": 8,
+      "boost": 6,
+      "bandwidth": 6,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 14,
+      "min_db": 4.160160133118233e-05,
+      "max_db": 0.2256373180532475,
+      "sha256": "b45578630d64f3c3c9e2b2ea31a00ec79e40a9193e883a86ee91feded4ce253f",
+      "max_deg": 1.1617207092821702,
+      "mapping_max_db": 0.11218858758139161,
+      "projection_max_db": 0.16389055067117628,
+      "fullband_peak": 2.0717434054985624
+    },
+    {
+      "rate": 48000,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 7,
+      "index": 15,
+      "min_db": -7.058701031525173,
+      "max_db": 1.5732145697431907,
+      "sha256": "31d07b41370573e98809f49b42b0a2ea3c514869ac8f48aa0c000224e27b1ffd",
+      "max_deg": 5.55394994054374,
+      "mapping_max_db": 1.4816877739471233,
+      "projection_max_db": 0.11528229638187261,
+      "fullband_peak": 1.0006243928821315
+    },
+    {
+      "rate": 48000,
+      "group": "joint_validation",
+      "boost_khz": 8,
+      "boost": 6,
+      "bandwidth": 6,
+      "cut_khz": 10,
+      "cut": 7,
+      "index": 16,
+      "min_db": -4.4837506268469145,
+      "max_db": 1.722098183583543,
+      "sha256": "0738504de14d1c1e3dfbc9c0ec8aad8265b1f00b8437db84b2d403faa3534f9d",
+      "max_deg": 6.051002275611575,
+      "mapping_max_db": 1.4830019046658085,
+      "projection_max_db": 0.25650037555356375,
+      "fullband_peak": 1.001530989784446
+    },
+    {
+      "rate": 48000,
+      "group": "boost",
+      "boost_khz": 16,
+      "boost": 9,
+      "bandwidth": 2,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 17,
+      "min_db": -0.0001629429281453463,
+      "max_db": 1.3502187324987278,
+      "sha256": "1fb2dbee4a7264c4b1e569bc4b1dda914a0c8762153bab737c232c4a2f0af034",
+      "max_deg": 6.218501858212986,
+      "mapping_max_db": 1.4086506697047696,
+      "projection_max_db": 0.4114097819814123,
+      "fullband_peak": 4.796864934134891
+    },
+    {
+      "rate": 48000,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 5,
+      "cut": 9,
+      "index": 18,
+      "min_db": -12.91243608949203,
+      "max_db": 3.132427232238188,
+      "sha256": "6513f931f724f2f4a8f6643117dc15f9d2471832b2b25e764c6fd8203ac549b7",
+      "max_deg": 11.219236237358341,
+      "mapping_max_db": 2.990486152876828,
+      "projection_max_db": 0.22552302959685583,
+      "fullband_peak": 1.0003874000694826
+    },
+    {
+      "rate": 48000,
+      "group": "joint_validation",
+      "boost_khz": 16,
+      "boost": 9,
+      "bandwidth": 2,
+      "cut_khz": 5,
+      "cut": 9,
+      "index": 19,
+      "min_db": -10.614390016967896,
+      "max_db": 3.4369475247965187,
+      "sha256": "46a0274a0adc1058b0f08343a55322a6f51fc4c6e63065c342d8dd22c51a1ce2",
+      "max_deg": 10.915022460156871,
+      "mapping_max_db": 3.288240244324889,
+      "projection_max_db": 0.601737455702196,
+      "fullband_peak": 1.0015122854751857
+    },
+    {
+      "rate": 96000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 20,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 1.928654933106574e-15,
+      "sha256": "c2fa7637c68519667743f6d33e9dd41550abaa403dff7a4fade40792801243a2",
+      "max_deg": 4.464363093198912e-15,
+      "mapping_max_db": 1.928654933106574e-15,
+      "projection_max_db": 0.0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "group": "boost",
+      "boost_khz": 3,
+      "boost": 3,
+      "bandwidth": 7,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 21,
+      "min_db": 5.300642604712711e-05,
+      "max_db": 0.08765103074273525,
+      "sha256": "62696301b8a2ab8f22e16d37a61c50cbaae0cc3610f7e40e358593b17da9fcb9",
+      "max_deg": 0.3427369662334847,
+      "mapping_max_db": 0.0863678562443629,
+      "projection_max_db": 0.011907456478538409,
+      "fullband_peak": 1.1885100884283806
+    },
+    {
+      "rate": 96000,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 20,
+      "cut": 3,
+      "index": 22,
+      "min_db": -1.7914276957691435,
+      "max_db": 0.02579401374545749,
+      "sha256": "cfd2655dee83e6e3cf84a0b37cab3a9ba71fb7d4fdb461638975959dbce9a897",
+      "max_deg": 0.1531343798020615,
+      "mapping_max_db": 0.01920888104696168,
+      "projection_max_db": 0.017713527826195025,
+      "fullband_peak": 1.000021774183187
+    },
+    {
+      "rate": 96000,
+      "group": "joint_validation",
+      "boost_khz": 3,
+      "boost": 3,
+      "bandwidth": 7,
+      "cut_khz": 20,
+      "cut": 3,
+      "index": 23,
+      "min_db": -1.7114576846027507,
+      "max_db": 0.06929096714934689,
+      "sha256": "b050d92d26928c33f693aaf2bf6792b7015965af1becd0d83bef837ceeb09c18",
+      "max_deg": 0.43729165406789466,
+      "mapping_max_db": 0.07017055049134278,
+      "projection_max_db": 0.02319572686114284,
+      "fullband_peak": 1.1223614743498105
+    },
+    {
+      "rate": 96000,
+      "group": "boost",
+      "boost_khz": 8,
+      "boost": 6,
+      "bandwidth": 6,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 24,
+      "min_db": 9.643265531566306e-05,
+      "max_db": 0.11963689435127205,
+      "sha256": "ebd9e676a9739569ed9dca2be4d83ffc35fba8b201768afff65eee896d48cd1e",
+      "max_deg": 0.6884232634799804,
+      "mapping_max_db": 0.11227674568129908,
+      "projection_max_db": 0.026109551709429312,
+      "fullband_peak": 1.764048911524606
+    },
+    {
+      "rate": 96000,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 7,
+      "index": 25,
+      "min_db": -7.062863270621329,
+      "max_db": 1.5141980325114992,
+      "sha256": "ea4454c65a26166544f469ed9298116c7366375c88c83b8c2045554285aee720",
+      "max_deg": 5.722040273893423,
+      "mapping_max_db": 1.4774651906937963,
+      "projection_max_db": 0.05647198242663973,
+      "fullband_peak": 1.0004439731632913
+    },
+    {
+      "rate": 96000,
+      "group": "joint_validation",
+      "boost_khz": 8,
+      "boost": 6,
+      "bandwidth": 6,
+      "cut_khz": 10,
+      "cut": 7,
+      "index": 26,
+      "min_db": -4.712316138488498,
+      "max_db": 1.5213427104680253,
+      "sha256": "a590bc1f114672ee4608e7f196e21ed5ad6c4b8dd3165328b4be3e092e363d1b",
+      "max_deg": 6.590249452437291,
+      "mapping_max_db": 1.4829576811426992,
+      "projection_max_db": 0.06134650343460827,
+      "fullband_peak": 1.0005189527216605
+    },
+    {
+      "rate": 96000,
+      "group": "boost",
+      "boost_khz": 16,
+      "boost": 9,
+      "bandwidth": 2,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 27,
+      "min_db": -0.00025622382246819037,
+      "max_db": 1.399861804311508,
+      "sha256": "6d0d7c5343d418c5b0552c0473e307638a498d3de9435f2eabc7e2241f3a70a1",
+      "max_deg": 5.543117846293906,
+      "mapping_max_db": 1.4085603076713822,
+      "projection_max_db": 0.040936731723517375,
+      "fullband_peak": 4.824857622016588
+    },
+    {
+      "rate": 96000,
+      "group": "cut",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 5,
+      "cut": 9,
+      "index": 28,
+      "min_db": -12.933306238583418,
+      "max_db": 3.066978726571845,
+      "sha256": "8c31d15f0514a30924926a1c23db9d939348534dfe2e8d72bef2f58588380449",
+      "max_deg": 11.669695743684658,
+      "mapping_max_db": 2.99839292852996,
+      "projection_max_db": 0.16463168953116852,
+      "fullband_peak": 0.999112470679367
+    },
+    {
+      "rate": 96000,
+      "group": "joint_validation",
+      "boost_khz": 16,
+      "boost": 9,
+      "bandwidth": 2,
+      "cut_khz": 5,
+      "cut": 9,
+      "index": 29,
+      "min_db": -10.604478848782184,
+      "max_db": 3.263432620777747,
+      "sha256": "bc8a7e698c111fc551f3496f968dbd946bd50ab372722f76fb2012b40e15760f",
+      "max_deg": 12.209465269345941,
+      "mapping_max_db": 3.2728465171169345,
+      "projection_max_db": 0.15517397281974576,
+      "fullband_peak": 0.9992392218172595
+    }
+  ],
+  "fractional": [
+    {
+      "rate": 44100,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 0,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 1.928654933106574e-15,
+      "sha256": "b84778ee2f86439801899e647803d0d677c1207860019406f2b69cc9bd4c8e01",
+      "max_deg": 4.764415046836323e-15,
+      "mapping_max_db": 1.928654933106574e-15,
+      "projection_max_db": 0.0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "group": "joint_fractional",
+      "boost_khz": 5,
+      "boost": 4.5,
+      "bandwidth": 6.5,
+      "cut_khz": 10,
+      "cut": 3.5,
+      "index": 1,
+      "min_db": -1.7214904196680758,
+      "max_db": 0.12072228113516491,
+      "sha256": "1dbefae64a707b415eecbde160898b548f9ce8b505d7ef3842aca10b61f0ebe3",
+      "max_deg": 0.9146617493118784,
+      "mapping_max_db": 0.04715686966901135,
+      "projection_max_db": 0.12387784526741732,
+      "fullband_peak": 1.1432131382376851
+    },
+    {
+      "rate": 44100,
+      "group": "joint_fractional",
+      "boost_khz": 12,
+      "boost": 8.5,
+      "bandwidth": 1.5,
+      "cut_khz": 5,
+      "cut": 8.5,
+      "index": 2,
+      "min_db": -6.825711939312654,
+      "max_db": 3.2558072736237387,
+      "sha256": "0e5c9f15d47f906ae372ea574a1c7ec148889408598c374a9c0bb9de5bd97535",
+      "max_deg": 10.789813180831985,
+      "mapping_max_db": 3.1200072782895187,
+      "projection_max_db": 0.32731026940772945,
+      "fullband_peak": 1.3991826762570965
+    },
+    {
+      "rate": 48000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 3,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 1.928654933106574e-15,
+      "sha256": "29443016f5870d7d91c8439612f4350bdb9e32648be9cfe6482428c3331559c0",
+      "max_deg": 4.3719779102738405e-15,
+      "mapping_max_db": 1.928654933106574e-15,
+      "projection_max_db": 0.0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "group": "joint_fractional",
+      "boost_khz": 5,
+      "boost": 4.5,
+      "bandwidth": 6.5,
+      "cut_khz": 10,
+      "cut": 3.5,
+      "index": 4,
+      "min_db": -1.8148104161281975,
+      "max_db": 0.1245504599606268,
+      "sha256": "e5033d1651ea2eb2940c181f3bf40d5bff960eb94161ae55c70db35468eba499",
+      "max_deg": 0.613460291998263,
+      "mapping_max_db": 0.0432382473872302,
+      "projection_max_db": 0.11320609188490406,
+      "fullband_peak": 1.143296547525697
+    },
+    {
+      "rate": 48000,
+      "group": "joint_fractional",
+      "boost_khz": 12,
+      "boost": 8.5,
+      "bandwidth": 1.5,
+      "cut_khz": 5,
+      "cut": 8.5,
+      "index": 5,
+      "min_db": -6.832943032319517,
+      "max_db": 3.35722250280648,
+      "sha256": "1b924bdba0c4785a820b9184eb0178c3d15cb6965223535897b78a59a1b8aeb6",
+      "max_deg": 9.80805805476974,
+      "mapping_max_db": 3.1207511744372685,
+      "projection_max_db": 0.3462101889936139,
+      "fullband_peak": 1.3131306874095041
+    },
+    {
+      "rate": 96000,
+      "group": "neutral",
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 5,
+      "cut_khz": 10,
+      "cut": 0,
+      "index": 6,
+      "min_db": -9.643274665532871e-16,
+      "max_db": 1.928654933106574e-15,
+      "sha256": "c2fa7637c68519667743f6d33e9dd41550abaa403dff7a4fade40792801243a2",
+      "max_deg": 4.464363093198912e-15,
+      "mapping_max_db": 1.928654933106574e-15,
+      "projection_max_db": 0.0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "group": "joint_fractional",
+      "boost_khz": 5,
+      "boost": 4.5,
+      "bandwidth": 6.5,
+      "cut_khz": 10,
+      "cut": 3.5,
+      "index": 7,
+      "min_db": -1.8763547948540749,
+      "max_db": 0.04736404637323931,
+      "sha256": "94a386fe0a8a114344dcdd0efba8dfd862f39d0e97ccdab826ff0ab7da9ef719",
+      "max_deg": 0.3207321895600138,
+      "mapping_max_db": 0.044609740313041074,
+      "projection_max_db": 0.02599177235387511,
+      "fullband_peak": 1.1399284146378221
+    },
+    {
+      "rate": 96000,
+      "group": "joint_fractional",
+      "boost_khz": 12,
+      "boost": 8.5,
+      "bandwidth": 1.5,
+      "cut_khz": 5,
+      "cut": 8.5,
+      "index": 8,
+      "min_db": -6.829478105862192,
+      "max_db": 3.1150151576095757,
+      "sha256": "0cec57f3c2ae6cd6bf2f7d0c56607f07009ea0de679d3294cff6362ab59116e3",
+      "max_deg": 11.351506520284563,
+      "mapping_max_db": 3.1077498024444554,
+      "projection_max_db": 0.10228235212444035,
+      "fullband_peak": 1.0341182800935595
+    }
+  ],
+  "extremes": [
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.866796794143239
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 2.6226609158776495
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.866796794143239
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 4.532444962155492
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.866796794143239
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 6.9050776421150735
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.509148624075394
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0285445244539382
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.509148624075394
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.7247780599679998
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.509148624075394
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.504070408264526
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.876618254659068
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 2.0608517427327246
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.876618254659068
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 3.517679677087655
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.876618254659068
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 5.738327022414174
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.516048130525681
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0008878047095189
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.516048130525681
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.3913521569928797
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.516048130525681
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.1432066683565174
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.876838006026242
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.8045335779733762
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.876838006026242
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 2.9880903931577296
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.876838006026242
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 5.004074076944432
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.5164059832945083
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0008866627327335
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.5164059832945083
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.1393566333123424
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.5164059832945083
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.8545227822183672
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.90610834561953
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.428418492130085
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.90610834561953
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 2.10353004793903
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.90610834561953
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 3.519603884610248
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 4.700786453282613
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.001229993224894
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 4.700786453282613
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.001637383587697
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 4.700786453282613
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.3854920824460102
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 10.036811674277617
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.338491202725704
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 10.036811674277617
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.8334101960797444
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 10.036811674277617
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.976477651251732
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 5.5549096323360105
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.001445763718277
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 5.5549096323360105
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.02755837880731
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 5.5549096323360105
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.502797870624666
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.860780316460904
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.2551686992607396
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.860780316460904
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.6250206636388136
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.860780316460904
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.5358992805857863
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 5.517737236644695
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0013923947932468
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 5.517737236644695
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0405985656001209
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 5.517737236644695
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.5349510678997564
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.791648584400725
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.1853307807401945
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.791648584400725
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.4195934726047827
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.791648584400725
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.0576058263628956
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000330241332553
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 4.925333600483263
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.001117116407673
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0005211468952595
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 4.925333600483263
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0015284923855807
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0008527553771036
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 4.925333600483263
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.3322284234058355
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.866288984139809
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 2.622982057073442
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.866288984139809
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 4.5326816458185855
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.866288984139809
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 6.905180248918685
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.5089357829827983
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.028440743857112
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.5089357829827983
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.724828085951198
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.5089357829827983
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.5044932522283903
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.876348911319429
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 2.0599489012741903
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.876348911319429
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 3.5180509854857083
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.876348911319429
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 5.738894706182239
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.516303305419052
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0008297043005956
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.516303305419052
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.3914132953042886
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.516303305419052
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.143558523297778
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.87752968107598
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.8054780374144948
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.87752968107598
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 2.9875760382579806
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.87752968107598
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 5.006140047591928
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.516865549820478
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.000829123242669
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.516865549820478
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.139855619937502
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.516865549820478
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.8550574139808518
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.912559199334472
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.4317101882511645
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.912559199334472
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 2.1065320372343876
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.912559199334472
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 3.521706919987336
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 4.569324921618369
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.001156113964216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 4.569324921618369
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.001491342060805
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 4.569324921618369
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.3868541348986072
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 10.034395270983783
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.3423987433639786
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 10.034395270983783
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.837637233007121
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 10.034395270983783
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.9852077730026636
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 5.541448728837033
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0013759315403066
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 5.541448728837033
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0017987480207329
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 5.541448728837033
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.3882253862961131
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.87894752219424
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.2579678290773115
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.87894752219424
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.6304162686327992
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.87894752219424
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.5408085212794744
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 5.527706722976461
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0013350889001467
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 5.527706722976461
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0017680916978442
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 5.527706722976461
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.4129125119193564
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.821288205859238
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.189841087488567
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.821288205859238
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.4253901667743338
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.821288205859238
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.0626805067822227
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0002998986580216
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 4.763052419833143
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0010514292221266
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004817007504858
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 4.763052419833143
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0014157404403452
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.000795482787064
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 4.763052419833143
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.179786708131264
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.791030633581734
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 2.601547172064632
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.791030633581734
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 4.492946991559534
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.791030633581734
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 6.842421888002508
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.4964604710831355
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.0280530690664478
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.4964604710831355
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.7242888544935806
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.4964604710831355
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.502907034017225
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.849299859493922
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 2.0593509477395906
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.849299859493922
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 3.5161709622128425
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.849299859493922
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 5.735856761435522
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.4970585223867805
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.999683938059339
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.4970585223867805
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.3903662041442781
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.4970585223867805
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.1419430390908314
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.848557274548588
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.8038214700986472
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.848557274548588
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 2.98864105252205
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.848557274548588
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 5.0041130015561075
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.496904179313125
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9992693150947427
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.496904179313125
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.1394894095443757
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.496904179313125
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.855101892393795
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.859718570890543
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.4313693830504317
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.859718570890543
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 2.11054709139096
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.859718570890543
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 3.530733717246343
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.4987275269148985
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9991395550258089
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.4987275269148985
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0003736387534943
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.4987275269148985
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.3858501003914996
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.869743458453614
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.3279043501735754
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.869743458453614
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.8373969710639468
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.869743458453614
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.9850730990056484
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.504024121224874
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9991702274852176
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.504024121224874
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004082187445844
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.504024121224874
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.273939042185312
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.861605405558707
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.260622375543202
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.861605405558707
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.6347952564085302
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.861605405558707
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.5531691304573236
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.495677606836828
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9990119294314643
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.495677606836828
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0004076913923083
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.495677606836828
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0152559357523208
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 9.86389629121623
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 1.1981579210986497
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 9.86389629121623
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.4386130215090362
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 9.86389629121623
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 0,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 2.0838802150732447
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9986561604148196
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 0,
+      "fullband_peak": 3.493051547979341
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 5,
+      "cut": 10,
+      "fullband_peak": 0.9987988344276019
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0002936711990187
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 0,
+      "fullband_peak": 3.493051547979341
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 10,
+      "cut": 10,
+      "fullband_peak": 1.0003666227960646
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 1.0
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 0,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0003244119306987
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 0,
+      "fullband_peak": 3.493051547979341
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "boost": 10,
+      "bandwidth": 10,
+      "cut_khz": 20,
+      "cut": 10,
+      "fullband_peak": 1.0004145296192748
+    }
+  ]
+}

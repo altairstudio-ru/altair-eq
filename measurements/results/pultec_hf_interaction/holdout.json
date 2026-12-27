@@ -1,0 +1,1713 @@
+{
+  "band_hz": [
+    1000,
+    18000
+  ],
+  "diagnostic_limits": {
+    "db": 0.1,
+    "deg": 2
+  },
+  "rows": [
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.0291281777629503,
+      "max_deg": 0.19174798524421527,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07778030527336631,
+      "max_deg": 0.14750235345487508,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.5926822770090217,
+      "max_deg": 2.7984485610382457,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.02238386237029481,
+      "max_deg": 0.14668207173029654,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.06857104186737857,
+      "max_deg": 0.1669023282908503,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.5711820462672308,
+      "max_deg": 2.8017378983766212,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.022572425178084353,
+      "max_deg": 0.11777178959651759,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07126997543980836,
+      "max_deg": 0.17277073798950426,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5780097773131635,
+      "max_deg": 2.8076155120618487,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.024845896421787216,
+      "max_deg": 0.16434729393175593,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07899918463717324,
+      "max_deg": 0.14956997454958149,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6046499011195576,
+      "max_deg": 2.780420508350805,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.022696697436704966,
+      "max_deg": 0.15278914086132586,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07370401686100639,
+      "max_deg": 0.1815155674729375,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.5793945220389247,
+      "max_deg": 2.8151179455812265,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.02347094313106263,
+      "max_deg": 0.1198529643814099,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.06348630107837756,
+      "max_deg": 0.18612041237127008,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5702984995576823,
+      "max_deg": 2.8045942754598148,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.026612633955809203,
+      "max_deg": 0.1784635590692117,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08038892005416275,
+      "max_deg": 0.15754370191488362,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6118530470390482,
+      "max_deg": 2.757258673889588,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.022915214999377667,
+      "max_deg": 0.13991859981052884,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07783495255040226,
+      "max_deg": 0.1962786937387513,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.586169729140556,
+      "max_deg": 2.7958461599440105,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.023896734866290983,
+      "max_deg": 0.12659498681520595,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0675290434675915,
+      "max_deg": 0.19994573115473052,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5696596577647675,
+      "max_deg": 2.7808182536652133,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.03425614853133962,
+      "max_deg": 0.2224640916366113,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0809077257549308,
+      "max_deg": 0.16402067730826178,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6271653011427808,
+      "max_deg": 2.78701412549467,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.028480441186332476,
+      "max_deg": 0.18666328865107723,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07950434448489704,
+      "max_deg": 0.20486734813582294,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6034634330473624,
+      "max_deg": 2.8035118013474976,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.02627050110443446,
+      "max_deg": 0.15006597083292086,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07441853565557452,
+      "max_deg": 0.21407699011231812,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5795892849240789,
+      "max_deg": 2.8071560690445194,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.039323706568177186,
+      "max_deg": 0.2043777471046152,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08076049769188061,
+      "max_deg": 0.12774591655515605,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6317446917401589,
+      "max_deg": 2.8213363379353336,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.03229818113110207,
+      "max_deg": 0.16568349041132255,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07953740703334868,
+      "max_deg": 0.20369779077453945,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6122751041459144,
+      "max_deg": 2.7986254166292666,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.028283366329044407,
+      "max_deg": 0.13432135829496256,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07533489216970836,
+      "max_deg": 0.21349266579044157,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5871614100576887,
+      "max_deg": 2.823183824046792,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.041278051371700035,
+      "max_deg": 0.17463852841932054,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08107592567601661,
+      "max_deg": 0.12954617273300517,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6369383628573388,
+      "max_deg": 2.7826687752744665,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.03715589795110386,
+      "max_deg": 0.16611238944402681,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08117464957719324,
+      "max_deg": 0.2086801554856807,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6212183561145574,
+      "max_deg": 2.7871099547446336,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.02831942335816733,
+      "max_deg": 0.13044876555450055,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07940753508250852,
+      "max_deg": 0.22306288279772507,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5969464147507024,
+      "max_deg": 2.8046353131121617,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.03549961486877849,
+      "max_deg": 0.14638813048183502,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0812503904242104,
+      "max_deg": 0.11922008689712707,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.640897823505453,
+      "max_deg": 2.7573805111308647,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.031050100450967868,
+      "max_deg": 0.1275355581407388,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08177662943809533,
+      "max_deg": 0.2196599981104675,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6292214228104339,
+      "max_deg": 2.7732808175118513,
+      "passed": false
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.03284140087550887,
+      "max_deg": 0.13149336071303103,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08273588144432559,
+      "max_deg": 0.23021281587564535,
+      "passed": true
+    },
+    {
+      "rate": 44100,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.6072008830081264,
+      "max_deg": 2.788630207003623,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.02823304409618439,
+      "max_deg": 0.22113358936862756,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07731868531085799,
+      "max_deg": 0.1618148738924262,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.5915845727502674,
+      "max_deg": 2.787273757830892,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.023641972441520442,
+      "max_deg": 0.1655288854959967,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.06852655751148634,
+      "max_deg": 0.16682597994048595,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.5708425012418901,
+      "max_deg": 2.7943983624583173,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.022965175620014468,
+      "max_deg": 0.11527351586452647,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07142505888835038,
+      "max_deg": 0.17162157022052635,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5768615222583676,
+      "max_deg": 2.798922975064484,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.029560739234983965,
+      "max_deg": 0.1801988010498191,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07925944798456838,
+      "max_deg": 0.17007079822494292,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6056878157832071,
+      "max_deg": 2.7717002684408705,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.022739897814148945,
+      "max_deg": 0.13848493881903412,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07375150489784307,
+      "max_deg": 0.18226296970437159,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.5794846452017437,
+      "max_deg": 2.7904737987811448,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.023603520581179274,
+      "max_deg": 0.13223791747748315,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.06398001485503192,
+      "max_deg": 0.18632324736503897,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5703567014610026,
+      "max_deg": 2.7852876886038422,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.030975030283720256,
+      "max_deg": 0.2105761044063891,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08049615224569663,
+      "max_deg": 0.16032006446503655,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6114877979122112,
+      "max_deg": 2.7680174336794945,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.02409072734182712,
+      "max_deg": 0.13620461780350818,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0771377677897327,
+      "max_deg": 0.20009238804691815,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.585367806866998,
+      "max_deg": 2.785651812669369,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.023581872003899912,
+      "max_deg": 0.1240328462874766,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0668641197662742,
+      "max_deg": 0.20131583431818809,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5699510025950719,
+      "max_deg": 2.788943322445239,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.03556481079048429,
+      "max_deg": 0.25414934550831797,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0804831692812661,
+      "max_deg": 0.15026751689464726,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6268078066149293,
+      "max_deg": 2.774011075252742,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.025488922763683888,
+      "max_deg": 0.1912788559844532,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07972263025502378,
+      "max_deg": 0.20582455276286965,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6044206329108245,
+      "max_deg": 2.8018775999760557,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.02425957534949633,
+      "max_deg": 0.12669949508598685,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07425711824593875,
+      "max_deg": 0.21139738733347252,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5794469007074197,
+      "max_deg": 2.809402896744084,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.037653412015760515,
+      "max_deg": 0.22952255214614467,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08094438435077196,
+      "max_deg": 0.1256407235324739,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6306356286838368,
+      "max_deg": 2.785788525366351,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.033041150900672736,
+      "max_deg": 0.15348230129395077,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07940891755794731,
+      "max_deg": 0.20415353260807037,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6140637277164323,
+      "max_deg": 2.8092038758569347,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.03058919194709448,
+      "max_deg": 0.13525851165281677,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07538544427181142,
+      "max_deg": 0.20892983227115788,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5887666857242758,
+      "max_deg": 2.812045354367735,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.03517205717678181,
+      "max_deg": 0.173476098185574,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08091028542693625,
+      "max_deg": 0.1152974556258508,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.636849495843962,
+      "max_deg": 2.7885373672945084,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.033136597928246074,
+      "max_deg": 0.15964419620137116,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08102917433700238,
+      "max_deg": 0.2094393840625261,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6197683579343027,
+      "max_deg": 2.7885433827703707,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.029730663366245174,
+      "max_deg": 0.1353323389518622,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07853552931456391,
+      "max_deg": 0.2206313403232571,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5966645741445019,
+      "max_deg": 2.8152314871089694,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.031080298526284297,
+      "max_deg": 0.14765328423620663,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08142673020692032,
+      "max_deg": 0.10230687039650939,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6383280651746894,
+      "max_deg": 2.760429505608899,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.03485089307702223,
+      "max_deg": 0.16462727620469936,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08195013615551759,
+      "max_deg": 0.21868300365617221,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6265752435278377,
+      "max_deg": 2.747568322305013,
+      "passed": false
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.029821057515196134,
+      "max_deg": 0.1365713174691151,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08199241542000038,
+      "max_deg": 0.23278297239661325,
+      "passed": true
+    },
+    {
+      "rate": 48000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.6108254026850098,
+      "max_deg": 2.7643924969718157,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.02977886473977925,
+      "max_deg": 0.22190018111919177,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0777244848709435,
+      "max_deg": 0.1555903530309639,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.5918948837472229,
+      "max_deg": 2.778955394162416,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.0228066952887188,
+      "max_deg": 0.14234756376878435,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.06830667610719568,
+      "max_deg": 0.16664151193945068,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.5722250781373163,
+      "max_deg": 2.788872228203199,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.023693534514975217,
+      "max_deg": 0.125104511563277,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0711554827489774,
+      "max_deg": 0.1725934277400872,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 3,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.578024433292358,
+      "max_deg": 2.796697893868364,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.02593323712201187,
+      "max_deg": 0.20159211379132896,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07942724506638801,
+      "max_deg": 0.15457230055335563,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6042155065667076,
+      "max_deg": 2.7714323817454973,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.02258245621585028,
+      "max_deg": 0.12283917099065593,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0740255628847787,
+      "max_deg": 0.18164037299217392,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.578631247564846,
+      "max_deg": 2.8067716533747573,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.023483219108592954,
+      "max_deg": 0.12381775226842823,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.06418473153071542,
+      "max_deg": 0.18684334646006553,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 4,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5701350109245034,
+      "max_deg": 2.7859661916571223,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.032344567463109056,
+      "max_deg": 0.19102790284276053,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0802463338176287,
+      "max_deg": 0.14418189017398456,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6127526347600746,
+      "max_deg": 2.7657000675816574,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.023374261452809974,
+      "max_deg": 0.14819506935393217,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0776575092881851,
+      "max_deg": 0.1962365450340888,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.5863371658112051,
+      "max_deg": 2.783979434744267,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.022671942288011945,
+      "max_deg": 0.1369162276557561,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.067073895718658,
+      "max_deg": 0.20039384553764972,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 5,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5705017439501825,
+      "max_deg": 2.7969340782496723,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.036936861386156254,
+      "max_deg": 0.23475049556737934,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08070997582699671,
+      "max_deg": 0.1536348686942192,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6255356494912997,
+      "max_deg": 2.7797621614333554,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.029838600325527126,
+      "max_deg": 0.16073895775249683,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08019744080305559,
+      "max_deg": 0.20695287479782967,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6050399239570846,
+      "max_deg": 2.778657422535605,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.023874346494120357,
+      "max_deg": 0.15120916691450803,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07498928346490609,
+      "max_deg": 0.21378939087984725,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 8,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5807857833093123,
+      "max_deg": 2.8048671990470275,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.04336826742105667,
+      "max_deg": 0.2248507140325417,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08076514908685413,
+      "max_deg": 0.14629945434962804,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6318731113324091,
+      "max_deg": 2.8012285904383742,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.030284855294455054,
+      "max_deg": 0.14595727403708716,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08027989738746052,
+      "max_deg": 0.20556720097273853,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6138697157474416,
+      "max_deg": 2.796326364148791,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.028406366187928966,
+      "max_deg": 0.1319717510304256,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.0749706530235323,
+      "max_deg": 0.20797376056436312,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 10,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5881528260953511,
+      "max_deg": 2.8177718318252394,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.04177369702312195,
+      "max_deg": 0.22151156268113367,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08109760434303258,
+      "max_deg": 0.15204651744280193,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6357400777368338,
+      "max_deg": 2.802482866331853,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.03494767622684036,
+      "max_deg": 0.14075650860170114,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08119963196529355,
+      "max_deg": 0.21045031868044878,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6200589779903669,
+      "max_deg": 2.794140917533686,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.028959427214898116,
+      "max_deg": 0.12340020480259659,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.07901617971557928,
+      "max_deg": 0.22005929001205088,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 12,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.5975413100215646,
+      "max_deg": 2.8202549325083175,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "exact_axes",
+      "max_db": 0.03413885464097228,
+      "max_deg": 0.17043449785338588,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08107907697990158,
+      "max_deg": 0.10709711159784326,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 5,
+      "method": "pchip_axes",
+      "max_db": 0.6413348289223533,
+      "max_deg": 2.7577521907962286,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "exact_axes",
+      "max_db": 0.03110679249518648,
+      "max_deg": 0.16322889467324767,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08157783096027434,
+      "max_deg": 0.21998572342224101,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 10,
+      "method": "pchip_axes",
+      "max_db": 0.6277682031519849,
+      "max_deg": 2.7609934820401776,
+      "passed": false
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "exact_axes",
+      "max_db": 0.029509637689017883,
+      "max_deg": 0.1243634751799047,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "measured_boost_pchip_cut",
+      "max_db": 0.08307590744308231,
+      "max_deg": 0.23282026120893454,
+      "passed": true
+    },
+    {
+      "rate": 96000,
+      "boost_khz": 16,
+      "cut_khz": 20,
+      "method": "pchip_axes",
+      "max_db": 0.6080646348641827,
+      "max_deg": 2.778725157651214,
+      "passed": false
+    }
+  ]
+}

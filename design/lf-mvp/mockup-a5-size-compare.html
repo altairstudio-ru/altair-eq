@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!--
+  AltaiR EQ - UI design (A5.2 vs A5.3 size comparison, 1:1)
+  Date: 2026-11-23. Static comparison frame: the two candidate panels rendered at true 1:1 scale
+  (their PNGs are 960x440 and 960x320 at device-scale-factor 1), plus the reference line:
+  the UAD Pultec window on the owner's screenshot is ~960x300 (orientation reference, NOT a copy
+  target), and the BUILT AltaiR EQ v0.1.4 LF-only panel is setSize(960,300) with 4 controls.
+  A5.2 and A5.3 files are NOT modified here; this page only embeds their renders.
+-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>AltaiR EQ - A5.2 vs A5.3 - размер 1:1</title>
+<style>
+  :root{color-scheme:dark;
+    --font-ui:Bahnschrift,"Segoe UI",sans-serif;
+    --font-mono:"Cascadia Mono",Consolas,monospace;
+    --text-hi:#ECEEF1; --text-mid:#A7AEB8; --text-low:#7C838C;}
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:2040px; height:620px; overflow:hidden;}
+  body{font-family:var(--font-ui); color:var(--text-hi); background:#0E1013;}
+  .head{padding:12px 24px 6px; font-size:15px; font-weight:700; letter-spacing:0.4px;}
+  .head span{font-weight:400; font-size:11.5px; color:var(--text-mid); margin-left:14px;}
+  .stage{position:relative; margin:6px 24px; width:1992px; height:560px;}
+  .panel{position:absolute; top:40px; border:1px solid #454C58;}
+  .p52{left:0;} .p53{left:1032px;}
+  .cap{position:absolute; top:12px; font-size:12px; font-weight:600; letter-spacing:0.6px; color:var(--text-hi);}
+  .cap small{display:block; font-weight:400; font-size:10px; color:var(--text-mid); letter-spacing:0.2px;}
+  .cap.c52{left:0;} .cap.c53{left:1032px;}
+  /* vertical dimension lines */
+  .dim{position:absolute; width:1px; background:#5A626E;}
+  .dim::before,.dim::after{content:""; position:absolute; left:-3px; width:7px; height:1px; background:#5A626E;}
+  .dim::before{top:0;} .dim::after{bottom:0;}
+  .dimlbl{position:absolute; font-family:var(--font-mono); font-size:11px; color:var(--text-hi);
+    writing-mode:vertical-rl; transform:rotate(180deg); letter-spacing:1px;}
+  .wz{position:absolute; font-family:var(--font-mono); font-size:11px; color:var(--text-mid);}
+  /* reference lines */
+  .ref{position:absolute; left:0; right:0; height:0; border-top:1.5px dashed #6FB3D2; opacity:0.85;}
+  .ref320{border-top:1.5px dashed #79C267;}
+  .reflbl{position:absolute; font-size:11px; color:#6FB3D2; letter-spacing:0.3px; white-space:nowrap;}
+  .reflbl.g{color:#79C267;}
+  .note{position:absolute; left:0; bottom:0; font-size:10.5px; color:var(--text-low); line-height:1.5;}
+</style>
+</head>
+<body>
+<div class="head">A5.2 (960×440) против A5.3 «Reference Density» (960×320) — один кадр, масштаб 1:1
+  <span>ручки: блок 112 px против блока 72 px · ориентир плотности — окно UAD Pultec ≈ 960×300 и собранная v0.1.4 setSize(960,300)</span></div>
+<div class="stage">
+  <div class="cap c52">A5.2 «Compact» — 960×440<small>кандидат 23.11, ручки 112 px, цифры тиков 10 px</small></div>
+  <div class="cap c53">A5.3 «Reference Density» — 960×320<small>ручки 72 px; цифры селекторов — в гравированной шкале 10 px</small></div>
+
+  <img class="panel p52" src="mockup-a5-2-compact.png" width="960" height="440" alt="A5.2 panel 960x440">
+  <img class="panel p53" src="mockup-a5-3-refsize.png" width="960" height="320" alt="A5.3 panel 960x320">
+
+  <!-- dimension lines -->
+  <div class="dim" style="left:996px; top:40px; height:440px;"></div>
+  <div class="dimlbl" style="left:1002px; top:230px;">440 px</div>
+  <div class="dim" style="left:2008px; top:40px; height:320px;"></div>
+  <div class="dimlbl" style="left:1014px; top:400px; visibility:hidden;"></div>
+  <div class="dimlbl" style="left:2014px; top:160px;">320 px</div>
+  <div class="wz" style="left:430px; top:496px;">◀ — 960 px — ▶</div>
+  <div class="wz" style="left:1462px; top:376px;">◀ — 960 px — ▶</div>
+
+  <!-- reference: UAD window ~300 px tall (top-aligned with panels at y=40) -->
+  <div class="ref" style="top:340px; right:34px;"></div>
+  <div class="ref ref320" style="top:360px; right:1012px;"></div>
+  <div class="legend" style="position:absolute; left:24px; top:520px; font-size:11px; color:#6FB3D2; letter-spacing:0.3px; white-space:nowrap;">
+    <span style="display:inline-block; width:34px; border-top:1.5px dashed #6FB3D2; vertical-align:middle; margin-right:8px;"></span>референс: окно UAD Pultec ≈ 960×300 · собранная v0.1.4 = setSize(960,300) с 4 контролами — ориентир плотности, не копия
+    <br><span style="display:inline-block; width:34px; border-top:1.5px dashed #79C267; vertical-align:middle; margin-right:8px;"></span><span style="color:#79C267">A5.3 = 960×320 (цель ≤340, стремление 320)</span>
+  </div>
+
+  <div class="note" style="left:1032px; top:410px; bottom:auto; width:940px;">Оба кадра — реальные рендеры headless Chrome при device-scale-factor 1; ничего не масштабировано средствами CSS.
+  A5.2: 9 контролов, постоянные поля значений у селекторов, чип на hover у плавных. A5.3: те же 9 контролов,
+  высота −120 px, диаметр блока ручки −40 px; цифры селекторов перенесены с циферблата в шкалу (см. лестницу размеров).</div>
+</div>
+</body>
+</html>
