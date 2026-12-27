@@ -66,7 +66,9 @@ class Processor final : public juce::AudioProcessor {
     juce::SpinLock handoff;
     Fir::Taps pending{};
     Controls pendingControls{}, appliedControls{};
-    bool pendingReady = false;
+    std::atomic<unsigned> liveGeneration{0};
+    unsigned pendingGeneration = 0;
+    bool wasOffline = false;
     bool ready = false;
     int lastCps = -1;
     float lastBoost = -1, lastAtten = -1;
@@ -120,17 +122,32 @@ class Processor final : public juce::AudioProcessor {
         const auto hfSettings = readHf();
         const auto ramp = static_cast<std::size_t>(getSampleRate() * 0.02);
         if (ready && isNonRealtime()) {
+            wasOffline = true;
             // Offline exports can process faster than the wall-clock worker.
             if (hfSettings != appliedControls) {
                 hf.setTaps(calculateHf(static_cast<int>(getSampleRate()), hfSettings), ramp);
                 appliedControls = hfSettings;
             }
         } else if (ready) {
+            // A host can resume playback after export without another prepareToPlay.
+            if (wasOffline) {
+                ++liveGeneration;
+                wasOffline = false;
+            }
             const juce::SpinLock::ScopedTryLockType lock(handoff);
-            if (lock.isLocked() && pendingReady &&
-                pendingControls == hfSettings && pendingControls != appliedControls) {
-                hf.setTaps(pending, ramp);
-                appliedControls = pendingControls;
+            // During a sweep the worker normally trails the host by at least one
+            // block. Follow its latest complete filter rather than waiting for
+            // an exact match. Keep the current filter if already at the target.
+            if (lock.isLocked() && pendingGeneration == liveGeneration.load() &&
+                pendingControls != appliedControls) {
+                if (hfSettings == appliedControls) {
+                    // A short excursion already ended. Discard its result and
+                    // request a fresh snapshot even if the worker saw no change.
+                    ++liveGeneration;
+                } else {
+                    hf.setTaps(pending, ramp);
+                    appliedControls = pendingControls;
+                }
             }
         }
         constexpr int frequencies[] = {20, 30, 60, 100};
@@ -176,22 +193,24 @@ public:
         auto settings = readHf();
         pending = ready ? calculateHf(static_cast<int>(rate), settings) : Fir::neutralTaps();
         pendingControls = settings;
-        pendingReady = ready;
+        wasOffline = false;
+        pendingGeneration = liveGeneration.load();
         hf.setTaps(pending, 0);
         appliedControls = settings;
         hfWet.reset(rate, 0.02);
         reset();
         if (!ready) return;
         stopWorker.store(false);
-        coefficientWorker = std::thread([this, rate, settings]() mutable {
+        coefficientWorker = std::thread([this, rate, settings, generation = pendingGeneration]() mutable {
             while (!stopWorker.load()) {
+                const auto nextGeneration = liveGeneration.load();
                 const auto next = readHf();
-                if (next != settings) {
+                if (next != settings || nextGeneration != generation) {
                     const auto taps = calculateHf(static_cast<int>(rate), next);
                     const juce::SpinLock::ScopedLockType lock(handoff);
                     pending = taps;
                     pendingControls = next;
-                    pendingReady = true;
+                    pendingGeneration = generation = nextGeneration;
                     settings = next;
                 }
                 std::this_thread::sleep_for(std::chrono::milliseconds(4));
